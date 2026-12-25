@@ -837,132 +837,132 @@ metafile = true
 
 [[files]]
 file = "mods/morejs.pw.toml"
-hash = "d42953c581d8bde4154b7ffa4ce8d51b33fbd5e9d0e12cdd98525d4aeeed37ba"
+hash = "5803d5548ddf977fe7a06aceb3ca70178f2a45df28d2a7c22437a77923d89b11"
 metafile = true
 
 [[files]]
 file = "mods/modern-industrialization.pw.toml"
-hash = "9cbdc88c04bb3eed475da7cf1994daf3e4ae043365cf5b9cdb5a272ebd786173"
+hash = "b52554d8143132af00b177c639bf2ae917b907507bc76551fec46607c67eb7a1"
 metafile = true
 
 [[files]]
 file = "mods/re-avaritia.pw.toml"
-hash = "0c7a7d6733c2346705947038dd87ceb50d8ebd4c40710ea68e7a09522d83cfde"
+hash = "935542518fe2bdeb57e034f8cb9dcfaa1151a3acad8e78cf4e979678d9a77d18"
 metafile = true
 
 [[files]]
-file = "mods/cc-tweaked.pw.toml"
-hash = "b3f619da7557cdddcf87e57ed82241b90c49e204d2731e3d69463b9992fc360c"
+file = "mods/cc-tweakd-inoffcial-port.pw.toml"
+hash = "188a46010f01ea88e5d272b6d3ea9359a7987e723cf7cfc15e2adb6abb8d961d"
 metafile = true
 
 [[files]]
-file = "mods/advancedperipherals.pw.toml"
-hash = "7b89bde4d647559944c11df5447f7fc1af3f58afca2b2e128ca69eaed63f1c3f"
+file = "mods/advanced-peripherals.pw.toml"
+hash = "75bc789c37570f85d12f1e46f68c98921519160ea64dd641f336713268a4635f"
 metafile = true
 
 [[files]]
 file = "mods/ae2-molecular-assembler-plus.pw.toml"
-hash = "46a91c6838ee16ac1f165a7122c6307c3f7052691af960dbedb0c4f47c257c11"
+hash = "c96d95548f96ffe22fd7971959ea8d3459582099b85a1764978f6fb37cdaeefa"
 metafile = true
 
 [[files]]
 file = "mods/rftools-dimensions.pw.toml"
-hash = "1409e58e96f2975ffdcd55261bf6c5bbc4538a178d97d24a3cdfed62bd88ebe6"
+hash = "c2587cdabbd100142c77b463d0a6703763cb25344051d35bbb8f3acd2d984cab"
 metafile = true
 
 [[files]]
 file = "mods/mcjtylib.pw.toml"
-hash = "ecbeb3aa6e9c1e4f32372ac66c79ca47fb89a90e997a81a17e5c0508c733bfa6"
+hash = "48e2e57bcb0727b906cb6f744be37188dcb11a03bc094721aae63985f609f63a"
 metafile = true
 
 [[files]]
 file = "mods/rftools-base.pw.toml"
-hash = "2024e9ec2ae338d1a6b3d508960da7d7ff73bac444a9c6debb1d847411aaccda"
+hash = "8ee22e84b86d4bb2ac8ae25cabfaa645ac4ed7ccca3cfca7713b3f2f7dca3f53"
 metafile = true
 
 [[files]]
 file = "mods/mahou-tsukai.pw.toml"
-hash = "67a6eea332773844ff7530a7349e13de8043fb14bc0e0b590a2525552af63f57"
+hash = "a1baa30ad2564f03e3a603cc17946dd5d994bddece81a9f518b955e2e92e5841"
 metafile = true
 
 [[files]]
 file = "mods/cosmetic-armor-reworked-forked.pw.toml"
-hash = "60e651dd44deef26669c8592f80140d532186b24977cd25c629a74857f4cca82"
+hash = "4dc21d93295afc2d811e5f1c71771057840efd56f08ea35dafd40f210fb42277"
 metafile = true
 
 [[files]]
 file = "mods/spectrum.pw.toml"
-hash = "1a2fc12151793875ce8eca65783a84e137ee30bb1ac044b159bce865531fa10b"
+hash = "d52fceb5baaa94656b1690a06512b10a51d0c85d3f4624ea535479ec92c6886d"
 metafile = true
 
 [[files]]
 file = "mods/modular-machinery-reborn.pw.toml"
-hash = "bf03b7b3012e52e7fe2a5c95eddf43ebe8cb811ea138d0e3abbfdbc544949845"
+hash = "efbe87129e516d5fc70afc20948d41e42c66a81e4cfc92612e6b7b1258c56469"
 metafile = true
 
 [[files]]
 file = "mods/modular-machinery-reborn-mekanism.pw.toml"
-hash = "01a553b8a1e225deb03b82d470df67a4a2d7f90547a85450814685818cc6837f"
+hash = "62555e3b93dbb0ac7f5c79bd01c3aee5d7bb898a65ac550f40732dabac021f66"
 metafile = true
 
 [[files]]
 file = "mods/modular-machinery-reborn-ars-nouveau.pw.toml"
-hash = "01311529cf2905726f78b3079af594b7c774480535bfbf1781be91cd31f27159"
+hash = "599b87f914218a8b0c5fbcc41c0eb1592c71603163801f6a469885927bd04caf"
 metafile = true
 
 [[files]]
 file = "mods/hazen-n-stuff.pw.toml"
-hash = "d13d7213bc976a6cd28095f23e1471ab5848facd93968f7b163722666338a69a"
+hash = "b0d2ff5c87d93f96e2ebc207b88b513f5fcdbf95e412e934df01958eb10ff828"
 metafile = true
 
 [[files]]
 file = "mods/more-relics.pw.toml"
-hash = "46ad2493324fc07c5349b71c272746be1b33d58a2dce8c0093d97fb92f3aadfa"
+hash = "96806207a69fc094393aa6aae28201c4075f6f3083d4810318c98ce95340ab9d"
 metafile = true
 
 [[files]]
 file = "mods/experiencelib.pw.toml"
-hash = "8fe803896174620cd769ed79719e29352c0562f20f69eccd584a52efad444fe5"
+hash = "d17e8aed4818e90bce3ba6233d7653ed4599d04731dc0c48990e8373faaacf02"
 metafile = true
 
 [[files]]
 file = "mods/hazentouvelib.pw.toml"
-hash = "2fe347a23cd170312fecb7f0861635b14355a98e66f5b64a8567c611a02d4ce7"
+hash = "57617d2cac4362534da43f5c8f6eb6a5c9916fdc5b74fb8133fcd44b928df293"
 metafile = true
 
 [[files]]
 file = "mods/soul-fire-d.pw.toml"
-hash = "8645b545c4c322b8edd78608d59f19f7a97b3b6eff3340dcda6d022042929f92"
+hash = "aae956efec712cc4872f43e18f801c2a24065544b71a4581f0d151c9ca6fff64"
 metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "f6d9c8fe0a50f78eb6ba71b5cac6253d5273a0921032bccb62b9e306cf96baa9"
+hash = "78c84ed3ce5d8415a9e3d366612430273904e29688483fe56b7cbd6ad628d7a8"
 metafile = true
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
-hash = "b1aebb5826a62a951a98bf1e71a7b15e387aada0df134d8b557b6a77475192ef"
+hash = "7ea3ec67f91a06f59f8cb456d0e7b4f2f85d0446e553d67830f21e8a6b997df7"
 metafile = true
 
 [[files]]
 file = "mods/caelus.pw.toml"
-hash = "33ae542668212328dd4a42b5ee9aed70ed91ff08f7a206dfe3d32e65ac8b0890"
+hash = "8b7de06ec7a5717fe9b3152a487331bdec0ddff307461526ba80df1bc82fd647"
 metafile = true
 
 [[files]]
-file = "mods/prometheus-api.pw.toml"
-hash = "93056b19338ac8fb40d95968eabb6984b8264b699ec084f8eeaa6870a7638fa6"
+file = "mods/prometheus.pw.toml"
+hash = "aa407f1f79cca9241fe04e2086a9e2da4c3f170208b1d5e6e6a7fb5ef2c32822"
 metafile = true
 
 [[files]]
 file = "mods/cobweb.pw.toml"
-hash = "c66cc8d90023d548debf6b8b4910cdef0fa3b3bf26d5655082e81f9cbebc79f2"
+hash = "91c20a437d2f9b84b42aff02f4783e555db45eee568571056b38a1085aaad021"
 metafile = true
 
 [[files]]
 file = "mods/revelationary.pw.toml"
-hash = "4e37c2bf5ede29396add067122adb479a47bf92832eabcefa364e10072e77029"
+hash = "a090a925c90e0d44c178ca0c62a5cb5f00e7ee079f801f95e8ff04f7860ba78b"
 metafile = true
 
 [[files]]
@@ -1007,7 +1007,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "9bdd3822a052b4b072de419549f4ba25c004539d181f8e950631be5a6161d4cd"
+hash = "63f0e5943083cc441da8159ad5ecd81af5493597d1be3c329732178a77316ff9"
 metafile = true
 
 [[files]]
@@ -1027,17 +1027,17 @@ metafile = true
 
 [[files]]
 file = "mods/fancymenu.pw.toml"
-hash = "33cc1f6511ae6947912c6678991f2b9edf787d1cb09dc9ce9b1f1a2487a9d628"
+hash = "33379f15892c39e9eccde337a702fd0df2581162c53e48dda05a40cb87229cb5"
 metafile = true
 
 [[files]]
 file = "mods/melody.pw.toml"
-hash = "7cecfe937a9b7eef383e3dd8ea92bad67f1166e1153c07c0219f8673fe28f6a9"
+hash = "c6b0b4c4cdc7dbdd951530c27632cd5f6493263630995e4cc69c473403846ba6"
 metafile = true
 
 [[files]]
 file = "mods/konkrete.pw.toml"
-hash = "a9497ba63eb408c7764eccde4975b2ed75da506e4f99ca51efa6fec4df4c18d8"
+hash = "95b220f73d9553e4b9f150cdce19663033a2ef1b11a6203f5b157977d95917d8"
 metafile = true
 
 [[files]]

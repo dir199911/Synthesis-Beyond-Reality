@@ -15,7 +15,7 @@ version = "Alpha 0.0.1"
 
 [index]
 file = "index.toml"
-hash = "cce2e8109e98022ba57ecae35e59fb86393f5a435a3c71c4b7d15b7a927136b7"
+hash = "308213b672ad33a6cbdb442def51f5fdff670de1c03b9adb03d1bba1cf4b0da8"
 hash-format = "sha256"
 
 [versions]

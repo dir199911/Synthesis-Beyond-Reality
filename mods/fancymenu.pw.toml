@@ -3,10 +3,10 @@ name = "FancyMenu"
 side = "both"
 
 [download]
-hash = "f4ad974bbe681c64af221e8f59e8390ba509315af4cb2d6b558cc6d1452879f8214baa9e9b8d3e8d33a31da19d1777c07bd77d5b0c273c9b68554999c0671c72"
-hash-format = "sha512"
-url = "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5tFSgsvL/fancymenu_neoforge_3.11.2_MC_1.21.1.jar"
+hash = "9433f75ff1e4f78d92167c449e814a3435aa11eb"
+hash-format = "sha1"
+mode = "metadata:curseforge"
 
-[update.modrinth]
-mod-id = "Wq5SjeWM"
-version = "5tFSgsvL"
+[update.curseforge]
+file-id = 10203525
+project-id = 367706

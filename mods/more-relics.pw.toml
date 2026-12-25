@@ -3,10 +3,10 @@ name = "More Relics"
 side = "both"
 
 [download]
-hash = "7c48cae4334d52c94de4f94af133ee75e14eef59a63cae617bcb6e7fa8b5a5bf574f074ab05fcfde9b47a81146908857bfb4e703e9e93f52b394e831e90ef2b8"
-hash-format = "sha512"
-url = "https://cdn.modrinth.com/data/NmYBBHLU/versions/vRi1nvmE/morerelics-1.8.0-forRelics-0.12.13-1.0-1.21.1.jar"
+hash = "59488d85803ac3516f4d21a7f9db7eda62bc3f77"
+hash-format = "sha1"
+mode = "metadata:curseforge"
 
-[update.modrinth]
-mod-id = "NmYBBHLU"
-version = "vRi1nvmE"
+[update.curseforge]
+file-id = 10014604
+project-id = 1269280

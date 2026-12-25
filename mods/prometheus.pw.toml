@@ -1,0 +1,12 @@
+filename = "prometheus-neoforge-1.21.1-1.2.5.jar"
+name = "Prometheus"
+side = "both"
+
+[download]
+hash = "d7360ff8eb9e77c8b3bc62568565c9d8ec82ca83"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9285782
+project-id = 1365195

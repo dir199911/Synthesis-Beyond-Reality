@@ -3,10 +3,10 @@ name = "Soul Fire'd"
 side = "both"
 
 [download]
-hash = "19d07afc330a3a7b67bd17e5ca1ab6046679e14e7d7331bf4be74da6c25d541480c938d81b0b1af1e2c54d29306581d0031ef62225d6c55735723f8f3a8ce5b9"
-hash-format = "sha512"
-url = "https://cdn.modrinth.com/data/d6MhxwRo/versions/j16Kori6/soul-fire-d-neoforge-1.21-6.1.0.jar"
+hash = "877002a5aa386f9011ebc4eb3360a7647ac359d9"
+hash-format = "sha1"
+mode = "metadata:curseforge"
 
-[update.modrinth]
-mod-id = "d6MhxwRo"
-version = "j16Kori6"
+[update.curseforge]
+file-id = 7364962
+project-id = 662413

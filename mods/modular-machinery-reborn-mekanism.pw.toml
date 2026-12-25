@@ -3,10 +3,10 @@ name = "Modular Machinery Reborn Mekanism"
 side = "both"
 
 [download]
-hash = "69de58e8b9454caf88db5b606785bb9daef11cca8eada2b270d45fabf7e09f3f70a82f3b83a937b76bd4634243e992d127b6e3f9a2b7597b201f0fa2b68e7f6e"
-hash-format = "sha512"
-url = "https://cdn.modrinth.com/data/9RrPxPjq/versions/CnMKioau/modular_machinery_reborn_mekanism-1.21.1-3.0.3.jar"
+hash = "a55c88183167ea19e7d7a6159447444cc45b0344"
+hash-format = "sha1"
+mode = "metadata:curseforge"
 
-[update.modrinth]
-mod-id = "9RrPxPjq"
-version = "CnMKioau"
+[update.curseforge]
+file-id = 7731276
+project-id = 1131856

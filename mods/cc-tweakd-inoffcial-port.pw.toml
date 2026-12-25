@@ -1,0 +1,12 @@
+filename = "cc-tweaked-1.21.1-forge-1.122.0.jar"
+name = "CC: Tweaked"
+side = "both"
+
+[download]
+hash = "19fcf36b45d5927c8e5785bbf08c8a58fac4ee6a"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10508341
+project-id = 1247497
