@@ -1,0 +1,91 @@
+{
+  id: "53B9A6E71CB2F437"
+  order_index: 189
+  icon: { count: 1, id: "avaritia:neutron_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 3
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA28C96F712D40"
+      type: "item"
+      item: { count: 1, id: "avaritia:neutron_pile" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA325B09CE4025"
+      type: "item"
+      item: { count: 1, id: "avaritia:neutron_nugget" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA96FB6B9E079B"
+      type: "item"
+      item: { count: 1, id: "avaritia:neutron_ingot" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BA2494A4BB6ABA"
+      type: "item"
+      item: { count: 1, id: "avaritia:crystal_matrix_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA833196078962"
+      type: "item"
+      item: { count: 1, id: "avaritia:refined_coal" }
+      count: 12
+      random_bonus: 12
+      weight: 10.0f
+    }
+    {
+      id: "53BAA8E371BEC213"
+      type: "item"
+      item: { count: 1, id: "avaritia:star_fuel" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAD9494924324A"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_tank" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BA045EC0972B54"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BAC878F55DBD83"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BA535A135BF737"
+      type: "item"
+      item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+      count: 3
+      random_bonus: 2
+      weight: 10.0f
+    }
+  ]
+}

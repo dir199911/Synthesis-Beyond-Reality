@@ -1,0 +1,91 @@
+{
+  id: "53BA5D2A76CC9730"
+  order_index: 247
+  icon: { count: 1, id: "draconicevolution:draconium_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 3
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA4B54C2A5D8CE"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:draconium_dust" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA549F589E2353"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:draconium_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA6EFDD51DA928"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:draconium_core" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA2588826A9E13"
+      type: "item"
+      item: { count: 1, id: "minecraft:nether_star" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BABD7B386C7472"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 8
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BAC64F9E5348A3"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 8
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BAC5841D92A2B3"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BAE0042B3E3476"
+      type: "item"
+      item: { count: 1, id: "minecraft:obsidian" }
+      count: 12
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA2F31A4784DC7"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 16
+      random_bonus: 16
+      weight: 10.0f
+    }
+    {
+      id: "53BA3CDAB2A45555"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 16
+      random_bonus: 8
+      weight: 10.0f
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  id: "53B98BC6B29DC1F0"
+  order_index: 159
+  icon: { count: 1, id: "megacells:sky_steel_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAD6BF6E4075AA"
+      type: "item"
+      item: { count: 1, id: "megacells:sky_steel_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 14.0f
+    }
+    {
+      id: "53BAFF9C732BFAB2"
+      type: "item"
+      item: { count: 1, id: "megacells:sky_osmium_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 14.0f
+    }
+    {
+      id: "53BABD8EDC091650"
+      type: "item"
+      item: { count: 1, id: "megacells:sky_bronze_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 13.0f
+    }
+    {
+      id: "53BA59C9DAA33ED4"
+      type: "item"
+      item: { count: 1, id: "ae2:cell_component_16k" }
+      count: 1
+      random_bonus: 1
+      weight: 12.0f
+    }
+    {
+      id: "53BAF254828F2415"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_smart_dense_cable" }
+      count: 4
+      random_bonus: 4
+      weight: 11.0f
+    }
+    {
+      id: "53BA5D3A25EA84E5"
+      type: "item"
+      item: { count: 1, id: "ae2:calculation_processor" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAEC939ADFBA49"
+      type: "item"
+      item: { count: 1, id: "ae2:engineering_processor" }
+      count: 6
+      random_bonus: 4
+      weight: 9.0f
+    }
+    {
+      id: "53BA76B26D3904BB"
+      type: "item"
+      item: { count: 1, id: "ae2:logic_processor" }
+      count: 6
+      random_bonus: 4
+      weight: 7.0f
+    }
+    {
+      id: "53BA295218B789E8"
+      type: "item"
+      item: { count: 1, id: "ae2:speed_card" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BAC4CC472DC780"
+      type: "item"
+      item: { count: 1, id: "ae2:capacity_card" }
+      count: 2
+      random_bonus: 2
+      weight: 4.0f
+    }
+  ]
+}

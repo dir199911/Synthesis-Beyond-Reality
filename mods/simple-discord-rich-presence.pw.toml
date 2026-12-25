@@ -1,0 +1,12 @@
+filename = "SimpleDiscordRichPresence-neoforge-88.0.1-build.54+mc1.21.1.jar"
+name = "Simple Discord Rich Presence (Forge /  Fabric)"
+side = "both"
+
+[download]
+hash = "3bcccf27fb2f954a81a3984bcb1ee8ea636d7247"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 7505758
+project-id = 334853

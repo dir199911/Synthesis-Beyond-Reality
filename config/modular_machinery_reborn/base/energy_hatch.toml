@@ -1,0 +1,9 @@
+# Synthesis headroom tuning for Modular Machinery Reborn 3.0.27
+# Defaults: small (size=4096, transfer_rate=512), big (size=32768, transfer_rate=8192)
+[small]
+size = 16384
+transfer_rate = 1024
+
+[big]
+size = 262144
+transfer_rate = 32768

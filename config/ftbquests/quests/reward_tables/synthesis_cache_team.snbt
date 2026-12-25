@@ -1,0 +1,91 @@
+{
+  id: "53B95A6EECACEFC7"
+  order_index: 116
+  icon: { count: 1, id: "minecraft:ender_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BADCDC09060028"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 8
+      random_bonus: 8
+      weight: 20.0f
+    }
+    {
+      id: "53BA794392121B5B"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 8
+      random_bonus: 8
+      weight: 18.0f
+    }
+    {
+      id: "53BA1D40B0A05F0E"
+      type: "item"
+      item: { count: 1, id: "minecraft:netherite_scrap" }
+      count: 3
+      random_bonus: 3
+      weight: 15.0f
+    }
+    {
+      id: "53BA62C3364BCECD"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 8
+      random_bonus: 8
+      weight: 13.0f
+    }
+    {
+      id: "53BAE0FDE120DE80"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 24
+      random_bonus: 16
+      weight: 10.0f
+    }
+    {
+      id: "53BAD91FE0CA80C2"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:advanced_feeding_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 8.0f
+    }
+    {
+      id: "53BA3294D048C5A5"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:advanced_refill_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 6.0f
+    }
+    {
+      id: "53BA0B07C4197CB2"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_3" }
+      count: 1
+      random_bonus: 0
+      weight: 5.0f
+    }
+    {
+      id: "53BA1C1CA58B0FE7"
+      type: "item"
+      item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+      count: 2
+      random_bonus: 0
+      weight: 3.0f
+    }
+    {
+      id: "53BA5742EDCA2C3D"
+      type: "item"
+      item: { count: 1, id: "minecraft:totem_of_undying" }
+      count: 1
+      random_bonus: 0
+      weight: 2.0f
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+filename = "enderio-8.2.14-beta.jar"
+name = "Ender IO"
+side = "both"
+
+[download]
+hash = "bb72031e962402ba65dee7bf9e3083280c310b0a"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9636417
+project-id = 64578

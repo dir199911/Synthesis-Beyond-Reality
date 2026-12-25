@@ -1,0 +1,1840 @@
+{
+  id: "53B0012000000055"
+  filename: "synthesis_star"
+  group: "53B0011000000006"
+  order_index: 4
+  icon: {
+    count: 1
+    id: "eternal_starlight:orb_of_prophecy"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_star.png"
+      x: 0.092d
+      y: -0.387d
+      width: 27.048d
+      height: 33.5d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_star.png"
+      x: 0.092d
+      y: -12.519d
+      width: 24.253d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000054001"
+      x: -7.783d
+      y: 3.512d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000054001"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:route_beacon"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054001"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054001"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054002"
+      x: -6.033d
+      y: 3.512d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000054001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054002"
+          type: "item"
+          item: {
+            count: 1
+            id: "explorerscompass:explorerscompass"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054002"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054003"
+      x: -4.283d
+      y: 3.512d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000054002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054003"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:orb_of_prophecy"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054003"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054003"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054004"
+      x: -2.533d
+      y: 3.512d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000054003"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000054004"
+          type: "advancement"
+          advancement: "eternal_starlight:enter_starlight"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054004"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054004"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054005"
+      x: -0.783d
+      y: 3.512d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000054004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054005"
+          type: "item"
+          item: {
+            count: 1
+            id: "naturescompass:naturescompass"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054005"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054005"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054006"
+      x: 0.967d
+      y: 3.512d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000054005"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000054006"
+          type: "advancement"
+          advancement: "eternal_starlight:enter_crystallized_desert"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054006"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054006"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054007"
+      x: 2.717d
+      y: 1.862d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000054006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054007"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:blue_starlight_crystal_shard"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054007"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054007"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054008"
+      x: 2.717d
+      y: 5.163d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000054006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054008"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:red_starlight_crystal_shard"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054008"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054008"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054009"
+      x: 4.467d
+      y: 3.512d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000054007"
+        "53B0013000054008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054009"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:resonant_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054009"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054009"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054010"
+      x: 6.217d
+      y: 3.512d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000054009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054010"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:paper"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054010"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054010"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054011"
+      x: 7.967d
+      y: 3.512d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000054010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054011"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:star_chart"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054011"
+          type: "random"
+          table_id: 6033126044441865690L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054011"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000054011"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000054012"
+      x: -6.033d
+      y: 1.862d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054002"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000054012"
+          type: "advancement"
+          advancement: "eternal_starlight:challenge_gatekeeper"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054012"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054012"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054013"
+      x: -2.533d
+      y: 1.862d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054013"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:starlight_flower"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054013"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054013"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054014"
+      x: -2.533d
+      y: 0.212d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054014"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:seeking_eye"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 16L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054014"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054014"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054015"
+      x: -2.533d
+      y: -1.437d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054014"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000054015"
+          type: "advancement"
+          advancement: "eternal_starlight:enter_golem_forge"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054015"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054015"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054016"
+      x: -2.533d
+      y: -3.088d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054016"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:frozen_tube"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054016"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054016"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054017"
+      x: -2.533d
+      y: -4.738d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054016"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000054017"
+          type: "advancement"
+          advancement: "eternal_starlight:deactivate_energy_block"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054017"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054017"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054018"
+      x: -2.533d
+      y: -6.387d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054017"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000054018"
+          type: "advancement"
+          advancement: "eternal_starlight:kill_golem"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054018"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054018"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054019"
+      x: -2.533d
+      y: -8.037d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054019"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:golem_steel_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054019"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054019"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054020"
+      x: -2.533d
+      y: -9.687d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054020"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:golem_steel_greatsword"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054020"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054020"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054021"
+      x: -2.533d
+      y: 5.163d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054004"
+      ]
+      icon: {
+        count: 1
+        id: "naturescompass:naturescompass"
+      }
+      tasks: [
+        {
+          id: "53B0014000054021"
+          type: "biome"
+          biome: "eternal_starlight:torreya_forest"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054021"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054021"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054022"
+      x: -2.533d
+      y: 6.812d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054022"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:torreya_log"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054022"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054022"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054023"
+      x: -2.533d
+      y: 8.462d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054023"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:raw_amaramber"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054023"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054023"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054024"
+      x: -2.533d
+      y: 10.112d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054024"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:amaramber_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054024"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054024"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054025"
+      x: -2.533d
+      y: 11.763d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054025"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:amaramber_mask"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054025"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054025"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054026"
+      x: 0.967d
+      y: 5.163d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054026"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:tooth_of_hunger"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054026"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054026"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054027"
+      x: 0.967d
+      y: 6.812d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054027"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:dagger_of_hunger"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054027"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054027"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054028"
+      x: 0.967d
+      y: 8.462d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054027"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000054028"
+          type: "advancement"
+          advancement: "eternal_starlight:saturate_dagger_of_hunger"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054028"
+          type: "random"
+          table_id: 6033126044441865690L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054028"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054029"
+      x: 0.967d
+      y: 10.112d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054029"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:cinder_brick"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054029"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054029"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054030"
+      x: 0.967d
+      y: 11.763d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054030"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:crystalborn_catalyst"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054030"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054030"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054031"
+      x: 2.717d
+      y: 0.212d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054031"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:blue_starlight_crystal_lantern"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054031"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054031"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054032"
+      x: 2.717d
+      y: -1.437d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054032"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:orb_of_prophecy"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054032"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054032"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054033"
+      x: 2.717d
+      y: -3.088d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054032"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000054033"
+          type: "advancement"
+          advancement: "eternal_starlight:tame_crystallized_moth"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054033"
+          type: "random"
+          table_id: 6033126044441865690L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054033"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054034"
+      x: 2.717d
+      y: 6.812d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054034"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:red_starlight_crystal_lantern"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054034"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054034"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054035"
+      x: 2.717d
+      y: 8.462d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054035"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:lunaris_cactus_fruit"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054035"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054035"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054036"
+      x: 2.717d
+      y: 10.112d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054036"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:carved_lunaris_cactus_fruit"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054036"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054036"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054037"
+      x: 2.717d
+      y: 11.763d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054036"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000054037"
+          type: "advancement"
+          advancement: "eternal_starlight:summon_grimstone_golem"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054037"
+          type: "random"
+          table_id: 6033126044441865690L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054037"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054038"
+      x: 6.217d
+      y: 1.862d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054010"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000054038"
+          type: "advancement"
+          advancement: "eternal_starlight:witness_meteor_shower"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054038"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054038"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054039"
+      x: 6.217d
+      y: 0.212d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054038"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000054039"
+          type: "advancement"
+          advancement: "eternal_starlight:kill_creteor"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054039"
+          type: "random"
+          table_id: 6033126044441865690L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054039"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+        {
+          id: "53B0016000054039"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000054040"
+      x: 6.217d
+      y: -1.437d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054040"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:aethersent_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054040"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054040"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054041"
+      x: 6.217d
+      y: -3.088d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054041"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:aetherstrike_rocket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054041"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054041"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054042"
+      x: 6.217d
+      y: -4.738d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054041"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000054042"
+          type: "advancement"
+          advancement: "eternal_starlight:summon_aethersent_golem"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054042"
+          type: "random"
+          table_id: 6033126044441865690L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054042"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054043"
+      x: 7.967d
+      y: 5.163d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054043"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:raw_deepsilver"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054043"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054043"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054044"
+      x: 7.967d
+      y: 6.812d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054044"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:deepsilver_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054044"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054044"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054045"
+      x: 7.967d
+      y: 8.462d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054044"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054045"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:deepsilver_pickaxe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054045"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054045"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054046"
+      x: 7.967d
+      y: 10.112d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054046"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:starlit_diamond"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054046"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054046"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000054047"
+      x: 7.967d
+      y: 11.763d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000054046"
+      ]
+      tasks: [
+        {
+          id: "53B0014000054047"
+          type: "item"
+          item: {
+            count: 1
+            id: "eternal_starlight:starlit_diamond_sword"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000054047"
+          type: "random"
+          table_id: 6033126044441865690L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000054047"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

@@ -1,0 +1,91 @@
+{
+  id: "53B94BED42C5DEC1"
+  order_index: 90
+  icon: { count: 1, id: "minecraft:ender_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAA201526971FA"
+      type: "item"
+      item: { count: 1, id: "alltheores:steel_ingot" }
+      count: 16
+      random_bonus: 12
+      weight: 20.0f
+    }
+    {
+      id: "53BA39E2906B5E2D"
+      type: "item"
+      item: { count: 1, id: "alltheores:platinum_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 18.0f
+    }
+    {
+      id: "53BAD84FCDA4ACC8"
+      type: "item"
+      item: { count: 1, id: "mekanism:alloy_infused" }
+      count: 12
+      random_bonus: 8
+      weight: 15.0f
+    }
+    {
+      id: "53BAF87DE3519B4A"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_crystal" }
+      count: 16
+      random_bonus: 12
+      weight: 13.0f
+    }
+    {
+      id: "53BAFBA05CB0C682"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:gold_tank" }
+      count: 2
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BAD60032ABDAE7"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:gold_barrel" }
+      count: 2
+      random_bonus: 1
+      weight: 8.0f
+    }
+    {
+      id: "53BA04297BE7FD0A"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:advanced_pump_upgrade" }
+      count: 2
+      random_bonus: 1
+      weight: 6.0f
+    }
+    {
+      id: "53BA6E7CEE1275A3"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_3" }
+      count: 2
+      random_bonus: 1
+      weight: 5.0f
+    }
+    {
+      id: "53BAA5CF2A7287E5"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:diamond_chest" }
+      count: 1
+      random_bonus: 0
+      weight: 3.0f
+    }
+    {
+      id: "53BAC3D5F1C68F5D"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:diamond_tank" }
+      count: 1
+      random_bonus: 0
+      weight: 2.0f
+    }
+  ]
+}

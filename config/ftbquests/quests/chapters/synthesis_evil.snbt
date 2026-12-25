@@ -1,0 +1,2025 @@
+{
+  id: "53B0012000000038"
+  filename: "synthesis_evil"
+  group: "53B0011000000004"
+  order_index: 10
+  icon: {
+    count: 1
+    id: "evilcraft:blood_infuser"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_evil.png"
+      x: 0.137d
+      y: -0.313d
+      width: 37.545d
+      height: 22.075d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_evil.png"
+      x: 0.137d
+      y: -7.549d
+      width: 33.773d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000037001"
+      x: -13.425d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000037001"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:dark_gem"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037001"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037001"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+        {
+          id: "53B001A000037001"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:dark_gem"
+          }
+          count: 12
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000037002"
+      x: -11.675d
+      y: -4.61d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037002"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:darkened_apple"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037002"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037002"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000037002"
+          type: "random"
+          table_id: 6033002886943513656L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000037003"
+      x: -9.925d
+      y: -4.61d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037003"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:origins_of_darkness"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037003"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037003"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037004"
+      x: -10.8d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037004"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:dark_spike"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 16L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037004"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037004"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037005"
+      x: -9.05d
+      y: -2.135d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000037004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037005"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:blood_extractor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037005"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037005"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037006"
+      x: -7.3d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037006"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:dark_tank"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037006"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037006"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000037006"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000037007"
+      x: -5.55d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037007"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:bucket_blood"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037007"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037007"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037008"
+      x: -3.8d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037008"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:dark_power_gem"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037008"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037008"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+        {
+          id: "53B001A000037008"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:dark_power_gem"
+          }
+          count: 6
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000037009"
+      x: -2.05d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037009"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:flint_and_steel"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037009"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037009"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037010"
+      x: -0.3d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037010"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:hardened_blood_shard"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037010"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037010"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037011"
+      x: 1.45d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037011"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:blood_infusion_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037011"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037011"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037012"
+      x: 4.075d
+      y: -2.135d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000037011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037012"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:blood_infuser"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037012"
+          type: "random"
+          table_id: 6032937950153264833L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037012"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037013"
+      x: 6.7d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037012"
+      ]
+      icon: {
+        count: 1
+        id: "evilcraft:blood_infuser"
+      }
+      tasks: [
+        {
+          id: "53B0014000037013"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "evilcraft:blood_infuser"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037013"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037013"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037014"
+      x: 8.45d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037014"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:spiked_plate"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037014"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037014"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037015"
+      x: 10.2d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037015"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:sanguinary_pedestal_0"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037015"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037015"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037016"
+      x: 11.95d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037015"
+      ]
+      icon: {
+        count: 1
+        id: "evilcraft:spiked_plate"
+      }
+      tasks: [
+        {
+          id: "53B0014000037016"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "evilcraft:spiked_plate"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037016"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037016"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037017"
+      x: 13.7d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000037016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037017"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:sanguinary_pedestal_1"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037017"
+          type: "random"
+          table_id: 6032937950153264833L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037017"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+        {
+          id: "53B0016000037017"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000037018"
+      x: -7.3d
+      y: -3.785d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037018"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:vein_sword"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037018"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037018"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037019"
+      x: -9.925d
+      y: -0.485d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037019"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:spikey_claws"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037019"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037019"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037020"
+      x: -0.3d
+      y: -3.785d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037020"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:blood_chest"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037020"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037020"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037021"
+      x: -2.05d
+      y: -3.785d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037021"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:purifier"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037021"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037021"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037022"
+      x: -3.8d
+      y: -3.785d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037022"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:blook"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037022"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037022"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037023"
+      x: 5.825d
+      y: -4.197d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037023"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:undead_sapling"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037023"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037023"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037024"
+      x: 7.575d
+      y: -4.197d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037024"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:reinforced_undead_planks"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037024"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037024"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037025"
+      x: 9.325d
+      y: -4.197d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037025"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:colossal_blood_chest"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037025"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037025"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037026"
+      x: 4.075d
+      y: 0.34d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037026"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:dark_gem_crushed"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037026"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037026"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037027"
+      x: 4.075d
+      y: 1.99d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037027"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:bowl_of_promises_empty"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037027"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037027"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037028"
+      x: 2.325d
+      y: 1.99d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037028"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:bowl_of_promises_dusted"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037028"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037028"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037029"
+      x: 0.575d
+      y: 1.99d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037029"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:bowl_of_promises_tier0"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037029"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037029"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037030"
+      x: -1.175d
+      y: 1.99d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037030"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:promise_acceptor_iron"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037030"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037030"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037031"
+      x: -2.925d
+      y: 1.99d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037031"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:bowl_of_promises_tier1"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037031"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037031"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037032"
+      x: -4.675d
+      y: 1.99d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037032"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:promise_acceptor_gold"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037032"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037032"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037033"
+      x: -6.425d
+      y: 1.99d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037033"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:bowl_of_promises_tier2"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037033"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037033"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037034"
+      x: -8.175d
+      y: 1.99d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037034"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:promise_acceptor_diamond"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037034"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037034"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037035"
+      x: -9.925d
+      y: 1.99d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037035"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:bowl_of_promises_tier3"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037035"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037035"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037036"
+      x: -4.675d
+      y: 3.64d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037036"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:blood_waxed_coal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037036"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037036"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037037"
+      x: -6.425d
+      y: 3.64d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037037"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:blood_waxed_coal_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037037"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037037"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037038"
+      x: -2.925d
+      y: 3.64d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037038"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:blood_potash"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037038"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037038"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037039"
+      x: -9.925d
+      y: 3.64d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037039"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:corrupted_tear"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037039"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037039"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037040"
+      x: -9.925d
+      y: 5.29d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037040"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:entangled_chalice"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037040"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037040"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037041"
+      x: 5.825d
+      y: -0.072d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037041"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:bloody_cobblestone"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037041"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037041"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037042"
+      x: 7.575d
+      y: -0.072d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037042"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:dark_blood_brick"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037042"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037042"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037043"
+      x: -11.675d
+      y: 1.99d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037043"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:spectral_glasses"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037043"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037043"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037044"
+      x: 5.825d
+      y: 1.99d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037044"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:box_of_eternal_closure"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037044"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037044"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037045"
+      x: 5.825d
+      y: 3.64d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037044"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000037045"
+          type: "advancement"
+          advancement: "evilcraft:closure"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037045"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037045"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037046"
+      x: 5.825d
+      y: 5.29d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000037045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037046"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:spirit_furnace"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037046"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037046"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037047"
+      x: 5.825d
+      y: 6.94d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037046"
+      ]
+      icon: {
+        count: 1
+        id: "evilcraft:spirit_furnace"
+      }
+      tasks: [
+        {
+          id: "53B0014000037047"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "evilcraft:spirit_furnace"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037047"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037047"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037048"
+      x: 7.575d
+      y: 3.64d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037048"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:vengeance_essence"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037048"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037048"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037049"
+      x: 2.325d
+      y: 0.34d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037049"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:vengeance_ring"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037049"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037049"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037050"
+      x: 0.575d
+      y: 0.34d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000037049"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037050"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:vengeance_pickaxe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037050"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037050"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000037051"
+      x: 4.075d
+      y: -4.61d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000037012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000037051"
+          type: "item"
+          item: {
+            count: 1
+            id: "evilcraft:exalted_crafter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000037051"
+          type: "random"
+          table_id: 6033019390155490206L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000037051"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CKC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "K": {
+      "tag": "c:coal_coke"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "kubejs:carbon_frame"
+  }
+}

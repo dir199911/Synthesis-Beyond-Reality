@@ -1,0 +1,12 @@
+filename = "mekmm-1.21.1-1.4.2.jar"
+name = "Mekanism:More Machine"
+side = "both"
+
+[download]
+hash = "7f5ad79707022186dfc5ffd0120150cabd3d333e"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9393169
+project-id = 1275257

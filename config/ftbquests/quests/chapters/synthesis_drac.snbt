@@ -1,0 +1,2293 @@
+{
+  id: "53B0012000000070"
+  filename: "synthesis_drac"
+  group: "53B0011000000008"
+  order_index: 0
+  icon: {
+    count: 1
+    id: "draconicevolution:awakened_core"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_drac.png"
+      x: 0.202d
+      y: -0.33d
+      width: 55.033d
+      height: 29.65d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_drac.png"
+      x: 0.202d
+      y: -10.812d
+      width: 41.219d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000069001"
+      x: -20.862d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000069001"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:draconium_dust"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069001"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069001"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069002"
+      x: -19.112d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069002"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:draconium_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 16L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069002"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B001A000069002"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:draconium_ingot"
+          }
+          count: 8
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000069003"
+      x: -17.362d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069003"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:draconium_core"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069003"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069003"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000069003"
+          type: "random"
+          table_id: 6032936658239086273L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B001A000069003"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:draconium_core"
+          }
+          count: 4
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000069004"
+      x: -15.612d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069004"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:nether_star"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069004"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069005"
+      x: -13.862d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069005"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:wyvern_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069005"
+          type: "random"
+          table_id: 6033337486026387516L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069005"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069006"
+      x: -12.112d
+      y: -1.38d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000069005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069006"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:wyvern_energy_core"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069006"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069006"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069007"
+      x: -10.362d
+      y: -1.38d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000069006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069007"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:energy_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069007"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069007"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069008"
+      x: -8.612d
+      y: -1.38d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000069007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069008"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:particle_generator"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069008"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069008"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069009"
+      x: -6.862d
+      y: -1.38d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000069008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069009"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:energy_core_stabilizer"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069009"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069009"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069010"
+      x: -5.112d
+      y: -1.38d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000069009"
+      ]
+      icon: {
+        count: 1
+        id: "draconicevolution:energy_core"
+      }
+      tasks: [
+        {
+          id: "53B0014000069010"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "draconicevolution:energy_core"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069010"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069010"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069011"
+      x: -3.362d
+      y: -1.38d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069011"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:energy_pylon"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069011"
+          type: "random"
+          table_id: 6033337486026387516L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069011"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069012"
+      x: -1.612d
+      y: -1.38d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069012"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:glass"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069012"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069012"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069013"
+      x: 0.138d
+      y: -1.38d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069013"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:flux_gate"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069013"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069013"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069014"
+      x: 1.888d
+      y: -1.38d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069013"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:map"
+      }
+      tasks: [
+        {
+          id: "53B0014000069014"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069014"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000069015"
+      x: -12.112d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069015"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:crafting_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069015"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069015"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069016"
+      x: -10.362d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069016"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:basic_crafting_injector"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069016"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069016"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069017"
+      x: -8.612d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069016"
+      ]
+      icon: {
+        count: 1
+        id: "draconicevolution:basic_crafting_injector"
+      }
+      tasks: [
+        {
+          id: "53B0014000069017"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "draconicevolution:basic_crafting_injector"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069017"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069017"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069018"
+      x: -6.862d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069018"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:basic_crafting_injector"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069018"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069018"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069019"
+      x: -5.112d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069019"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:diamond"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069019"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069019"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069020"
+      x: -3.362d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069020"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:wyvern_crafting_injector"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069020"
+          type: "random"
+          table_id: 6033337486026387516L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069020"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069021"
+      x: -1.612d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069021"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:wyvern_crafting_injector"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069021"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069021"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069022"
+      x: 0.138d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069022"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:end_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069022"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069022"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069023"
+      x: 1.888d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069023"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:dragon_heart"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069023"
+          type: "random"
+          table_id: 6033337486026387516L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069023"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000069023"
+          type: "random"
+          table_id: 6032929816574465805L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000069024"
+      x: 3.638d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069014"
+        "53B0013000069023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069024"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:draconium_block"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069024"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069024"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069025"
+      x: 5.388d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069025"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:awakened_draconium_block"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069025"
+          type: "random"
+          table_id: 6033237087779329840L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069025"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0019000069025"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:wyvern_wireless_crystal"
+          }
+          count: 8
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000069026"
+      x: 7.138d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069026"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:awakened_draconium_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069026"
+          type: "random"
+          table_id: 6032882195146737520L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069026"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B001A000069026"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:awakened_draconium_ingot"
+          }
+          count: 4
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000069027"
+      x: 8.888d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069027"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:wyvern_core"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069027"
+          type: "random"
+          table_id: 6032882195146737520L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069027"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069028"
+      x: 10.638d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069028"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:awakened_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069028"
+          type: "random"
+          table_id: 6032882195146737520L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069028"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069029"
+      x: 12.388d
+      y: -1.38d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069029"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:wyvern_crafting_injector"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069029"
+          type: "random"
+          table_id: 6032882195146737520L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069029"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069030"
+      x: 14.138d
+      y: -1.38d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069030"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:awakened_crafting_injector"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069030"
+          type: "random"
+          table_id: 6033044593773252853L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069030"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0019000069030"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:draconic_wireless_crystal"
+          }
+          count: 8
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000069031"
+      x: 15.888d
+      y: -1.38d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069031"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:awakened_crafting_injector"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 12L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069031"
+          type: "random"
+          table_id: 6032882195146737520L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069031"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069032"
+      x: 17.638d
+      y: -1.38d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069032"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:awakened_core"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069032"
+          type: "random"
+          table_id: 6032882195146737520L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069032"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069033"
+      x: 12.388d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069033"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:dislocator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069033"
+          type: "random"
+          table_id: 6032882195146737520L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069033"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069034"
+      x: 14.138d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069033"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:map"
+      }
+      tasks: [
+        {
+          id: "53B0014000069034"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069034"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000069035"
+      x: 15.888d
+      y: 1.92d
+      shape: "octagon"
+      size: 1.5d
+      optional: false
+      dependencies: [
+        "53B0013000069034"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:map"
+      }
+      tasks: [
+        {
+          id: "53B0014000069035"
+          type: "kill"
+          entity: "draconicevolution:draconic_guardian"
+          value: 1L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069035"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000069036"
+      x: 17.638d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069036"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:chaos_shard"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069036"
+          type: "random"
+          table_id: 6033044593773252853L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069036"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000069036"
+          type: "random"
+          table_id: 6032929816574465805L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000069036"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:item_draconic_energy"
+          }
+          count: 4
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000069037"
+      x: 19.388d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000069032"
+        "53B0013000069036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069037"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:large_chaos_frag"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 5L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069037"
+          type: "random"
+          table_id: 6032882195146737520L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069037"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069038"
+      x: 21.138d
+      y: 0.27d
+      shape: "octagon"
+      size: 1.5d
+      optional: false
+      dependencies: [
+        "53B0013000069037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069038"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:chaotic_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069038"
+          type: "random"
+          table_id: 6033067984138799212L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069038"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000069038"
+          type: "random"
+          table_id: 6032929816574465805L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000069038"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:chaotic_bow"
+          }
+          count: 1
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000069039"
+      x: -3.362d
+      y: -3.03d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069039"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:basic_io_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069039"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069039"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069040"
+      x: -3.362d
+      y: -4.68d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069040"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:crystal_binder"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069040"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069040"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069041"
+      x: -3.362d
+      y: -6.33d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069041"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:basic_relay_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069041"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069041"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069042"
+      x: -3.362d
+      y: -7.98d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069042"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:basic_wireless_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069042"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069042"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069043"
+      x: 0.138d
+      y: -3.03d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069043"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:potentiometer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069043"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069043"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069044"
+      x: 0.138d
+      y: -4.68d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069044"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:energy_transfuser"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069044"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069044"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069045"
+      x: 0.138d
+      y: -6.33d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069044"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069045"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:wyvern_capacitor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069045"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069045"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069046"
+      x: -1.612d
+      y: 3.57d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069046"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:wyvern_chestpiece"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069046"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069046"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069047"
+      x: -1.612d
+      y: 5.22d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069046"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069047"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:item_wyvern_energy"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069047"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069047"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069048"
+      x: -1.612d
+      y: 6.87d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069047"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069048"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:item_wyvern_shield_control"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069048"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069048"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069049"
+      x: -1.612d
+      y: 8.52d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069048"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069049"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:item_wyvern_shield_capacity"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069049"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069049"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069050"
+      x: -1.612d
+      y: 10.17d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069049"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069050"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:item_wyvern_shield_recovery"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069050"
+          type: "random"
+          table_id: 6033147189505440650L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069050"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069051"
+      x: 12.388d
+      y: 3.57d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069051"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:advanced_dislocator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069051"
+          type: "random"
+          table_id: 6032882195146737520L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069051"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069052"
+      x: 12.388d
+      y: 5.22d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069051"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069052"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:dislocator_pedestal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069052"
+          type: "random"
+          table_id: 6032882195146737520L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069052"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069053"
+      x: 12.388d
+      y: 6.87d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069052"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069053"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:dislocation_inhibitor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069053"
+          type: "random"
+          table_id: 6032882195146737520L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069053"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069054"
+      x: 21.138d
+      y: 1.92d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069054"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:chaotic_crafting_injector"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069054"
+          type: "random"
+          table_id: 6033071440809716344L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069054"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+        {
+          id: "53B0019000069054"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:item_chaotic_energy"
+          }
+          count: 4
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000069055"
+      x: 21.138d
+      y: 3.57d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000069054"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069055"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:chaotic_energy_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069055"
+          type: "random"
+          table_id: 6032882195146737520L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069055"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000069056"
+      x: 21.138d
+      y: 5.22d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000069055"
+      ]
+      tasks: [
+        {
+          id: "53B0014000069056"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:chaotic_capacitor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000069056"
+          type: "random"
+          table_id: 6033067984138799212L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000069056"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+        {
+          id: "53B0019000069056"
+          type: "item"
+          item: {
+            count: 1
+            id: "draconicevolution:chaotic_axe"
+          }
+          count: 1
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

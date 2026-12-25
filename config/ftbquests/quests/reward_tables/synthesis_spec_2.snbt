@@ -1,0 +1,91 @@
+{
+  id: "53B9B3CB8DBD42B7"
+  order_index: 70
+  icon: { count: 1, id: "spectrum:topaz_shard" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA58DA11A4B24B"
+      type: "item"
+      item: { count: 1, id: "spectrum:topaz_shard" }
+      count: 4
+      random_bonus: 4
+      weight: 14.0f
+    }
+    {
+      id: "53BA6444A9EA797F"
+      type: "item"
+      item: { count: 1, id: "spectrum:citrine_shard" }
+      count: 4
+      random_bonus: 4
+      weight: 14.0f
+    }
+    {
+      id: "53BAF749535F83CD"
+      type: "item"
+      item: { count: 1, id: "spectrum:amethyst_powder" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BA0360A79CEC7B"
+      type: "item"
+      item: { count: 1, id: "spectrum:shimmerstone_gem" }
+      count: 3
+      random_bonus: 3
+      weight: 12.0f
+    }
+    {
+      id: "53BAF409216929A2"
+      type: "item"
+      item: { count: 1, id: "spectrum:neolith" }
+      count: 6
+      random_bonus: 6
+      weight: 11.0f
+    }
+    {
+      id: "53BA40007A35B154"
+      type: "item"
+      item: { count: 1, id: "spectrum:vegetal" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA6BC96766923B"
+      type: "item"
+      item: { count: 1, id: "minecraft:amethyst_shard" }
+      count: 6
+      random_bonus: 6
+      weight: 9.0f
+    }
+    {
+      id: "53BA57441360F901"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 7.0f
+    }
+    {
+      id: "53BA598DBAF80A81"
+      type: "item"
+      item: { count: 1, id: "minecraft:glowstone_dust" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BAB9611372898F"
+      type: "item"
+      item: { count: 1, id: "minecraft:lapis_lazuli" }
+      count: 6
+      random_bonus: 6
+      weight: 4.0f
+    }
+  ]
+}

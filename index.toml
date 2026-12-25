@@ -1,0 +1,4416 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/aaron.pw.toml"
+hash = "36f5937ad1a8a4285d4eea56c269aa64902bdaa98ebda1de2b69e46cab676e7e"
+metafile = true
+
+[[files]]
+file = "mods/actually-additions.pw.toml"
+hash = "c0e5564bb0b3524815428ed0d6ce64c8be82fa28d344d0c22dd8dcdc8899e141"
+metafile = true
+
+[[files]]
+file = "mods/advancedae.pw.toml"
+hash = "f9264db5c244d989ecdab138ef6dace43d9fc338873b1c7bb93c5ce9da447c33"
+metafile = true
+
+[[files]]
+file = "mods/advanced-loot-info.pw.toml"
+hash = "1a0913f98cce82a907834fc8cd8613374720792e95622b91edaf9411892c4093"
+metafile = true
+
+[[files]]
+file = "mods/ae2-jei-integration.pw.toml"
+hash = "19c80d8888508d9a1bc44747d06bb77243885c61980b69ab059e824c8a5062a5"
+metafile = true
+
+[[files]]
+file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
+hash = "8d4c57e0bd2f11cce3b61d7630ffb2fec62075dba53ec31c5084869fa27a5c2a"
+metafile = true
+
+[[files]]
+file = "mods/allthemodium.pw.toml"
+hash = "f790081bcf54966c8d4569dde958b696b137258541d516bebd3c7528e7a497bd"
+metafile = true
+
+[[files]]
+file = "mods/allthemorehammers.pw.toml"
+hash = "1509c66e7cf53ba5f735776a69acb4b43efe41910944a533e4f776a7469d321d"
+metafile = true
+
+[[files]]
+file = "mods/ato.pw.toml"
+hash = "ee7a9008f8edbbe3d0daec7417ee65cbfb6c88f4ca7746a206f5b14511c1b43d"
+metafile = true
+
+[[files]]
+file = "mods/almostunified.pw.toml"
+hash = "e82a612babcc19bad33dfb0f35a246659420d3519a03afdaff83f64a9fc6ee1e"
+metafile = true
+
+[[files]]
+file = "mods/almost-unified-ie.pw.toml"
+hash = "85f002d850228eb59abbd4278bfac32867628703f7fcc3a9d0856e6b533a08dd"
+metafile = true
+
+[[files]]
+file = "mods/apotheosis.pw.toml"
+hash = "e8a5fb7d2d38e98b5340b4c38ca5400853bf00160951d7d849875527fdcc2c9e"
+metafile = true
+
+[[files]]
+file = "mods/apothic-attributes.pw.toml"
+hash = "32272e50dc2f6cea07fecd000b1bc27333efce6630d2c0e3b78420895a15ad99"
+metafile = true
+
+[[files]]
+file = "mods/apothic-enchanting.pw.toml"
+hash = "8d77fcf6b20a87a96ee3693e7c19dfa8e6ff81dd7c469d3968e9995b90b4088e"
+metafile = true
+
+[[files]]
+file = "mods/apothic-spawners.pw.toml"
+hash = "4e331ca155e1622da8e98d57b78711234877d2bef7185b00d323e864556c0249"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "bf3fcaef1c1c0e17b4b0dfc63529e9d7ed216ff33af7278a8eeccadb1366a792"
+metafile = true
+
+[[files]]
+file = "mods/applied-mekanistics.pw.toml"
+hash = "11983da06abaef63f58c57de2758fc0173a4e142bf8f266c4af758717e93c9bb"
+metafile = true
+
+[[files]]
+file = "mods/applied-energistics-2.pw.toml"
+hash = "8f735f683791e6fb71dcf047edf8baa943106e987c2c26f28d21471f4a0c189c"
+metafile = true
+
+[[files]]
+file = "mods/applied-pneumatics.pw.toml"
+hash = "b724e03d85c1672072825a93779862039ed89420ece771179dc2ac96a79b6f08"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "a620bf3ef679899612652f30486ae400d7df02dd5f1e4acf3fc8792d18a97272"
+metafile = true
+
+[[files]]
+file = "mods/ars-nouveaus-flavors-delight.pw.toml"
+hash = "6db300d6cad45f419fc7fa0897ea5efa4151bfee100b166a0850b9d30457c18e"
+metafile = true
+
+[[files]]
+file = "mods/ars-energistique.pw.toml"
+hash = "5baef89834e35b4a77a119e8c266a27c520e445b0f413fc93c897aab24aa9dba"
+metafile = true
+
+[[files]]
+file = "mods/ars-elemental.pw.toml"
+hash = "2ad4c50beab6093cd84f54ff5a9abf2ad2db67bf77610acfbb88af324a8fd5f2"
+metafile = true
+
+[[files]]
+file = "mods/ars-nouveau.pw.toml"
+hash = "7d6ae5c7454729ba34951f94d09341aac75591f6f333da47341d6b6cce63724b"
+metafile = true
+
+[[files]]
+file = "mods/ars-ocultas.pw.toml"
+hash = "cb513b91015507451969f952deb25b10115e0b069fc85e6831903edd169a025a"
+metafile = true
+
+[[files]]
+file = "mods/artifacts.pw.toml"
+hash = "aa1fca4f79d50c7450e2ea850bada1a6619f327b65221e0a1b09021673ed4e51"
+metafile = true
+
+[[files]]
+file = "mods/athena.pw.toml"
+hash = "4b9228ace2a3b469da4510826b475cdc5e20c81af9f3306136d788af6d48f6c5"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "a5ca31644200a575aada63e67446e85417b43df2c8b8700b54062c7fa2aa2b4e"
+metafile = true
+
+[[files]]
+file = "mods/brandons-core.pw.toml"
+hash = "20fd726504d5ac7aa7900ab2c765b024257c15554f47f4d452e2923f155978fc"
+metafile = true
+
+[[files]]
+file = "mods/charging-gadgets.pw.toml"
+hash = "86b33a7c2bbcc052299cda5911170baec772b2d2927a52277f672a65c549d795"
+metafile = true
+
+[[files]]
+file = "mods/chipped.pw.toml"
+hash = "957295ce39df76ec2cab6118d352def784ae9fbe127ca15e8c14a256bf645b57"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "5d967cfeeae53e8e70cda718b1aac2f59a71797d2302cbb37a2fa081222ac1e6"
+metafile = true
+
+[[files]]
+file = "mods/codechicken-lib-1-8.pw.toml"
+hash = "3454945b9a06be7b4877399571d5542b7790853bb862726790a77ccc24000d59"
+metafile = true
+
+[[files]]
+file = "mods/common-capabilities.pw.toml"
+hash = "e6b5a8be4eada89e778e878bef9ec7d7121cc08baab069dda91eddacfca60cca"
+metafile = true
+
+[[files]]
+file = "mods/cooking-for-blockheads.pw.toml"
+hash = "0fd92249b81ac3b8da43300bd679efba74832d8e5413332e2b031d35f735d5c7"
+metafile = true
+
+[[files]]
+file = "mods/crafting-on-a-stick.pw.toml"
+hash = "27af1fc4a97c9dbfdd6ac700b49413be124f9f6390f7ebc0110f5599b4d58b50"
+metafile = true
+
+[[files]]
+file = "mods/crafttweaker.pw.toml"
+hash = "58916e78f4e63fe79ba5b252d4d5773769c16cb33a753ad45652dda76da77c15"
+metafile = true
+
+[[files]]
+file = "mods/cucumber.pw.toml"
+hash = "dd85aab90db854235bcca918c21bf2b1b40b52ffee86070c4a02896a0b49d47e"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "fefa894e6a19cc7e55e80341b624da881be2e64cd9229f3285132761ffb1d11c"
+metafile = true
+
+[[files]]
+file = "mods/cyclops-core.pw.toml"
+hash = "f9ecb8ce87220a0ce1f807d504458f402ff8b1baf0248db853b21c06d1164293"
+metafile = true
+
+[[files]]
+file = "mods/dis-enchanting-table.pw.toml"
+hash = "9982b60240ec1ddfc3eb520c288130a58e0c2d522b528367c91c8e0046407171"
+metafile = true
+
+[[files]]
+file = "mods/draconicadditions.pw.toml"
+hash = "fd1dd730e392372acc37c47285774f2e02483bcb350b7a12dbda193b7c2311ef"
+metafile = true
+
+[[files]]
+file = "mods/draconic-evolution.pw.toml"
+hash = "349f57ea7d0937fdd9a046810e3eebb86ee86390cab83011d39260719e504062"
+metafile = true
+
+[[files]]
+file = "mods/easy-villagers.pw.toml"
+hash = "b279b3ac46778238f81092451356e0a1031f446a6c193a7a77fe16d1386ff525"
+metafile = true
+
+[[files]]
+file = "mods/easy-craft-tweaker.pw.toml"
+hash = "330e32eacc8cadad297ffed4f41da702615058f54c3902bcd562d8514dd43db7"
+metafile = true
+
+[[files]]
+file = "mods/enchanted-witchcraft.pw.toml"
+hash = "e86964e6fb9779e78a17a168d77a01f031eb8fe4061c6b355ff2a041c5c58921"
+metafile = true
+
+[[files]]
+file = "mods/enchanting-infuser.pw.toml"
+hash = "ca668753e1bc082c0c631e93e89f7cda340614eb9dd47b2dc8c2fe1419fba61f"
+metafile = true
+
+[[files]]
+file = "mods/ender-io.pw.toml"
+hash = "b1e1c075e51b9e506da27a6552471610dfc13d566055690dad2b52c2b2110713"
+metafile = true
+
+[[files]]
+file = "mods/engineers-delight.pw.toml"
+hash = "fb954ed9b6df809b15855f2cbc4c0ff506beb7c118cce3ebc5229ac8e7dccc84"
+metafile = true
+
+[[files]]
+file = "mods/eternal-starlight.pw.toml"
+hash = "9499ebefe41c5e538ab61bcc3f2328061ea3c0c5edbe7b86a59b4a8a169a2b49"
+metafile = true
+
+[[files]]
+file = "mods/evilcraft.pw.toml"
+hash = "d49b1899f61be519e7766b0e681a6674f46d954e4e8b659b973a56bfa87a3d33"
+metafile = true
+
+[[files]]
+file = "mods/explorers-compass.pw.toml"
+hash = "ae10d0614ddb5d190806b6aaed50ed94d1d68e80fcbab5d1654c8a909c8f5ce2"
+metafile = true
+
+[[files]]
+file = "mods/ex-pattern-provider.pw.toml"
+hash = "bb4177c1e8d24060cd71b31c0f3da53f4c8b987819d34025ed1e762db2c3f55c"
+metafile = true
+
+[[files]]
+file = "mods/extreme-reactors.pw.toml"
+hash = "2a051ad075533d6735d8e485d49b482786af4f41cbecd6e0db139bcc4962d316"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "a03dd8477c486683b164751307c94c04667db22f8d4e9739003ca80b3099cd8c"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore.pw.toml"
+hash = "9a4d4929f47c2e48f6d98b33f2a304a75ff6eeeba7e7d673f233b8582f90255a"
+metafile = true
+
+[[files]]
+file = "mods/forbidden-arcanus.pw.toml"
+hash = "25ec9cefb9447bc2014cebd4e39cf9a6e3e3b295bf0afb0e54b7b4f35d1e1d36"
+metafile = true
+
+[[files]]
+file = "mods/ftb-essentials.pw.toml"
+hash = "6d3957319447d002d25973aa856ae6753f3a227b5d70cdf379648e02bc33ac1c"
+metafile = true
+
+[[files]]
+file = "mods/ftb-filter-system.pw.toml"
+hash = "48d7ba102394e19456a9b5c4eca4810aeda57518c7965efd7d690c650fa11733"
+metafile = true
+
+[[files]]
+file = "mods/ftb-jei-extras.pw.toml"
+hash = "675a77796e53a8f531c4658308aa314853812d41816b2fd003c0081e96ef8dcd"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "11bad3ada0410be09b7afb5b887d9a610e1a2d67f70cf858b2492d52417b672e"
+metafile = true
+
+[[files]]
+file = "mods/ftb-materials.pw.toml"
+hash = "2b24c5268be3985a0473c5ce72a889b12f6cbb8daf8f5e80dcd43ff55c55653a"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-forge.pw.toml"
+hash = "cee224b96f2f6131f5bbaf88800c5dff103d5a1682550435ef799a8172332a8f"
+metafile = true
+
+[[files]]
+file = "mods/ftb-stuff-things.pw.toml"
+hash = "3cecef7328d0b898e4ab3515a385ebda63a9e5f40f6ba36b5acf5c82421e1eeb"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "490f57b2747e5bb3ae045df1958c4b4a88fef0fb8ed0be054846b7b13222a83a"
+metafile = true
+
+[[files]]
+file = "mods/ftb-ultimine-forge.pw.toml"
+hash = "bba50b24e11c24d74ff89fa9d2b1ab0d25ed85dd867d5c25f8201f4aa6213cfa"
+metafile = true
+
+[[files]]
+file = "mods/ftb-xmod-compat.pw.toml"
+hash = "13f556e5d447c558ab7b8527041767f0140ffe5f4e7bdf53a814d26237f87fcf"
+metafile = true
+
+[[files]]
+file = "mods/functional-storage.pw.toml"
+hash = "5da5aa871f5a969dede1ac9b8d69023782bcf114e4b1c925e352885c99c35b4d"
+metafile = true
+
+[[files]]
+file = "mods/gateways-to-eternity.pw.toml"
+hash = "b7887cd799548df6481f6ea78c5bb16b92c855c54f2a3da1fcdc555f832f073d"
+metafile = true
+
+[[files]]
+file = "mods/gaze-a-malum-addon.pw.toml"
+hash = "21069a7d6613f58adebe14099a4e9064b01d7312ae69cd6ab14253af1ab8d2ce"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "36b173831d54c115fdb485d6d28391b414e5e3abba5a6da51b61a1ee32bd3de2"
+metafile = true
+
+[[files]]
+file = "mods/genetics-resequenced.pw.toml"
+hash = "f9bd13e79018e15e017746521df82b16370493fd3f64942980e29735fcd3027d"
+metafile = true
+
+[[files]]
+file = "mods/glodium.pw.toml"
+hash = "262f59195db0142d2e330851d91b6cb72726407d9a4f5da0bdad4ea244efb2a3"
+metafile = true
+
+[[files]]
+file = "mods/ender-io-grinding-ball-additions.pw.toml"
+hash = "4a4ed35c760361255d984db2c9066f4dd26a94c74606c94f974727c71b743fc5"
+metafile = true
+
+[[files]]
+file = "mods/guideme.pw.toml"
+hash = "68c162e4a8e36260897d621f8beaaa410bfe42326b9f682338e20561b41256b8"
+metafile = true
+
+[[files]]
+file = "mods/industrial-foregoing-more-upgrade-plugins.pw.toml"
+hash = "1b99fa0a4d9c1163ffe8386bb2185d0cf7c09ea06d3368f62b3bf9da0f495898"
+metafile = true
+
+[[files]]
+file = "mods/immersive-engineering.pw.toml"
+hash = "c49292a8504f73c2ccb0c0e88edc14092510a1b03146c2e72a4c0b64ca7dfdfa"
+metafile = true
+
+[[files]]
+file = "mods/immersive-petroleum.pw.toml"
+hash = "ac9631f3d10a6a6e6e841558c627032a98283dabcfb4061779fbbb1c95b56cd0"
+metafile = true
+
+[[files]]
+file = "mods/immersive-optimization.pw.toml"
+hash = "9f2c644b1d0afee0558b9b54b5acea8e58e8509f27f9d6b88e1fcdc4fd0d821c"
+metafile = true
+
+[[files]]
+file = "mods/industrial-foregoing-souls.pw.toml"
+hash = "027167c23c04d0e12d2987c31c3996d34c8f6fc4106b6eaaccd3d86b89df295b"
+metafile = true
+
+[[files]]
+file = "mods/industrial-foregoing.pw.toml"
+hash = "96f3a436519a245dcbf3f949670bce61441fa8bd3c0f49c114586785a01ad740"
+metafile = true
+
+[[files]]
+file = "mods/enchanting-infuser-x-apotheosis-patch.pw.toml"
+hash = "3305001d3e24b5645041b84f062f39b4769b33f221236b8c769ecabd20907212"
+metafile = true
+
+[[files]]
+file = "mods/integrated-crafting.pw.toml"
+hash = "f22810eb4043844459f5040dec97b3d7e9eed1282a7d3abb90b64adce2df8632"
+metafile = true
+
+[[files]]
+file = "mods/integrated-dynamics.pw.toml"
+hash = "bf923b777be848836eebd53f4e8d17e736be237c27c3855bfa05d0968b24de4c"
+metafile = true
+
+[[files]]
+file = "mods/integrated-terminals.pw.toml"
+hash = "209380b6c0fdef1ff5070de4d6418606a40cb37724015fdd3372ab5cf37fa74c"
+metafile = true
+
+[[files]]
+file = "mods/integrated-tunnels.pw.toml"
+hash = "99d5521ed2b441ce5004491f72e623f35d5d4304b506f7c26eb91947bc872837"
+metafile = true
+
+[[files]]
+file = "mods/iron-furnaces.pw.toml"
+hash = "101d54f9f51bf6a315dfc7d4ea48f227e2efc23cc67f5e9feda8de9df998d59e"
+metafile = true
+
+[[files]]
+file = "mods/iron-jetpacks.pw.toml"
+hash = "5f9d356de084858a906a24f50cb2978aa8401984014693b9deca8e7bd96f25d6"
+metafile = true
+
+[[files]]
+file = "mods/apotheosis-x-irons-spellbooks-compat.pw.toml"
+hash = "c57d83062b5648b3988e86ef2003de39929100c8bf06aa2bbfedc7bbbdcf4b3f"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "55c7715d4f65fe5e42a94b1b16f44375fa7c2b27b48b008c260878feddbfcaec"
+metafile = true
+
+[[files]]
+file = "mods/irons-spells-n-spellbooks.pw.toml"
+hash = "79d339529a18cf57e0fda0b9a001a9e765249cf4f858aafdf3fc6b7d2fe5be86"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "9f8ef5c647e32208c4e28df51bcd01a4d1a1d2f4628b82627d5be3ece3f24ac4"
+metafile = true
+
+[[files]]
+file = "mods/jdte.pw.toml"
+hash = "5f5d1366a242b083033f6be93faf8ea0f95557d15457b47bd580dfb4f008771f"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "83b816009725c6d08460e7c5a2ce71b28505289d61c7c4ad6f1c4378ab666411"
+metafile = true
+
+[[files]]
+file = "mods/jei-malum.pw.toml"
+hash = "7050b7eab0322793ee641063e873e65606606b3b5f5e15c82902b1f967bf1a67"
+metafile = true
+
+[[files]]
+file = "mods/just-dire-things.pw.toml"
+hash = "2c0d5b14373be4757cd3950991a039e784b5bb8bd533cf4b76906b496f97e56a"
+metafile = true
+
+[[files]]
+file = "mods/just-dyna-things.pw.toml"
+hash = "98c7b3b6510a9a1ecede35249114afcb87d65c7309f912c3acf17fe35605c0f1"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-mekanism-multiblocks.pw.toml"
+hash = "6fcc170ab857d1c1453a67d616a84c7822bfd5dbae26045df0cb4687c6619380"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "cae027e42b819d0ec202a8faae91a8a4edc368593ab7e3b3ae818198a6318916"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "b6cdbd36c8cff90939d3f9b163f5b0826167c158f8d2a3445f0d9b84acd8f831"
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "0125b634a397c5f32d38288960e32405adb89f064c06b00284664f84588dfa6f"
+metafile = true
+
+[[files]]
+file = "mods/lodestone.pw.toml"
+hash = "afbe5dcdf5d77f3554ce8f50736ee0c8d9b1964254ea349e4cbc7ae57eab6f28"
+metafile = true
+
+[[files]]
+file = "mods/lendercataclysm.pw.toml"
+hash = "12935130f08d0ad50a746bf874564530f15b93dd562c70cd14d1fa53e1f6acdf"
+metafile = true
+
+[[files]]
+file = "mods/malum.pw.toml"
+hash = "78629303b45521a4c70655c51559ab076f1bf6479f96af7b00dc37d9cee66a1a"
+metafile = true
+
+[[files]]
+file = "mods/mega-cells.pw.toml"
+hash = "0f9791219b7bcef1811315cf6234f0b177c60df6669928748238065a7aa69e64"
+metafile = true
+
+[[files]]
+file = "mods/mekanism.pw.toml"
+hash = "7716c67fbb1b69d4081a5c537498ecaefd4f1679abeaaf85b3db6e10a3ee3ad7"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-generators.pw.toml"
+hash = "ab8f4e08f0619d9a0b501833ecd3069617745d234cacfa6b0966af59e64b3ebc"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-tools.pw.toml"
+hash = "36057baffc70130f4a23d070936435cc4550c590e0c9754ca6682c4c2c77e9fc"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-weapons.pw.toml"
+hash = "52c93264ba82778ad51b74e6e6e1fd06ce6c1a2471d741a0cf5c084c00ac310b"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-extras.pw.toml"
+hash = "6f8f5c6c95577d7c512e3628721645d99e947ad44f760b5505425f97a43c5b2d"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-more-machine.pw.toml"
+hash = "83a97bfb68f35b58174892fb03f7a4cef379db3420be96a0d3bced20132fce91"
+metafile = true
+
+[[files]]
+file = "mods/merequester.pw.toml"
+hash = "3bb028e8ac8ed5dd6fcd098a9decbfecdc161054c6e73ba7713c897d2b3e027c"
+metafile = true
+
+[[files]]
+file = "mods/multipart-machines-grinding.pw.toml"
+hash = "5519821962c2cd839b982296c68904913d7db5f877b0b2e7153ee019a5850251"
+metafile = true
+
+[[files]]
+file = "mods/mob-grinding-utils.pw.toml"
+hash = "a3c7aa916aa1be65d7cfb9f00dc59ce8097b023a92c59a06e65cb7465a90efc7"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "d823b9f280b4c5fb434cecd6b712e97d6013ca646f2ccf52d10d16acdba42276"
+metafile = true
+
+[[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "98a28617a35874f0ad6ec9c240113eb41547a3173eb4fcfa32616f6c99d1869f"
+metafile = true
+
+[[files]]
+file = "mods/modopedia.pw.toml"
+hash = "f37822d590be267eff96a7886974b1e4cdc6d30279733b874c9d6f63d11748d3"
+metafile = true
+
+[[files]]
+file = "mods/modular-forcefields.pw.toml"
+hash = "3aeac6aa2ff9d183d14594975b0e0e28726011c806594f1e9cc18aae6706729c"
+metafile = true
+
+[[files]]
+file = "mods/monolib.pw.toml"
+hash = "4f8ff04e5132ec0648f64532e21534898cfd8ebc12484f7ee1636c07a17f1e1c"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "411083ebc480681b6204e9e6cf1a27b01209104c21c1a604f6eb94cd3d366a57"
+metafile = true
+
+[[files]]
+file = "mods/natures-aura.pw.toml"
+hash = "d933a156d9563ff65df4e28aea0422e687ab782848f92b5697933fd3d37dfa7f"
+metafile = true
+
+[[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "afdee1dd42a6754147303df4c59d0deaf4fab550fd88bccc56cb1a2da28e962c"
+metafile = true
+
+[[files]]
+file = "mods/occultism.pw.toml"
+hash = "a5b7ea65b483a7e8630c2afc125c1dc35c6572c4c6fb0ab99a0c11cf2a30b75b"
+metafile = true
+
+[[files]]
+file = "mods/shatterbyte-lib.pw.toml"
+hash = "9fcdde694872c32f147d2749c1396c06d9a1dcea70dfefc53cb474581dd43afb"
+metafile = true
+
+[[files]]
+file = "mods/oritech.pw.toml"
+hash = "e6b3212e188fb9abc460aa25c7a9639004e79e6a750f02f39c95126ab3fe6bb6"
+metafile = true
+
+[[files]]
+file = "mods/oritech-things.pw.toml"
+hash = "fffddefcb0a26c5bd2e09658b3e1e6aa77a83aebdf807049c08b34de933907ff"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "299241fca9ed482c623e6d4b16e487815eb6a65587e5aa5e6363d8abb223674a"
+metafile = true
+
+[[files]]
+file = "mods/pipez.pw.toml"
+hash = "01fc5d952efcffff65f47209a0960259513b0fcc87ca695b9c446ff8a23af975"
+metafile = true
+
+[[files]]
+file = "mods/placebo.pw.toml"
+hash = "dd5ef9941dcaf04b1cd87153de20cd096deefb20f6bbaeefa8e818acc9e6f93a"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "9dc17701bade189e28e0d9275cf078db123b67435d34a89d3aa78c0e5044516d"
+metafile = true
+
+[[files]]
+file = "mods/pneumaticcraft-electrostatic-fix.pw.toml"
+hash = "25bf98bda2cb3e3dd03baf60973229aea72770bbe031cdaae53dd84dce2e5826"
+metafile = true
+
+[[files]]
+file = "mods/pneumaticcraft-repressurized.pw.toml"
+hash = "d974ae016b0c64be1cd42895235911de355c31981a5ebbe7ebff64534397cc81"
+metafile = true
+
+[[files]]
+file = "mods/polymorphic-energistics.pw.toml"
+hash = "48b28d1e48db62f0d52d86e2cdca87db56d42cea208e17d0fbb64c3e6a5763bf"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "d249161d27a26d2a4e0a3e79cfbf97f2c1b89ddc651a1ef8109a3a17be21d659"
+metafile = true
+
+[[files]]
+file = "mods/powah-rearchitected.pw.toml"
+hash = "35f02c444112418df733dce23a7308a9ef00b414ac662d7877bd1a56255d857e"
+metafile = true
+
+[[files]]
+file = "mods/productivebees.pw.toml"
+hash = "420cd150117fd1260e5c30207a4f08b9442ca1c3c03428fe25ab784e02cd015f"
+metafile = true
+
+[[files]]
+file = "mods/productive-metalworks.pw.toml"
+hash = "b985d358c14e4d6748f9016098b14069dbb87929bcc1f5f0a09fd1511764e1c5"
+metafile = true
+
+[[files]]
+file = "mods/productivetrees.pw.toml"
+hash = "28c82462c26651dc6adeabad99a61fa7d5d3ff215df710beec24f20e12712e81"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "865562a6fc1afc698df4e5d906be9357bb2de1747dd14de803693399f5dd82d9"
+metafile = true
+
+[[files]]
+file = "mods/relics-mod.pw.toml"
+hash = "f2b7ad22a5c8dd13ba9c6230b001dee85e112dae7ca37e0e4a51c9b71a9ceb1c"
+metafile = true
+
+[[files]]
+file = "mods/reliquified-artifacts.pw.toml"
+hash = "3a099773468980601df2457f2cd19372752d9a5567ce7e003564baeabc9b6f17"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "d36a09abc58ffec5bb44da5f747f05dece7ee6ec04f221a98bb06132f5ab564d"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "b94660f8e14d10254ab8daa51b11c2048ee55491ee0cf16b7831355e19bbf512"
+metafile = true
+
+[[files]]
+file = "mods/roots.pw.toml"
+hash = "e80c5f7f46f2678e007aa1d63bcbaad21de6e9a10737e79ae797e1c1358a9e01"
+metafile = true
+
+[[files]]
+file = "mods/silent-gear-metalworks.pw.toml"
+hash = "acfa78af1febd045f1f35aabf4f0f8d33471f1216cfccaef9b689ccc76aa3ca4"
+metafile = true
+
+[[files]]
+file = "mods/silent-gear.pw.toml"
+hash = "0bd28e2fdf0eb7f54136b75200571696165066edcaf9f3c25844a8820219b119"
+metafile = true
+
+[[files]]
+file = "mods/silent-lib.pw.toml"
+hash = "15e3d9d2ac7b78c0bfe4c1c716d26ae9ce9e9da20b61fffa3f99b6427b7fc354"
+metafile = true
+
+[[files]]
+file = "mods/smartbrainlib.pw.toml"
+hash = "205ceac12ec29547c51094d4135d8149065c042c86c694ad9dd26de82db258a4"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "2b7823ed5f242a172e8803b945a71cc0a39bdd522b1e7ea800d46c4ad500b417"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "7982264ca2714b9ff7806bea8e485f657f90768d6243ae6ab83f9a1a69b97446"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage.pw.toml"
+hash = "a33530f196197ed371bdb2fa02ca8d3e5bbc96363482424ce1165fda359066d9"
+metafile = true
+
+[[files]]
+file = "mods/stateobserver.pw.toml"
+hash = "aefd382c71ddffb1dfbdf698c175cdd13728570e5c56f1edb4bb9b0e8ddba014"
+metafile = true
+
+[[files]]
+file = "mods/theurgy.pw.toml"
+hash = "5eaea08b23165c7e02ad84904e5b8556c0d966a5cc42eb3eebf7c26072925994"
+metafile = true
+
+[[files]]
+file = "mods/the-bumblezone-forge.pw.toml"
+hash = "c6cded50f52bb68d9a1d4c56f85a484a6db424a7d5321405e44eb4e84cdab2db"
+metafile = true
+
+[[files]]
+file = "mods/titanium.pw.toml"
+hash = "d307acc03f319ef400a940188b70ba48809f8a9177dd70734b77e22ce33f579a"
+metafile = true
+
+[[files]]
+file = "mods/utilitarian.pw.toml"
+hash = "96201167220b4a496a967cfac7703b59d9de07ceabef8ee8be1d848d6cbeac59"
+metafile = true
+
+[[files]]
+file = "mods/valhelsia-core.pw.toml"
+hash = "8dda28ffc283b4994b3f54a963370ac205c3bd54816f5517ee0de6cb3f857347"
+metafile = true
+
+[[files]]
+file = "mods/voltaic-api.pw.toml"
+hash = "55b194cb7e56a276794f71da8b6e0ff3d3c4390ea47d131c65ed21ae3628467f"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "81b604625a3b564221da435d5049ff384abbdf42c6c314e4af5ee9d907ca62c8"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "5626a772605179d7c6977c4a3d591d2021c578371a8e149a651b9bbb0585793a"
+metafile = true
+
+[[files]]
+file = "mods/xycraft.pw.toml"
+hash = "869b76bc422ce050a391c0159773e6c24caf8b054aa5af091b9643aee574e6eb"
+metafile = true
+
+[[files]]
+file = "mods/xycraft-machines.pw.toml"
+hash = "62262d1da69bc53999b3a01b98bfc99be63a2c6d6ca5e74719630a1bf518363a"
+metafile = true
+
+[[files]]
+file = "mods/xycraft-world.pw.toml"
+hash = "a3366c744b71b26d1d559d33a14bd87e801f88cc1c1a7f8ac543a613997fec4a"
+metafile = true
+
+[[files]]
+file = "mods/zerocore.pw.toml"
+hash = "46020b051c042d77b185f8521c5a7065adb83de2b1c95c58c32037e5cad9d422"
+metafile = true
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "903699e1e11c04b3b7548dee8a18cba650d8e469a104032aaa9e1baf277a2b68"
+metafile = true
+
+[[files]]
+file = "mods/advanced-core-info.pw.toml"
+hash = "9967523d40d3950f3d821be6bb5428b7086947da9a0738e49f6c02eb9a31dd7d"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "0e88d7f4537e86b133475d25f0caaeb126f1e3b7ac96bcc934b068df2fc953f1"
+metafile = true
+
+[[files]]
+file = "mods/morejs.pw.toml"
+hash = "d42953c581d8bde4154b7ffa4ce8d51b33fbd5e9d0e12cdd98525d4aeeed37ba"
+metafile = true
+
+[[files]]
+file = "mods/modern-industrialization.pw.toml"
+hash = "9cbdc88c04bb3eed475da7cf1994daf3e4ae043365cf5b9cdb5a272ebd786173"
+metafile = true
+
+[[files]]
+file = "mods/re-avaritia.pw.toml"
+hash = "0c7a7d6733c2346705947038dd87ceb50d8ebd4c40710ea68e7a09522d83cfde"
+metafile = true
+
+[[files]]
+file = "mods/cc-tweaked.pw.toml"
+hash = "b3f619da7557cdddcf87e57ed82241b90c49e204d2731e3d69463b9992fc360c"
+metafile = true
+
+[[files]]
+file = "mods/advancedperipherals.pw.toml"
+hash = "7b89bde4d647559944c11df5447f7fc1af3f58afca2b2e128ca69eaed63f1c3f"
+metafile = true
+
+[[files]]
+file = "mods/ae2-molecular-assembler-plus.pw.toml"
+hash = "46a91c6838ee16ac1f165a7122c6307c3f7052691af960dbedb0c4f47c257c11"
+metafile = true
+
+[[files]]
+file = "mods/rftools-dimensions.pw.toml"
+hash = "1409e58e96f2975ffdcd55261bf6c5bbc4538a178d97d24a3cdfed62bd88ebe6"
+metafile = true
+
+[[files]]
+file = "mods/mcjtylib.pw.toml"
+hash = "ecbeb3aa6e9c1e4f32372ac66c79ca47fb89a90e997a81a17e5c0508c733bfa6"
+metafile = true
+
+[[files]]
+file = "mods/rftools-base.pw.toml"
+hash = "2024e9ec2ae338d1a6b3d508960da7d7ff73bac444a9c6debb1d847411aaccda"
+metafile = true
+
+[[files]]
+file = "mods/mahou-tsukai.pw.toml"
+hash = "67a6eea332773844ff7530a7349e13de8043fb14bc0e0b590a2525552af63f57"
+metafile = true
+
+[[files]]
+file = "mods/cosmetic-armor-reworked-forked.pw.toml"
+hash = "60e651dd44deef26669c8592f80140d532186b24977cd25c629a74857f4cca82"
+metafile = true
+
+[[files]]
+file = "mods/spectrum.pw.toml"
+hash = "1a2fc12151793875ce8eca65783a84e137ee30bb1ac044b159bce865531fa10b"
+metafile = true
+
+[[files]]
+file = "mods/modular-machinery-reborn.pw.toml"
+hash = "bf03b7b3012e52e7fe2a5c95eddf43ebe8cb811ea138d0e3abbfdbc544949845"
+metafile = true
+
+[[files]]
+file = "mods/modular-machinery-reborn-mekanism.pw.toml"
+hash = "01a553b8a1e225deb03b82d470df67a4a2d7f90547a85450814685818cc6837f"
+metafile = true
+
+[[files]]
+file = "mods/modular-machinery-reborn-ars-nouveau.pw.toml"
+hash = "01311529cf2905726f78b3079af594b7c774480535bfbf1781be91cd31f27159"
+metafile = true
+
+[[files]]
+file = "mods/hazen-n-stuff.pw.toml"
+hash = "d13d7213bc976a6cd28095f23e1471ab5848facd93968f7b163722666338a69a"
+metafile = true
+
+[[files]]
+file = "mods/more-relics.pw.toml"
+hash = "46ad2493324fc07c5349b71c272746be1b33d58a2dce8c0093d97fb92f3aadfa"
+metafile = true
+
+[[files]]
+file = "mods/experiencelib.pw.toml"
+hash = "8fe803896174620cd769ed79719e29352c0562f20f69eccd584a52efad444fe5"
+metafile = true
+
+[[files]]
+file = "mods/hazentouvelib.pw.toml"
+hash = "2fe347a23cd170312fecb7f0861635b14355a98e66f5b64a8567c611a02d4ce7"
+metafile = true
+
+[[files]]
+file = "mods/soul-fire-d.pw.toml"
+hash = "8645b545c4c322b8edd78608d59f19f7a97b3b6eff3340dcda6d022042929f92"
+metafile = true
+
+[[files]]
+file = "mods/azurelib.pw.toml"
+hash = "f6d9c8fe0a50f78eb6ba71b5cac6253d5273a0921032bccb62b9e306cf96baa9"
+metafile = true
+
+[[files]]
+file = "mods/aces-spell-utils.pw.toml"
+hash = "b1aebb5826a62a951a98bf1e71a7b15e387aada0df134d8b557b6a77475192ef"
+metafile = true
+
+[[files]]
+file = "mods/caelus.pw.toml"
+hash = "33ae542668212328dd4a42b5ee9aed70ed91ff08f7a206dfe3d32e65ac8b0890"
+metafile = true
+
+[[files]]
+file = "mods/prometheus-api.pw.toml"
+hash = "93056b19338ac8fb40d95968eabb6984b8264b699ec084f8eeaa6870a7638fa6"
+metafile = true
+
+[[files]]
+file = "mods/cobweb.pw.toml"
+hash = "c66cc8d90023d548debf6b8b4910cdef0fa3b3bf26d5655082e81f9cbebc79f2"
+metafile = true
+
+[[files]]
+file = "mods/revelationary.pw.toml"
+hash = "4e37c2bf5ede29396add067122adb479a47bf92832eabcefa364e10072e77029"
+metafile = true
+
+[[files]]
+file = "mods/apex-arcana-irons-spells-n-spellbooks-addon.pw.toml"
+hash = "52429e3d11790a1365e691e60dae672ea254cd231952741733b8e64e4dc8c31f"
+metafile = true
+
+[[files]]
+file = "mods/all-the-wizard-gear.pw.toml"
+hash = "5daed1f8990a2439ff084d823b18d2fc80230307eec648bce6bd028d866897ba"
+metafile = true
+
+[[files]]
+file = "mods/enigmatic-legacy-plus.pw.toml"
+hash = "81fcb533425c113083cc56a5dd245c9ef5ec6ee1ee9f69e47f4a0e7f70fa4d7a"
+metafile = true
+
+[[files]]
+file = "mods/nirvana.pw.toml"
+hash = "1a6e1b7346e1004ef16224fd702354d9b13324cc6c79f9ed7e795bbf60c3906b"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "2079da4e24cee89170a3cfff3ba1f61813ed149ed32f55802dd348263a41c7f5"
+metafile = true
+
+[[files]]
+file = "mods/sodium-options-api.pw.toml"
+hash = "cf9c3bdf248d3e9ab035c5ae3e20cec6c8e181479b21e184162faf32939757a4"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "505d4df77132a232973e4c0bb87124b401bd7924ee36c1794a86d3bd691ebc7e"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "eaa83dc009aa3e16e77a6046626484aad9d5c11661ee5543303d430afbdfeb28"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "9bdd3822a052b4b072de419549f4ba25c004539d181f8e950631be5a6161d4cd"
+metafile = true
+
+[[files]]
+file = "mods/omnisequence-transfinite.pw.toml"
+hash = "bed77a21f38febc9ddf222e2cdfe4a7168351b3b04ca969f6107c62615f46d36"
+metafile = true
+
+[[files]]
+file = "mods/applied-enhancements.pw.toml"
+hash = "899f837b4daebfcd820c88e2f6862bc2f3d91c45008845432750fb3ff038583a"
+metafile = true
+
+[[files]]
+file = "mods/ldlib.pw.toml"
+hash = "6c12d71fe47eb1c34e51b8f6d01b72b960624ddccad20094718df53b58515b82"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "33cc1f6511ae6947912c6678991f2b9edf787d1cb09dc9ce9b1f1a2487a9d628"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "7cecfe937a9b7eef383e3dd8ea92bad67f1166e1153c07c0219f8673fe28f6a9"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "a9497ba63eb408c7764eccde4975b2ed75da506e4f99ca51efa6fec4df4c18d8"
+metafile = true
+
+[[files]]
+file = "mods/simple-discord-rich-presence.pw.toml"
+hash = "4f2e20dcd87b5cf70b3618faf848cd604fa72286c536869b61d36f8739981cee"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "4bacbc1711b8304b1c9901073abb3e6609a3d741f00f5228d2e0ca97afa525b5"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "fe6b5b2cd2f896e818a37e37b15d13e40446634751b8fc839b4f929b9f0f8694"
+metafile = true
+
+[[files]]
+file = "mods/noisiumforked.pw.toml"
+hash = "a1d4accbe44cd48f55bfa6c35306fe4a2e626c194d5e790d7a6c0750a82ba8b1"
+metafile = true
+
+[[files]]
+file = "mods/structure-layout-optimizer.pw.toml"
+hash = "5ac63b03113da104f3bfe0c007890213d3645bd8de3060335e0f589c5280057a"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "f2c225de5cc77313f972508f9444efc719d72137355fa41c44d41a7ed5e076be"
+metafile = true
+
+[[files]]
+file = "mods/alltheleaks.pw.toml"
+hash = "20edf16fb4c3d8a24fd7d77a168faa07f5b874361a75edc079ae09cc278fef17"
+metafile = true
+
+[[files]]
+file = "mods/fastsuite.pw.toml"
+hash = "c7bb2f2efe628a32abbf58c43912b5a902824e0de7877e00dfaeb742d099eb5d"
+metafile = true
+
+[[files]]
+file = "mods/fastworkbench.pw.toml"
+hash = "c696a1706a2cc72d5b5cccdb0ee3307fdcdd0d81d783388f5c5250502bf784de"
+metafile = true
+
+[[files]]
+file = "mods/fastfurnace.pw.toml"
+hash = "251f746280bb87895c56b018022f99a619e7e84513a882d82c2a3b3170b33843"
+metafile = true
+
+[[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "299eea4effbc764bdeff28064bc86bae0b1ec95c2be684a86dd0b56e3d492bca"
+metafile = true
+
+[[files]]
+file = "mods/let-me-despawn.pw.toml"
+hash = "150b6d6b2e0fc48d5adb450724f67353bf3b9706e8ff36943b804d0d9f01a470"
+metafile = true
+
+[[files]]
+file = "mods/almanac-lib.pw.toml"
+hash = "1a5477464806e37bc00bb55f1d8e611bc5db3dcd7150238aa61c0f41e0790586"
+metafile = true
+
+[[files]]
+file = "mods/alternate-current.pw.toml"
+hash = "70c27d068ab941976e27b5cad24644ade1129d18a1275b2e1a510c37ae7b0501"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "2ee986e73393a7b1bc00c2ffa2c2b3d8288b40cc0389728e46febfd4d75dbc9a"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "800a1829c4b9591ac2d171ff2558f46bbf1200ec5890114a279fb424aebc0cae"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "948d776137c0f18c617f10c65c8ec810b6fa3098628b939618e987c8ba1c8bca"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "75cee470c866dc4c0ee7dcadad5ad5e574669b991f35a3bcd8c32926344ee102"
+metafile = true
+
+[[files]]
+file = "mods/observable.pw.toml"
+hash = "06ce0e202926a3cff38f3471edf46669e2e2c06eedd5f18e993a777ef0c816e3"
+metafile = true
+
+[[files]]
+file = "config/alltheleaks.json"
+hash = "b6776c201584a4ee5bec4d009e391e67033249bce84bfd0e9d6d172d831bfb8c"
+
+[[files]]
+file = "config/almostunified/startup.json"
+hash = "b4ce4d99b37a679b372fd2d5c34113f0b79adfe67a5b830e4fb5a20f47951278"
+
+[[files]]
+file = "config/dungeonconfig/dungeonconfig.json5"
+hash = "ef7bed1f286e6040a4d2c5fc5b5e21ae938986375a9e89fe47b90ba5cd230796"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_160_normal.png"
+hash = "98930ee9d181f4039e804f666ab7ca9f97c257a51251861f34e754c01f7be938"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_178_hover-2.png"
+hash = "873c69f14b1d6bb4906a09b9a1f4949cce325f553dd5481f1ed80456d0478dc0"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_178_hover.png"
+hash = "873c69f14b1d6bb4906a09b9a1f4949cce325f553dd5481f1ed80456d0478dc0"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_178_normal.png"
+hash = "c09c904bb5edbaae634705c70ede13c466b666c73316ac7600154f3ed73fa2c1"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_200_hover-2.png"
+hash = "3f257d0c9be76b2142efc4eb187f8f5f1032a3e2603cd43787dd65fe47896263"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_200_hover.png"
+hash = "3f257d0c9be76b2142efc4eb187f8f5f1032a3e2603cd43787dd65fe47896263"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_200_normal-2.png"
+hash = "08c2c7eb735f5402c299f24cf839560a98cd4bac4deb322eebfb700d7473162c"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_200_normal-3.png"
+hash = "08c2c7eb735f5402c299f24cf839560a98cd4bac4deb322eebfb700d7473162c"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_200_normal.png"
+hash = "08c2c7eb735f5402c299f24cf839560a98cd4bac4deb322eebfb700d7473162c"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_20_hover.png"
+hash = "51c1dccef569ca672313496fd54db255d445ba9610c96e25942b5ee4a8edb1c3"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_20_normal.png"
+hash = "3310dfcf6eec87d8ba898c018897270fe2d329aa39d3bb4695d8c91f89bb48d4"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_99_hover.png"
+hash = "973ac11d9b9905b7a05e45eadfa81acab4b91191923284c332ad48267d1a1c9f"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_99_normal-2.png"
+hash = "f4d10781d4adad8ddb0fe6c5e3f99799451b9eb5673c962c38dae4d3bbd58ac6"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/button_99_normal.png"
+hash = "f4d10781d4adad8ddb0fe6c5e3f99799451b9eb5673c962c38dae4d3bbd58ac6"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/logo.png"
+hash = "93443c4ee29e7fafb3d5329a35f027e7917c5aa1514c4ad021788ca67c7d1454"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/portal.png"
+hash = "5386703d1cd79cc609972305429d9f55caba5d304c15836294fef663bfd5de0a"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/window_icon_16.png"
+hash = "a03d927867e406d468697c74cab93c4caad5a5488166928d11643b621ee7f34a"
+
+[[files]]
+file = "config/fancymenu/assets/sborka/window_icon_32.png"
+hash = "81fe1b14eccc385e29e4bea5c25d0e8ca347ba7cd34876a87794f15afda90000"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "5cadf280fc15efb7a9d0eef5ee8b17598e3a6c6a961a36f81cd7cd17be5ba37e"
+
+[[files]]
+file = "config/fancymenu/customization/sborka_menu.txt"
+hash = "6fccda7048422ec4751ceb2250177bfd872518a0371614f3c744efaa9da29ea4"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "4a27008ff3675075b5e8c6c9ac3a6bc48b33806356473e3455269b3531f6cf46"
+
+[[files]]
+file = "config/flywheel-client.toml"
+hash = "c5032ac85039040f56c87ed7711d311ee2906c4ab1072a2c9dc5cf1a40d169a8"
+
+[[files]]
+file = "config/fml.toml"
+hash = "07c546de707ca14a8e3e0f3ae2de289ba0e52f486af6f627d098ceb044b72173"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_aa.snbt"
+hash = "874954ae0e46bc0e981a4964ab4fc44b9ae563f8f408d01f2e58325940bf8f87"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_ae.snbt"
+hash = "24d6ef16d3033049166ccbeef5da57f6e9fc3034384231157248127770349aa3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_apo.snbt"
+hash = "9048ddd0a01e29b473c2807693e27f88d66401029f1c96aa9876c67b6bc2b095"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_ars.snbt"
+hash = "531102fa4bf0d8c2d2eea23f53fa11fb2e99b2afb5aae147a02b02e13b1bb0c5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_atm.snbt"
+hash = "418f6c50881abf2c9ac821aa570e85932927faabe76698ea48d0380b167b8fe7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_atom.snbt"
+hash = "249bbd6711ad4995a690c478bc88f0ee7c42887872e2a5b31cd1360cca00f85b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_auto.snbt"
+hash = "a3c4363226d897f7ce5d4c1bd7f581cf372d6c0a1502e9607a2f1e03019715fa"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_ava.snbt"
+hash = "8d6c6eb0fb76266eabda335530aec6e4a0ff171c1ab3f3c47091f6ad9c96fa37"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_bag.snbt"
+hash = "aee85a08b5900f435bd0beada7897ab6cd2fb4d71eaadbf3ee6ea4532543ab1a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_bee.snbt"
+hash = "b50388590e6a515234072e835207e3acb0fc766fdc62eddca1cb53346fed3245"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_bumble.snbt"
+hash = "d47690ad4623c0082e14e9ac3ae7ee9628461bb64af8c9ec4b2cca9ae95aefe3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_cat.snbt"
+hash = "98bc592899f82e1a57fdd098254f783f5252c3eabe9f3592323fe8d1914a08ba"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_cc.snbt"
+hash = "14800b079632db67244ab1cb2cf66393b0d61efe588e6dc192918782cc846428"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_cells.snbt"
+hash = "6c44fcdf1496420c0b873b9de700894ddffe59ff8522e8f4056876418303fded"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_chest.snbt"
+hash = "0e06b4d404deb33e7f64039ebe265a37c2f2329eb8d60eae7b947e92263aab14"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_dim.snbt"
+hash = "e70ebce8c75ce329c024af2e2299539510a468d11546186e112f95290a0ee6d4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_drac.snbt"
+hash = "3b758944cfc0910a1c85a62eacf179b4f29e54b47bf79d655ac1351d8c8a495f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_drawer.snbt"
+hash = "f2becd30e09244800b70e087119d60d8e85f7e1e2faba6bc6c34b1f8c71031ad"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_elem.snbt"
+hash = "d79071927a8918b226cbf896e558488a4a3ef2bd4ca88d80d092049d75659119"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_evil.snbt"
+hash = "585d0713ddf037245501bce9d027d57d45ae3f84d3546fd093d27bcafc0d05d5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_final.snbt"
+hash = "75d36e0c826011c36478af00a89444773ab99369980f865397997f8ffc886c24"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_flight.snbt"
+hash = "880496f57170828bb2b86c35658209b76769f7c1d12da8587d688d4c919cec29"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_food.snbt"
+hash = "f31b67d2c55225e86d73bf09345e250ec6c81ef51c36499c4e073f1437785de8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_forbid.snbt"
+hash = "6213d518cd4be37eb0af585144ef9e66f04134b34aff024e9ca254627f9fad49"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_force.snbt"
+hash = "5c7cc617ef078234a617ff18aabcb27bc1c667b0db52dbd3dbda36d051dfd4b7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_forge.snbt"
+hash = "75f6100ac8d937126245c99a3854150cfab1cf6565240a92ef0235d342dcf12f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_gate.snbt"
+hash = "fd976fa961379829118e9ee94360babab75773896292595c747bf91abe8e4225"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_gear.snbt"
+hash = "c5ab2231dd6fdccd00ba2cd0d8f188693401bec1555d8d994b6bb3ca66a54ab5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_gen.snbt"
+hash = "0f810b20f1b7157093cf8b6f0a75078cabe2d642783eed20b80023be50ac2c82"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_herb.snbt"
+hash = "aa6e09e3b642193e730e6eeefe5996a9413df21f9ebf2b70c00b456be8cab347"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_home.snbt"
+hash = "53fe21e84a9bde16a57b3dbb87715c328809f73e49b37cd10fec25f547c999a3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_ie.snbt"
+hash = "d410807d1f7d56addac14dde608bbbd6818928b4e7155b07b6ac43c78b87d28c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_immortal.snbt"
+hash = "2a6a75cd425d96cb40ee8422d2a9e05746a5449d7d0ba9361aac2e54b6112459"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_ind.snbt"
+hash = "db53c611e78dcdd9e6d407947f25a28f86dba7cbe05633aa07cc6d5cc5ce43cf"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_infinite.snbt"
+hash = "c59c83510bf855b99034713f6a9bdcc6ac4d2b6af9e5757b589464333048185b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_io.snbt"
+hash = "5c434bd19af0cb556154500ec358f87bc2d95d348a8bc254eb83aad65066043a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_iron.snbt"
+hash = "a186344372fc8769befdf2fc86a53f25358fd6080778f831d2dcc7f62f9239de"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_jd.snbt"
+hash = "dc63953eaf26473d08bf8eebb1d640069330266f8df679338f60fcb4fb9952e5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_kiln.snbt"
+hash = "3047dc57d67a55da042bf47ddaeeb89b1fd0991d134829afc648ad7fae835714"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_legacy.snbt"
+hash = "a857d0e9bd9e55c1edc0f800b1327d873448b4736c2470c1a6c5ccd31f5fecfe"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_logic.snbt"
+hash = "3df68588d12f7a31e2ab7de80d719829e764922b920cc107852956ca1dcfb657"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_mahou.snbt"
+hash = "0a5b88543bd6c1e6b2ee8e490fe689cc62176cb330c341fd26f95e41ab159d62"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_mal.snbt"
+hash = "53b85ae5e15ab5487f620a85a7d6f3d7ea5a5af00ed629b72db1efd80ac81fab"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_map.snbt"
+hash = "a0306e393e6add23b72055553999b2b101838b4de09416f3ea66a1b20cb57d27"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_mek.snbt"
+hash = "ecfc279f72c87ba78ab3ec2a5a5779071c957664c9c8d984ae8404e04b10da60"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_metal.snbt"
+hash = "a1c2338ecf401390e36ad24a63f0385a067a1933f081f0f6a54639a991b1430e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_metalbee.snbt"
+hash = "d2f8d3156737260037911c8bce28c4fcbb4540dcaa8fe7ce1342667ca33c05b4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_mi.snbt"
+hash = "64a4004f6136d370642fde773353a0dcd26eb1d5040fe20b3bccd98d92fce773"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_mi2.snbt"
+hash = "e6d7260adaa9a6205a833963f9c23681695b44461c144b9625e7c58b0e4c6ecd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_mob.snbt"
+hash = "43d5c2cad5b357c6b112a503fb24b708c2ad569a49caaa79c79527acac9f6ec7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_nature.snbt"
+hash = "082cde0c84ec6742da6b791718a93bcff79d74770807ca70f576ebe32843bb9f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_nine.snbt"
+hash = "3761de5d2f0c647954072c845cb6c7634539b409438ed5a9b601f497cb4d4f78"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_occ.snbt"
+hash = "863f065bb1804aa3ac2236e0ed87364e71592b00e33483c9c7356e5ab1580ae5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_omni.snbt"
+hash = "52b61e68d7b910fbad2fd624f1256e11a1d5b0dda91416e072840c4a79392281"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_ore.snbt"
+hash = "53915087707c53800dd688b95ddd0e871b3f9900857ff736f0eca1264f54d165"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_ori.snbt"
+hash = "ef4e8d1123d455c73f7466f52cf15af825a869a3abfe6eb29381a430a006dd1c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_petro.snbt"
+hash = "090a9a9a9bae28338d6d7280fdd2a62034cf3859192efe616f2419f4919b666e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_pipe.snbt"
+hash = "516c184f638525b0fbcb520c6e5b1cc357a5c6782fa4d993a8f414b1d9f4b72a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_pneu.snbt"
+hash = "889c838869af8be61ad60fe84b2eb8a681fb9c7b626e4b5ea7742ca72865c225"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_pow.snbt"
+hash = "fb50b5c293463308038be6d8b2d62a7bfd37cc631f2051fec9f62a51138b6942"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_quartz.snbt"
+hash = "6a55eadb2bfe2901aa482f5a7e4ffd4caa2330b741db6553a9d2a28375b999a3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_react.snbt"
+hash = "17d30ee1fb87e1952d7f020aa5476cb9597dc0b3f7dba31d53fbe39f0943207c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_relic.snbt"
+hash = "e652ba0b0a26039c3ea522a5a08b1c459274c531fbfa0595a04187dd3dd6e86d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_rep.snbt"
+hash = "ff762ec360c5682f10e1aef0c5c41b35cbd4815f3d2347a9250f80b82020dca4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_res.snbt"
+hash = "c460625604b80e8acacf06c00db67f190beb4b0aa2b18e764e2415ff1d548e0f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_roots.snbt"
+hash = "17a2e7fb4efe20412c85958229af2a2d83bfd9fddbdfef007b18801a0ee18654"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_spec.snbt"
+hash = "c16eadb4b0fe27c2724b774b8e6adb68f158df559471e499869860f40a459fae"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_stabilizer.snbt"
+hash = "79228980c2c21c5cc5e95072541c0d377674fea9c5ede8020b411f4e3907e0b0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_star.snbt"
+hash = "e808ed939eea3794573167429ef0357083e940a1b72f507fd86ec88d4820dbe9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_the.snbt"
+hash = "a38deb4d3831157ff670c437797fd662b7f97472f094bc5cea734e7d92434b16"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_tree.snbt"
+hash = "37ff05300414ea6405228a88ca6585b00706bb0011bde65b837583570489d98b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_trial.snbt"
+hash = "b0f4ab3630f9860d58f082fd6fd79817a64a654b410ec517b941544b78a93e85"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_vill.snbt"
+hash = "ff1cc63e7e4c74152edfddfb0bb97fd7ea2bc48eb4e513ef5f60e19ad8bec547"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_witch.snbt"
+hash = "6618d48d4cc960211b1a8204cc3d92934258112142f7ea8f2353a6af8c1eee89"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_witness.snbt"
+hash = "5e40bbaf3e8c2357651b3cc149aeba3dd530fe8be1e0045f26f430fbbe9299ba"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synthesis_xy.snbt"
+hash = "21738e0a12eceb9a8df435e57598e02d6ecdf18713f86d4dde97f6b27c96b8de"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "988750904be49af14512efe2ab95f15bd020b054199b71c1887b5865000255b2"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "463c249c6fa1baadffb6389e32350e244846469ad593e25c26acbc849869251b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru.snbt"
+hash = "626692792575025593b2110a0534bbfbfb8b549930bcb94c66a17ea424c9a0b0"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_aa_1.snbt"
+hash = "7c75861ab41bab822b055b38704981b9e8c4507a61bbebbe2dd2d73211e331a7"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_aa_2.snbt"
+hash = "6c0dd613815dc69fa82136c3a17a3758f520ac3f427573ed44fea76b653cbce0"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_aeplus_1.snbt"
+hash = "acd9995110b67a1b8f8ea76304a36bfeab0495e23866b943cb7e6cd75d58b2cc"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ae_1.snbt"
+hash = "d26a83a78917da2cb220f16583c26326002713c923efb05af013dfa938e646ed"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ae_2.snbt"
+hash = "c996ea039e67a68dad148e194622a5415eb0c9517c397fe46af7560e5f526968"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_apo_1.snbt"
+hash = "82ad73f1e1b1f44324f022a4c5dea92f90faa20c89e6b5acbe26a1d7637cc30b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_apo_2.snbt"
+hash = "71ec7088beb8c719f121f3c083f460daff47a3f7224a3b05c1506235ce926c44"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ars_1.snbt"
+hash = "aaa0a462dd30fec127dc7cdfd5bb1d3097f180341d0a3e9429f8a9ba00c20048"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ars_2.snbt"
+hash = "cd98026660943da6fa1305e6c220626571ef14b4d73e2e208b4bec6af5c17b3b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_atm_1.snbt"
+hash = "49703333c00af5e9856019e5a71054c56c5b5975fcaed7a33b445d9c0284e080"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_atm_2.snbt"
+hash = "86a3470f83aae5eec740274349d39cc3c60af1ddce8deb4aa45172e757d66641"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_atm_3.snbt"
+hash = "2a835b4d1520fa0358668d776290372ffe41c357df3ad258672d2487c2df63d1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_atom_1.snbt"
+hash = "dfa48f7ee4cd8c1b85cc9afdfee9e053f19d761e425652052890609de4bd98e5"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_atom_2.snbt"
+hash = "8d941618651864482ecd19b997e17f0ab4d9a24b72be762e50b4155b93ada11a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_atom_3.snbt"
+hash = "f6672f0d5386a014c73131c2226d7b076c5a781fb3c1d58bca6636eb72d09c35"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_auto_1.snbt"
+hash = "81ac5458a58cccb55f07767af03c2e769d1baf9a19a689500b04bd30124ab01f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_auto_2.snbt"
+hash = "5413f3016d8f84994db3b50330aba7db3dab322cfe02c4597e86ea03780c9588"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ava_1.snbt"
+hash = "1ddcc3f1450037776f586cfcbebfd78d4936094c2252a350b8d32414ce27d4d2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ava_3.snbt"
+hash = "358a0645240f2566cc7b407c5b33858d2fc5289bfd41e63627d4070aa17f9c06"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_bag_1.snbt"
+hash = "249a98ecea75202782608dea044682f05f4f4145aeed4455fd7e6ff78c17ada6"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_bag_2.snbt"
+hash = "ad397bf4815758ddb22afa18eb52954b6cb22cef5a390c77bfe361ab2978a7ef"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_bee_1.snbt"
+hash = "1de3206a50ef5abed64d935cca0cc4b4dca00a959cb9820ac01c80521556f8c5"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_bee_2.snbt"
+hash = "f850d1822de755da2cd1a4dce0418bc2b7973365c6cedf74b3347653f32389d2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_bench_1.snbt"
+hash = "f404c11ae2fc8f0492ed36181a221290aaf8e6e6d141961797fe5a3c11e73c56"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_bench_2.snbt"
+hash = "fa244f33d6a8be6d44eedd6b0bf961d26c735725666bad65e376e7227943f3de"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_bumble_1.snbt"
+hash = "285897e77dfc9be149dd45de4cd148208552daac1efffc79bee66d6a3b63cb13"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_bumble_2.snbt"
+hash = "7a11965d91aada5d2dbdd6b176388960bde7c4df305626bee2a3fc0f2d18f1ee"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_cache_team.snbt"
+hash = "e7f155d16525eec5d5c5af5cff21c58feed392a09c32973d540fc75c85c9320e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_camp_team.snbt"
+hash = "da950af0046237daf66e499ada13fa88263c280746aceb65f845f03734ef925f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_cat_1.snbt"
+hash = "29223fa48b5be33f227a99b35309cdad9ed33ba39adb5364a9dce216a27c9bfa"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_cat_2.snbt"
+hash = "6ef00c91269d9facdf9073e9798391774e9c9ceaca7210c6f71c189b0c5340c1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_cat_3.snbt"
+hash = "eac71406720cd6199c42646a879ac9255798613cd6f02c5843b587f9f1f353df"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_cc_1.snbt"
+hash = "c6554ecb8344a91639ddf0b47c58cd5dd35814d0914784d6bd93ebbfaf30f2aa"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_cc_2.snbt"
+hash = "eb16dc3926f87062f68838ff913aeb9aebe2df9c3fc0905bf339c8cf115db541"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_cells_1.snbt"
+hash = "f8708b54b9c8e25af07548489632bf0862c5f43426973d1eaf9cb644d2f17676"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_cells_2.snbt"
+hash = "d5436db5d77f73e7af2faeaed309c2a43e44264d81ec6ff1622226c0f480b6b7"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_cells_3.snbt"
+hash = "5dbb44543dbffa94afabc7efd03701d56d1a5b112cc5b4725fa1c8176c8e4194"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_cells_4.snbt"
+hash = "3ad01b1e750f3d2052fdd5f0b404aba27ecd6fb991d7b73ef69ab16f4054b1b6"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_chaos_4.snbt"
+hash = "1de4e518c5d82e86190918e5a02a65a56951d17d34082ae105227c842c388b96"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_chaos_6.snbt"
+hash = "d2fcd2bd0d965477a63e1efe5ddf88be3a4fb48c64f407e9a90b015c30053201"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_chem_1.snbt"
+hash = "7675458847e638e56d6f4a4c8b59acb3eeb667ad9ede8297610fcc7c4d207568"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_chest_1.snbt"
+hash = "bbe037169bd89dbeaa74be88da050ab5bff4902a50ab3e2edfa6fa3cfcba0f31"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_chest_2.snbt"
+hash = "0604a06b446126b766ebf440c598239c74befbcb4f78199fdd04684c3a475ea4"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_cosmos_team.snbt"
+hash = "c3ebfa0aded6ab25f9736f18362034ca04c3b6156289f43e100c5a405dac07a3"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_deepnet_5.snbt"
+hash = "40f07e602b0bfff713305ca6866a91c7b32f52694fced431b6b4991f54881d68"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_depot_team.snbt"
+hash = "7f2a3024dcf9669474c5a6bcf7277c4e2aab05e318fe29d36189af6246d10dc1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_dim_1.snbt"
+hash = "87614ac155e0046d099fd482925b020ea58431ab9821b9c8abb178bd7a2e08cd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_dim_2.snbt"
+hash = "169120106712919d3c27b087d4bb769d8f7b21a698323b333a9679e57af4fc8d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_drac_1.snbt"
+hash = "4015f2d7448d3119e7aedd23089dc42b012d5e4b50c96e0b2ae08aeaf5d418e4"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_drac_4.snbt"
+hash = "4ddb69d4974184cb49cda9281b5170ff4860c62c9d274a8bf996b8cd0dbc03d1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_drawer_1.snbt"
+hash = "d77fef05d57e02595d9bdefd9dfb8fe5f338c54a7d5ef591a9ac9864b03f28d6"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_drawer_2.snbt"
+hash = "9a8f2b6b9dbe7b8de650e367835a13919615ace03fc22c4bccac6513acde506d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_elem_1.snbt"
+hash = "e2c6fa287788ee6e5b9c1f8ac0d2914189c1c05a08b817eb899c84d2f12f9f59"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_elem_2.snbt"
+hash = "c81e7a5f2be8af5c1a40610e530a6ded350a3b08200eed4c9edd7c177328bae6"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_eternal_3.snbt"
+hash = "e0e3aeb1065a0ccd7b4b87191e60f8052ff706a5e8583d01c0a82c105f18f499"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_eternal_4.snbt"
+hash = "4bdcc1c76f01017a725640604917f4351f2b492fe1e4cdfc544e2dc5547edca2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_eternal_5.snbt"
+hash = "0c3eec0dcccf4edb07ea32b50c4e1593fdb2f90322b58046a7d5a588e4422980"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_eternal_6.snbt"
+hash = "78150df96c00eb4c8f6f2ce2af1491106553fc2124e11d6d4f1cc70675585cc0"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_evil_1.snbt"
+hash = "d1b10b988b68fe0882209c6da62a2d2a1654bafedc3dd6f09a4bff71f85af2ae"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_evil_2.snbt"
+hash = "2ad88039301161bcc137ed6355415c128af2420edeecbdbd499ec3144ee60a41"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_extra_1.snbt"
+hash = "1cb0bb823d643226fbaa9324ad9afac5b7dea2e436296ec1fea6313aba1b0b61"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_extra_2.snbt"
+hash = "27e30de52aeb6e726d992962e8e157e085f22da283cc0ae6adfd6745dd11c902"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_extra_4.snbt"
+hash = "802aca1155fd7f4cac0077719be19e1ac802b775036751d2e9cf74aef5aeae36"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_factory_team.snbt"
+hash = "59af368ba21f33cfb12d970204881fb43370855f539a682b0c86d49654563122"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_field_1.snbt"
+hash = "4bba34924e326fbd0ec3bdf6ec6517e1c11de471491a0cf47830197fbbbb1bc8"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_final_1.snbt"
+hash = "6c61aa22b63259a4df265586e92b54ed4053014d1f783ad00545c46852294e42"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_final_2.snbt"
+hash = "e49095147d4f416288df7edfe8d02ab76ee03e895589cd370e063b61559b1373"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_flight_1.snbt"
+hash = "551a604191420f83d785a4186427f0d0784575ccc8d1d48bc69e801fd87c545c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_flight_2.snbt"
+hash = "03c189e227483a925ea4a822015e72a31de34fc1fc8043416dd1c4dc3d87abbb"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_food_1.snbt"
+hash = "b29f4ee3db5569435aad84bc0ecf3cc969cdd0030dcc7ed2b7a152f1bd2653ee"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_food_2.snbt"
+hash = "8d0cbbafc9165c11fd65a61c940ef17bbaa26df12cd92a3883df4112bb9f7a90"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_forbid_1.snbt"
+hash = "e78dd19bc652d9e1aa57d683bf89d0d74d2e9f1ea7259c3da724264fb2f7aebe"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_forbid_2.snbt"
+hash = "92b1b6ad316785ed2bdf973ad8dfd4c8896f180ccf9825bcc9d29ff2ff7c9743"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_force_1.snbt"
+hash = "4a2f5c1e403fa419b76a9d763a148afb082a8d37cd20938e363b175b84a231f2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_force_2.snbt"
+hash = "5f8c6a99bd3b6060df9f87d14abbc9a3f979ef1ecff3e3d23cc5bab8a4116154"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_forge_1.snbt"
+hash = "48dc7dbfd974cf0fac3536221b9f3bbb591167588d6595fd28b84bdaa588b5b6"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_forge_2.snbt"
+hash = "020c9dc862a242a001b0ce2bf1952ba995edae451e12d648eeefd4f9fb843e5e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_forge_3.snbt"
+hash = "2c6862473182911bc2402e6902363a2de4c170c21327cd7219736bef9d70c31d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_fusion_4.snbt"
+hash = "4d39a88e23eddbb5e605b3b61855e73e271a99909ffdbf510eca557fe9f8e35e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_fusion_6.snbt"
+hash = "56d19b699352d5cbb99483b151cd042090437ce3132829468dbe7489b884e48b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_gate_1.snbt"
+hash = "345e0b1594ff689808f75bf9c575e4fcae5de2b52d126dc8565be2c018e86b40"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_gate_2.snbt"
+hash = "0112f61a3335a499153589a78fe5f46301e545637c19c4bab3bf46da87c7f1df"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_gear_1.snbt"
+hash = "94e4d285023e19fa0a19d558459c347fc502ab49cb41b2eb4c2f0eb864b2bebd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_gear_2.snbt"
+hash = "3a7876ef7a6a2d894bfac915c4bfdc760846696246a4dbe3bc9a54b7eea3241d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_gen_1.snbt"
+hash = "cf018ae1d2af8e7eb6820b76d877d8c93e384bf4e6a3cdabbc2f50f47fce1cf8"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_gen_2.snbt"
+hash = "6e3e68004ebd9eba9f8a1d88077e7dba18c468c8a30b99da69afaaefd3bd7fe1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_heart_3.snbt"
+hash = "460ed6cb4528428fde72761262c322670a17dae34f9e4f93e6786e4b9b0f9797"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_herb_1.snbt"
+hash = "f8b038c3577893761f2c51210ac792caa2f940455039e75078e62fdcea988c12"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_herb_2.snbt"
+hash = "7f2459ebf0260c826e4b621c78c599a679e1a34bce6d4a1fc72f978617e668da"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_home_1.snbt"
+hash = "cf028470eaaebb704e8902d8839fc53ecee0d5b4cd9a7698a52c9fa233760024"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_home_2.snbt"
+hash = "0e092840814e95a9699f5e7d052ca88e22067f4d5e787cecf42d60d62265351f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_hunt_6.snbt"
+hash = "dae4082350b5bfadcfa8ce0a347dc1f76088241b4f3849b1db62327ea136ae4f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ie_1.snbt"
+hash = "ed48d75a12f0a30ec73b9b63eb01a0fd7db985c54f8a11cb19aa1958e9697238"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ie_2.snbt"
+hash = "e4a0f715bbecd2fc6e9b7c4bbf2e45aa2d549e44a63b80dda8e24b056232c98c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_immortal_1.snbt"
+hash = "22a0af159b3c9036aa56d12e6fd992c52d064c0af59a97f5ec77197bca489b0d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_immortal_2.snbt"
+hash = "6200e51d84f23176a0f696086a1968165cf154395dbdc518257c07ac1197ed28"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_immortal_4.snbt"
+hash = "58440a0d49fd76e75bc5a1acbf2622a2319009905da2deb674ed5201b8af81b3"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_immortal_5.snbt"
+hash = "eddd0248fbcba1dac5cbbdcc534dcd57b0cb76446849757d710998ae5aa801ad"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_immortal_6.snbt"
+hash = "079c81d527084ff58c9d41d0fc7ea60b1e377dac1a43bb0cc27957fdb79b41b1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ind_1.snbt"
+hash = "c10548593238a0932051d326b1aa3ddd0d7aa24314bc06e02a27607b11a2504f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ind_2.snbt"
+hash = "707bb914f65bf44458cc5e6ab7d577c8c62c699301913b43b8b930be4e2f8188"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_infinite_1.snbt"
+hash = "8980815d058dbeb39163bfdc7ccec3433367d6f646a1b45bd0932f018e93b47d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_infinite_2.snbt"
+hash = "3721729aefc114998604ddde211f7f7ab53e6d5cb80915c1cc89f22095371dea"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_infinite_6.snbt"
+hash = "c9cf871f2bc526dfc383dc85b1df6b9ae763e4f076ce5c020418b219488ab398"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_interfaces_1.snbt"
+hash = "e32dd88072c6988048394e81793ccef2b68d6b4c08424f6b3dc34d7c7fed3c27"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_interfaces_2.snbt"
+hash = "391366933b6b8b0a98b8e3336efd9e4d741dd4a1882f5495934b0335a4453afa"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_io_1.snbt"
+hash = "3137bb7727f4c0a157aeb48d22c1fb670789611df7186d81ecdf7ffcc8042fd0"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_io_2.snbt"
+hash = "f33e2d6d70bcd080606de517c6cba41f7da320fd1ad83cd45527a43551776b56"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_iron_1.snbt"
+hash = "8d71f54e6acab1ce1ac1f3cff0146468a2c416f4387cff5347ad823fea8ce7d2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_iron_2.snbt"
+hash = "73bfe8c168eca89ba07055f5671cd73c6536154b9eb42b56efc31103d548f3d7"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_jd_1.snbt"
+hash = "7c86353dddd20ac0fc49a9dc1ecf681f51f08ab0128c2eb80f503c948e4fd9eb"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_jd_2.snbt"
+hash = "0e3a6044824e226a413b7c5fb45e1f381fd69ddde0824bdbd304119452229194"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_kiln_1.snbt"
+hash = "a854b00a0bfa791a6ce8355de00142d1473de53717cfc14430f553c3743091d0"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_kiln_2.snbt"
+hash = "32cdec331876ae867200c914a13c17a9c895be025dd8375f430ccada4d2283fd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_legacy_1.snbt"
+hash = "3047712e929f1845e5fa8ab0a2b2a458275f265e6c76129d4234e099e432eeb0"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_legacy_2.snbt"
+hash = "7f6cbf6b1c8bbcb2432d05dd5ea622587f9087ecb6813d9a535cab7681b4eb75"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_limitless_4.snbt"
+hash = "988b61a6b927d17260c8ffc113719616fd81c55518082442dcba47822e837238"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_limitless_5.snbt"
+hash = "ef4a1554e08c62149416ac58532942951e9be27df2c2122d4f47bf07f41d7a46"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_limitless_6.snbt"
+hash = "e1c996f6b4a830e2c4e181f63f38112628dac4414a0c119d6fb5f01b368881bb"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_limitless_8.snbt"
+hash = "9a161a081939b222c318b8d8760bb9cd957e2e2af8fbd07c288eeeba0ac58815"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_logic_1.snbt"
+hash = "039d635d35212dc10a30d27177ee1d40a9c12c5bddea19e3cc0f6bad89fa4b9d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_logic_2.snbt"
+hash = "a40e5fc6b3b44edaf19ec266cea4f8f14a87fd0f2dbb9cb2ffd0706f39c4e25a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_mahou_1.snbt"
+hash = "44d958cf8a0d3a5477fb1f3ac1df5641c851e237afade15c666623a3650ac729"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_mahou_2.snbt"
+hash = "945d227bc7d2b3e8d159e4d2b4eb8c3d5c76107f94b579c11929d32c306d3f7d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_mal_1.snbt"
+hash = "5a5ae30db8ccf921c16c07cb549628586497f35a66ae1967b74609894411a0ab"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_mal_2.snbt"
+hash = "ecc2b773fcdacb5194140c83647054fff6a525dd0d921e8d3e7fc5843e169573"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_map_1.snbt"
+hash = "a19bfe5c896cbb87ef45c1b06efa55ce6368e083a36419d940b9780e88b368eb"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_map_2.snbt"
+hash = "f384f41925bc0f98a0b1ec1e5b606f12c9e172e180f296c0d5d627390d7b125c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_matrix_team.snbt"
+hash = "5ac6ee296a6d2e3bd7cff9969315a173af72a2a1837d8946b3c23e2e1355c2f2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_mek_1.snbt"
+hash = "b77e7615cc25fcf4186623c977b529b3aea07d46c946366b30e49eaaf6b34fae"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_mek_2.snbt"
+hash = "f7be792e73eb0442ba41cef8d84401925298e49b20ad35608761f2c8c97cce24"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_metalbee_1.snbt"
+hash = "ca353db881b6625cd32355e78bf5a118b18d82f45325a34b426a99f7851c9f90"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_metalbee_2.snbt"
+hash = "c66f07364fc62b44e0684ba6acbb6756d02d6a41953af515c93071d83e6eb9da"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_metal_1.snbt"
+hash = "807eedd4393455b9b409b29ff9b8053d986b1805c226a1affb4f2f859c07ae32"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_metal_2.snbt"
+hash = "21f0e5bcc2cb23bd50acb67feff1940235795479e29fb4b5263611fe54dcaa58"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_mi2_1.snbt"
+hash = "536c7fab7499cbf6318543e0787443f2e68e84a2ff7b78bc203b15e5cf2095c5"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_mi2_2.snbt"
+hash = "05f9cd4d27c68cb9ea1109555db2286db743c4ad40889e099b7388ef578023ee"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_mi2_3.snbt"
+hash = "2ad64aa7a71d5aea875d1229f4d7e6bd156b38ddd6b1e25cc6418a9a55b33b83"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_mi_1.snbt"
+hash = "0ea5de0bc793f23bcec3d3b560816c777b3a81ccd2571db5dd5c7714d6742d69"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_mi_2.snbt"
+hash = "be74c8201588c9a85812e8f77dd3a6821d8b25805a6c9faefbffaefed7e39899"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_mob_1.snbt"
+hash = "3df797d1c684095e6bb9eeb1ab83d45cd322750c3ce458000e88d9e74e88dd9a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_mob_2.snbt"
+hash = "e8ef4666946ab0e88cfd7d290734180abab423e1a60ceac51cf695659b3f5cc0"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_nature_1.snbt"
+hash = "d38554d712355a187a431d2f6546411fa62df23c2680c9ab3d7930d2f4db5466"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_nature_2.snbt"
+hash = "8f023c41c17aebc4bd60987535c8693752373279459464b3fa44b33a43b7ed86"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_neutron_3.snbt"
+hash = "69d297691c26a269b40246854503475f67f9feabe003a39a5f1c22c661770b56"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_nexus_3.snbt"
+hash = "7cd05596f485dbcad794bd5c256df60696ad3012c1cd340ceb01e9705458cbf1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_nine_1.snbt"
+hash = "fb03c1e0fd99c39d158af808fd927b41442721751e7a9f8530816c74100d1496"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_nine_2.snbt"
+hash = "dfbae260c783ae21e2f949462f116d6d8881885b96a7e7a92980a4cd778658f4"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_nine_3.snbt"
+hash = "857f1c33254651e8ae475f170fae76a08a880595f2d39bdaf1f1a119b8e56316"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_nine_4.snbt"
+hash = "8ac145bbd8e8c8f5ed23ff4f28de2b2523a05dcd5dd5327addd35750b073103e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_note_1.snbt"
+hash = "914914df18857907df50c8168192cccbf1ecb8452f1fd0eb5ad234c3d01fcb38"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_occ_1.snbt"
+hash = "91ab327be276f42eb81d748006038175c67e026ae1b1978c2d7b8ceb738916d2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_occ_2.snbt"
+hash = "aa12bf14f69c5faff109543cdae70a437757c21656ea9cd4f85fb1e43bc8965f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_omni_1.snbt"
+hash = "413ef2c833d9a624e84d9cf948224479cf3818d878c38035293a4aa389a8e1ad"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_omni_2.snbt"
+hash = "4ab25312954943993d21ff862ef991680da7d55f57099bd14cc4e4a44a58f671"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_omni_3.snbt"
+hash = "766ce1fef15efd41ec2a170400347c46a4fdf168e7c9578e28d02b69dca8d960"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_omni_4.snbt"
+hash = "b7c3bdafadd3a585947e989702f795b08a151f72414a0f5e5f430277a5db6d45"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_omni_5.snbt"
+hash = "b4616637c206164f9a46e2b286fd01bd87435e17f5fe67b2bfd865b4f1a35205"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_omni_6.snbt"
+hash = "0bcf49130036b1a6066f9ea1c5ddb7f39b6c5f55ac4aa7160eac2ff7b9e60408"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ore_1.snbt"
+hash = "48b9c6938e5e7b29d5c99e4df0b42e452e9a307ebc80847b915d56ee08dfd101"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ore_2.snbt"
+hash = "1fd83f5b36d05c2bc27184b2d954d653a321fc152f2445d166929470c6684412"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ori_1.snbt"
+hash = "dc598c309792685e7e1b6420a298f32efe56c26e87cde99f0c0ad15af39f1988"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ori_2.snbt"
+hash = "fffbfbbee685e4ce0ca82d9423fa518e7a9b806797b69c29fc5242a200f724a6"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_petro_1.snbt"
+hash = "a44f0a030d63ffc54cc2761ac6357897b39323a02177d375bdf1bad26d708a62"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_petro_2.snbt"
+hash = "1d8c48a4aba1d0a798b6f77bd4d1ef68f0970c8c4153aa0005d3862d427bc218"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_pipe_1.snbt"
+hash = "7701f097825a85f81406e2546da646e1f3d60d127c850bb7b0563a46506571ac"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_pipe_2.snbt"
+hash = "ed7d71caa982d647723bce3887a207f59a63916c2fb1cca68afa37afdaafd000"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_plant_1.snbt"
+hash = "cc2010f0137dbf0de2959365efe992f21450718cee5a915e1f6b3dbc20320230"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_plant_2.snbt"
+hash = "1c56aae2cd335430e0f360d003b970663991da8752c226d1ddb6b392d3cc70b8"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_pneu_1.snbt"
+hash = "e1f5ba794ca402ac1614cc0631ba778901527c0d957e25be66d7f8d6b856ce40"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_pneu_2.snbt"
+hash = "facef4a5b6b99d4416bdc66f5770f138aae1a110c7fe80037ece872b5c10f511"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_power_team.snbt"
+hash = "d8469454cc7c3d496051bb859919ae7d67a99771b30422de430118053e5bf001"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_pow_1.snbt"
+hash = "6f9befc9247f045f617c531ab04db47bad767ed92db0e5b52cbaa65a38be5446"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_pow_2.snbt"
+hash = "485facb8fa68330fb63b2045ed89bd72de0aea2ce1f7c1b7f024ae0ec12e8dcd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_quantum_5.snbt"
+hash = "a40d79164185f0fda058695f54d31cb8c1c78c5068153b6012b40fcfe977a951"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_quartz_1.snbt"
+hash = "db081669f9ee4dd58e8796450c87955018bc2dca34547cc68372966386ebf793"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_quartz_2.snbt"
+hash = "bf56fae9d27010b14ed8ae69653c19274f2fe169ab6aaf39b96e948d4ce18948"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_ae_pre_1.snbt"
+hash = "d2196a02491af0f6a1f852fceb13be1c478a8b5a6d252bf13704d12dfb6d1aa3"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_ae_pre_2.snbt"
+hash = "a0a44eb2160ae80d26a17d116807a5a13114c411ca2118672906f2f8a3f3a182"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_ae_pre_3.snbt"
+hash = "6184ff850de9dfcdc40db401f1b8b27386b52a6cce134598adeb260dd47dfd24"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_atm_pre_1.snbt"
+hash = "44bd76b14a122465a9cea3ceb212949f8f6373515a534baa39043f99e78ab11f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_atom_pre_1.snbt"
+hash = "2005fd5aac83aab79fe4d0bd128ee1a3821db7f93f01e07bc14692af3c7c9554"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_atom_pre_2.snbt"
+hash = "84f318b4211bc116d0772b47ae42d86c1608feeb935dd6f973baa72f1a177eb8"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_atom_pre_3.snbt"
+hash = "edf76435cb17a6622a25563655457dbf056ab8b2008910410e41de88ecac1ce1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_auto_1.snbt"
+hash = "46df679c702c7841ff60f279107ed5d9b9c508ba4ddd879c6a66199ca03746d5"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_auto_2.snbt"
+hash = "3ebc81443a32a5ee567380b779b9fa8c8954ca296c0a8a8691a92239baab1cff"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_auto_3.snbt"
+hash = "de15f2c2ea43415d0fa871279c49891feb523a91b3475f0be24941d2f16e1de7"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_ava_pre_1.snbt"
+hash = "08a0da44bd037bdce22e4b3a0d331056ba93cbf9ed1a9b3e01a855b4510da18b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_ava_pre_2.snbt"
+hash = "7314e2bfefe014e2bac9eb36a9765a1d5b487f6e4c18cd10ef8d232eebf689ad"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_ava_pre_3.snbt"
+hash = "2c5785811d4d079d62c8466f9e51e18ccde1d29c8e075484a8fbd0c48922015c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_ava_pre_4.snbt"
+hash = "6902a392fdd9956b48ced8a0fad35f5bca8dfc5da942bd0fbb1d6a3427df45e2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_ava_pre_6.snbt"
+hash = "f394755e07dd25e8cbdb2f89eaad4148543ad9f305e070dbb2bdf2f6c2c3841a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_chem_pre_1.snbt"
+hash = "ff02780ab821844015946ba48a6c2e95a975da95d74d50cdd9ecf95d70c27514"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_chem_pre_2.snbt"
+hash = "d09b436c27fd7c63827e52de4a3c7b8ceb7b4aa46346071a28b039114fc79d90"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_drac_pre_1.snbt"
+hash = "00167ee569d8dd7901d8bcbc85543ae03f2d81445baba2d2339070825df7aa74"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_drac_pre_2.snbt"
+hash = "ade2e634f37c31ba6e21ff8d3545f8fe7e03a4af0ada136ddaa67d09a315b944"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_drac_pre_3.snbt"
+hash = "5c069ed651ec3414ae1a62cf26e84edd1ae21c04bc98730fed613634c5f713c7"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_extra_pre_1.snbt"
+hash = "c57ca98b475007a3c247abe64d9a66523f106ca0c632629ac428958cfab7344c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_extra_pre_5.snbt"
+hash = "c98cb402e6d74c1865e5da76f78b2acb6770b19280bef84c4ea2cd84d9b8bac9"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_jd_pre_1.snbt"
+hash = "a3aa7716a1c141eb778366e00691895c41b33c85a80af9aa7c13d12a53543fbf"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_mal_late_1.snbt"
+hash = "9a4cdcb80fd321245f9c7ae477f3fbb99804370fdc58b652780674efd08bd34a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_mek_mid_1.snbt"
+hash = "7e8b07178824dc63b13d33d53d6182a66be047b80dc934806d423450f4367247"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_mek_mid_2.snbt"
+hash = "6f1b5120e6ceaec1b0b1253b9f94f30134dfc2c56523e21aba0ccf1bdb5ea3c1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_mek_pre_1.snbt"
+hash = "f4830333e05f97c7cf67a359d250db5aa01b728c00b0c63f8206f9efda7c9086"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_mek_pre_2.snbt"
+hash = "e19d8aea4c63b3cdd2ebc0cf6496263fae367e2a2ad3a66bc6103e241b4523ec"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_occ_late_1.snbt"
+hash = "36636287bd73eb7c75bd40ae7ed7a5c0e11750ba48f503596636f7c215cbbd2c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_pow_blazing_1.snbt"
+hash = "8024db91aef7ae2e5c12d3335b7aab6799a0e939fe53efc85c20ca116075f90d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_pow_niotic_1.snbt"
+hash = "90ffdb70f21f3b40ced4f265fbbc90163522c62dcaecc6c2100162d6487abc4c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_pow_nitro_1.snbt"
+hash = "7f40091ad337a3c460d30c87450c90688e40e6426da93106bcdb33aa097ab33a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_pow_pre_1.snbt"
+hash = "61d0b05ad442d2e423ba579de980eac7eb070db48e7426caff1e25b3b1131f88"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_pow_pre_2.snbt"
+hash = "ed161c32d824c8af63850ce722c6352b1487bdc955d41073024910ad0ab6037d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_r2_pow_spirited_1.snbt"
+hash = "dd710619f8dae3719dd6d844123ad62b86fc81dfdafda08370ebb2ac0fba02ba"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_react_1.snbt"
+hash = "b443c07491d05b52c39d959f007a1778cbdc7256a749b148363631585e6d3642"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_react_2.snbt"
+hash = "629663b243fbce734a2e946d11cc98576831710d33ba32bcc5fe8a6df879960a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_relic_1.snbt"
+hash = "fe789169c913712d99957b7642aeae4199b181f667fdd3b35b62ef029f498103"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_relic_2.snbt"
+hash = "598ebead3c3af49cc167ad7ec594c99ff3ad1bca6774a72c49f4be1498b00f22"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_rep_1.snbt"
+hash = "97e40d0fac0204a0d884e909c084c17b210e38142b6da01d2dde3d29dc6b9500"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_rep_2.snbt"
+hash = "90d9c42932aeb9416c01af5c62b58688fb2ff3ae756c3907cb46edf53325559b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_rep_3.snbt"
+hash = "77987109e02d512af76a36a06cb2699c4df30138adf4612d1fcd6d4198e1a71b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_rep_6.snbt"
+hash = "00e7f0e57338db5abec9e140790d78fba6cce9cf1e2afc05b5a6033c6e310f5d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_res_1.snbt"
+hash = "558a172004a6f73f8e7f8b2b8fe9bc52f383bc7f2d3cf515e3a440a29ada7675"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_res_2.snbt"
+hash = "c40334f282ca96d6479b1288b45fcc701b314873cc92e6f14069b1341b248c38"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_res_3.snbt"
+hash = "5d5f98b28d2f6ad20a69e6687fe11fa50e55913f90fe2bf8346dfdbe97d9f5f9"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_res_4.snbt"
+hash = "884882b548ffddd1f35f0a20b45d91a8b40989a618345323e0041c87461da374"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_ritual_team.snbt"
+hash = "396ab92e6b14c3d3b806c0645ff7e2d12c92efe184a6dc2aa783a734b1222b9f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_roots_1.snbt"
+hash = "1962aefd47b380a5d3f0dc2816763b03fce2d3827280543924fc13d10b1d5898"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_roots_2.snbt"
+hash = "bf5f734ebfb27c563aa17b181f5a3b0b56fe4003e9c074d8e4e445ab2c6ff20c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_sing_4.snbt"
+hash = "b4d59681f9986a0b615ff98c9f31416cfb8636965a1bd6ec9df8d107361c5583"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_sing_5.snbt"
+hash = "1cb526d3d162ee5062559b59ea63e84b981f5e1e5814d7c2ae7da7ffe512be12"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_spec_1.snbt"
+hash = "8f03608abce6679cca3d791efa33ed695473c65eefda839f8ec16938a000f515"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_spec_2.snbt"
+hash = "35cd556977ac50dbf85a62484e0741e934cea4ab274d1e246a0cec34a12ca2dd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_stabilizer_1.snbt"
+hash = "a761af9622bbaed5f6825e6da1b021fce1d08901fde1edc1589ae65892f5b289"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_stabilizer_2.snbt"
+hash = "44c392c75c1e61e52a32e279944bd4bbd9e23e390a402bd5fb3b42c98f4b6211"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_stabilizer_3.snbt"
+hash = "a9d686957c7753049a14e935871d7651e8a7deb0f3eb9e19f2358e06f3b38f1f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_star_1.snbt"
+hash = "71f730bb0bb294dab1970bf178baea5be01cf953bb8b8ff56b7ace5557bd62d0"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_star_2.snbt"
+hash = "545df0c006e4ac809c440046f591b3049a050ff1c9cda4ad89b9fad9433d464e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_the_1.snbt"
+hash = "da75b159c179d19441f0cbece6ef990a3e479677281264520bd3c5782d0fbb56"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_the_2.snbt"
+hash = "2410a7bfee1c0133a9d1b00889724d8f838df22ba2d057b811d0956e14f542e5"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_tree_1.snbt"
+hash = "fc7132d3dae09e719d83f1d7928945260ccdd69f96216e0c080c5d7821eb54ce"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_tree_2.snbt"
+hash = "ff6b466ef3a06323e6375c91aecaebad17684eeca804b529b39204a0b4ddd583"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_trial_1.snbt"
+hash = "c1fa1dc076c9312eba559ca6fa22a7dce9a8de096e7216ca7b26bd6cc16ea5d4"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_trial_2.snbt"
+hash = "d2437ee6101a249f460ab1d761d4a04d304d8706267560eb6c8cb74c2c41ac84"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_trial_3.snbt"
+hash = "670942bc00fdc984f86cc59d9eb8b93b430315b96655f71fb98b0249b597fff6"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_vill_1.snbt"
+hash = "e1f8419fab644143b5cef64c1be54ed709ac59c0898bfd973a0f78ff26f08afd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_vill_2.snbt"
+hash = "7205f91f8b7ccff3133795fd9ed30875a202bf4f4f6e2c32f8ee5959d6489240"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_witch_1.snbt"
+hash = "b1d5d007c9c6ba82df04805c91ab9eade35d5bbf8d8a4842abec9fbbbe606a26"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_witch_2.snbt"
+hash = "22cb3718fe1debbb1924a0474b0c3e5e89d117fcf025c3e08cfb601e0e057fb5"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_witness_1.snbt"
+hash = "79c5c27bee577fb90c371dffb90f3759e6884791094ffe8cf7ad8f56e03a5761"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_witness_2.snbt"
+hash = "e62396499a181a58db2558b704b30e598b489c2e118f8cff42cfede48f169ea8"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_witness_3.snbt"
+hash = "977ecdabddfe7bdae3e6fe237f75796dfdeb8f84bbee884c2225d4f2193a6be1"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_works_team.snbt"
+hash = "c42eb50ae69ca59d46ee68b845c854329a3a913ab24b25736231aaa1294a03d4"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_xy_1.snbt"
+hash = "534a3865bb270c2c810ef0c0c88fbc94040c08995ae20724924919c29b1c86c5"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/synthesis_xy_2.snbt"
+hash = "94d86409e535efd21e370f4aa09cfd46570bcee9fc48586bf91b57d39c2c4166"
+
+[[files]]
+file = "config/ftbteams-server.snbt"
+hash = "9bd37cc28e98715609164df1cf0320a92ed64ee25640844664246956bbfe03ae"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "c4eccc286c6cc03e11d5fdb3ce1b45a160cc076a826829c51a5bb2f033aec913"
+
+[[files]]
+file = "config/modular_machinery_reborn/Ars/common.toml"
+hash = "a22285fa3e53e46269acaf84d44e83c05c3d487aeb125d954e6dd08bed22aa26"
+
+[[files]]
+file = "config/modular_machinery_reborn/base/energy_hatch.toml"
+hash = "c150273a5a9f3e2b52b6b7c9198d7c7192209e401c38c41e0b5451a817f46221"
+
+[[files]]
+file = "config/modular_machinery_reborn/base/fluid_hatch.toml"
+hash = "709d4f3ce2814f3c12abece666c0973201bfcc057151d085a2cae51d14f534aa"
+
+[[files]]
+file = "config/modular_machinery_reborn/Mekanism/chemical_hatch.toml"
+hash = "826c0b17e67f100e084d4c2fd4a39fe5a06fe99d568ff4e1e39c9310934f2e26"
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "17138affd77f4cb74286696276e8ec1c1b62cea4c9cf16e07495eacbb8152822"
+
+[[files]]
+file = "kubejs/assets/avaritia/lang/ru_ru.json"
+hash = "6bcfaf3c0a80e47c3e0cc46905cdc326d963ca0ed6b63cc91a703fb109c2b6b3"
+
+[[files]]
+file = "kubejs/assets/charginggadgets/lang/ru_ru.json"
+hash = "eba6bea8297dd193f08033da24a4a0089872cd87b61cdfa52ba2671694e0f0a0"
+
+[[files]]
+file = "kubejs/assets/enchanted/lang/ru_ru.json"
+hash = "c47f6f9beec75961d43dfd865130fc4a34967cffe773e0257b7eb2c6d224b89e"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/ru_ru.json"
+hash = "48674d0d6654a0f9c9608f723fab69a35b7995ed5f495982b0b05b96ed73e80b"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/controller/matter_replicator_fault.json"
+hash = "6721be6882733f6688e0877b5b8f312ca856900b9bec08bffcde38c77136f378"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/controller/matter_replicator_lit.json"
+hash = "8f1952fefed6e6514b121e591980c37830c15fa0d65da4164696fd75fd9fd23d"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/controller/matter_replicator_rest.json"
+hash = "1b351bd1c51e04df82f3414b4f5f894e899ae8320bb641105f39e651d673cfbc"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/controller/quantum_forge_fault.json"
+hash = "f08a1acd4bda04eef2cc2659245af608d33be508f0e96364b18d2f1bde376dc1"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/controller/quantum_forge_lit.json"
+hash = "8ba2db3dd2e02a21cf5c54a5d919d2a3d5d1e47423ab342505de91b52f2ffb99"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/controller/quantum_forge_rest.json"
+hash = "e87ba613c9be1954c002f1a0572770bcaacf0e0196c4a7054bb8d7b83943820c"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/controller/reality_stabilizer_fault.json"
+hash = "bfe962a14e5c70599d2112fe59073b80a389471385960a9fa30fc3f6681c1702"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/controller/reality_stabilizer_lit.json"
+hash = "9ec9ec6558a29fea85acec86dec97c98bb5f02fd212bd4ff9d3e9feb5f7940e1"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/controller/reality_stabilizer_rest.json"
+hash = "cad7ab8141f60872ed5c91618dafab5f3b487f3b643bd38bd7dee3f6ea4d33ad"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/controller/resonance_crystallizer_fault.json"
+hash = "c01ae674ff5d445e7ee8db466231fd04ea14f27b58dca75a589c3cdbbf416c68"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/controller/resonance_crystallizer_lit.json"
+hash = "1c8c8b97f542624ad01c8dde9cebdeac0e6beff950c98cf82b512b4d568a4630"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/controller/resonance_crystallizer_rest.json"
+hash = "4954c9d60ce0031585a9c68dc7145b58e45e387b4fa608a53e5810ab51c760f9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/synthesis/matter_replicator_fault.png"
+hash = "e7927b18e611cd7cf556a2cd0d97b264319a0435235ea4d539a5f54c296ec710"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/synthesis/matter_replicator_lit.png"
+hash = "25a4a8bfd9bd6bb6c80d495fdaf5aa17d5c9623196d347d047444c9106e2f587"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/synthesis/matter_replicator_rest.png"
+hash = "d895b70a5af59ed4cc22a50da43b715d1b130cfbb464b49e4252d63ac9d20749"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/synthesis/quantum_forge_fault.png"
+hash = "bd9cdbab19808974f635564c2490ca363452a355c60042ef189670f66d363394"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/synthesis/quantum_forge_lit.png"
+hash = "6917b95c8ba4f6d2b4ea9e76d6223fc40bcaa896e0624291223ffa4b3b643cc8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/synthesis/quantum_forge_rest.png"
+hash = "c468607fe56cbd5307bdc51b66a749dce01af61b1a6b9a08e86e1ed2064e07b3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/synthesis/reality_stabilizer_fault.png"
+hash = "348f0250d357e5d1d8f6a535aaa8e5f71b7e150ba94675a80c3a35f14a5b3470"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/synthesis/reality_stabilizer_lit.png"
+hash = "0a73bbd335dfb1308ce5a1640b895fa1d06431c198f6190731e21ee93c0781b2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/synthesis/reality_stabilizer_rest.png"
+hash = "c011515f869f2073857cbd8a0ff4b9ce7d675f66ec5e7cd59a8a4ba5cf5c1325"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/synthesis/resonance_crystallizer_fault.png"
+hash = "8dd838eaa043692ed6a13330f0fa8a7014959d6b323ae735de5e0e0a2b910758"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/synthesis/resonance_crystallizer_lit.png"
+hash = "dc260eea610d14327c823eab7930b01f288d881a1d54327ae823916fcb016be8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/synthesis/resonance_crystallizer_rest.png"
+hash = "a6018102d65bbf926e2e6040dcdc765c25bb7093cca131b1173913924576ea9b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/bronze_manifold.png"
+hash = "5765e93eee6104caa404f646db0ae77484111c700fa031454d3d2d656f482b25"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/carbon_frame.png"
+hash = "961f27b682be6686cbadfa7012d3cc74d8e2be293d3d14a01af8342e7dcba07d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cold_start.png"
+hash = "b023378846c1f07efae2f90f589af1c7cacedd75905eface65aa321fe6382f5e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cosmic_axis.png"
+hash = "81f885d3be3526be33d357d8f53c24ec0039653f3d957080b04137ae3072b8fe"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/coupling_loop.png"
+hash = "b4735844b2a2d3e5b83be9b0f7746c6d4eca425c4f460fe69db7054e378557f9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/dispatch_board.png"
+hash = "837be01725e30b7e71f24101abe7caa9c7aa6b38e460d8b31e4722010559372d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/distribution_frame.png"
+hash = "8843246da5b6a7fc7820f99a821d059959b1ffd392068e19d9017f09133b4842"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/energizing_rod_bundle.png"
+hash = "690a936ef6f52a1d67d696f518508289b35aa428f59365cfafdb43cf9f1e967c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/facet_bond.png"
+hash = "dfb41eccfa9ccc604914727804bb0d6cf78af5fb4f0cd717bcd2f0180d2a9b9a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/facet_light.png"
+hash = "280e5fffdd2286c9df88aa8bc6b948921b9c213a19dfec8a727b20b4d4a902fd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/facet_pulse.png"
+hash = "987a903abee1593e9ce563751c1cfa9010097996051f91901311c8718e337ef2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/facet_shift.png"
+hash = "3c1bc33743564e33faeeec7af6ab411d023fe94d8390e81cbe2fd296eaa78159"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/facet_trace.png"
+hash = "a2b1982bf7e2a1396e102fd82c99e76e079a6bfb8e49dcead5e881e3eb5e8b46"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/flux_stator.png"
+hash = "e9f55a1387e3044b3fa0407e514054d1f1a1528a8964851560f3a8e69e5f03a9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/guardian_plate.png"
+hash = "5b5e03a2734f6c9089a61f460ef12ea35c8f4c92a146fd4cdcb7f34db67213a3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/matrix_nine.png"
+hash = "5782971b558cd508815faea3f6e739ff2291d6e03701d4921935788867a46721"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/matter_lattice.png"
+hash = "8592d38ef267708ba8b327d40be9cfdf289e7b5d5075a88ce32136eef6343065"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/mounting_bracket.png"
+hash = "e57e2042f38cc351d94b541fb134e95e36edf9540fefd1d28bc5f19f313b7c20"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pillar_breath.png"
+hash = "6c1bc05845c689de342776bff06f116d4fb062defad98d232b12211302fdcb85"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pillar_life.png"
+hash = "86c12eacd9f6efbbaaab921b0ebe21f31c1a63a6063d2105b045ec701e667e8e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pillar_sky.png"
+hash = "003d05030543bd72f6b310cac7e1b9b94000b6a8905122b3a814b6a17cc847d8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pillar_spark.png"
+hash = "886341a0a97939e62ac982277050fe1d7e3594707d29818abbbaad9e17a95bf4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pillar_spring.png"
+hash = "25118fb60fb5e57c2edb28563d160b6c7ebb0651f1f6e9ad398642d7ca26c6db"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pillar_stone.png"
+hash = "60e61f35bdbb6fef23623892ce7113f9e81d2000c32d845f98a0b2bb3e45d3c8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pillar_tide.png"
+hash = "0f5353e8d900f71494ed588e0f56554748ecc3f9dd1a32fb788b5ff1f25a1404"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pressure_bridge.png"
+hash = "63b15b26987787437ace1af67e13a215cd6f2b4175001924074780f6b9c7edd1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/quantum_frame.png"
+hash = "93bdfd51447158b8d921c3f6cd2edd30bff1640d96a5808ec0d9a72a7901365a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/resonance_bed.png"
+hash = "133453bc4badd17335bed2e94e2da8ccf4b10cf83da8fae6eac14f82200aae02"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/resonant_crystal.png"
+hash = "a49348e94eadc04da23024d0321a3012e55ca93d37c2c9dee65b9c75eb3f1c9c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/resonant_lens.png"
+hash = "fc3961dfd6bf9721d7db811a3b632950dd4d4b13c711c17bd6e515e1fa27e910"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/rotor_insert.png"
+hash = "6cce6c383dcd8c4373b532af977828e4e0b01e075c8471c535b120560124646b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/route_beacon.png"
+hash = "098c8262269b82fcf30a9cf9687acd1d4fc47d0330e24fb44645264f42f019d3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/sample_library.png"
+hash = "92e0fcf85106163f13a28cddd0c93f1696d342fcfba8e86fe154199ee4a5f0f1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seal_mal.png"
+hash = "68ca83ed882e9eeb313530406ea7b39031992e4db1d43422f51473623df4274d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seal_nature.png"
+hash = "714e908c5cc098f3b2cb92fb418dfea613ded080ecd13ed11ffadaa895a24ca2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seal_occ.png"
+hash = "796e44285bcbf1335d279a7e733a317041adcb7139b5c98532b8651b592ed97e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seal_roots.png"
+hash = "c917e3f531156105574418ddf3b7cdbeb5012f8d6e4d42b9a68d263883febaae"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seal_spec.png"
+hash = "7d87901381bf80746af403bbe1fd8b6ff3a2614152d882999cc67de82aab990f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seal_the.png"
+hash = "a98144647a0b04967ee8c93eea3e8426352bf71890c6fe1a61c3214b7ed0d136"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_mal_nature.png"
+hash = "648bb06466d38962971b3b5f153e4a18904c3f1f65b331a266446ddaa7798014"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_mal_roots.png"
+hash = "a9a60a331c1a9ee96766a74cc43a4117bbbca5fa40b7992e414312f59da83288"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_mal_spec.png"
+hash = "148c613c852040292057896c91f24a6d6198f22e4cb506b35570298b129cfeef"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_mal_the.png"
+hash = "00b6595dd04bad67520887bcaeae72ba41e2ed42507ffc870d683be2ae8e96c4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_nature_roots.png"
+hash = "97b1c796096c2dec3cf08c83f9ffe2782176665106766854f1c9036887fbd859"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_occ_mal.png"
+hash = "78d7f0b44be7c77ac32349452ae438d14d0d58f5e9a27963a06a16bc25bb3214"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_occ_nature.png"
+hash = "f73b97e01feb5de08491f5b9b1c90d11fb97ff18640caa259c58ea714eb37154"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_occ_roots.png"
+hash = "25d253717cf315fbfab4d8b9c7807636337520fc78d5de420d5221a892c11028"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_occ_spec.png"
+hash = "e77b4a1bb35108994bbcec03fde398cf3add5caf655374ff78cd53abc5f0d910"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_occ_the.png"
+hash = "a0808b051d5e977f7e4b2053385c30fa6078cd7a2fd4b5f026a68c5eaebfc6aa"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_spec_nature.png"
+hash = "eb9107be68c9499e73a448a5fb43d18276a4716242d0e8b7806f60fbe30eef8d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_spec_roots.png"
+hash = "47b8b20b77a57664bfec480e09a9f8f8bb93ca6d198710a751bb50c71ba565cf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_the_nature.png"
+hash = "51d408ea78b61f77fd45a0cc456a84ab271abe91d48a7c5eadc2688f6be73651"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_the_roots.png"
+hash = "26b42f482ac72abe28e7015655e6cf7ba10d0b9f7f182467fc538ec01b3927f5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/seed_the_spec.png"
+hash = "f9ad6c5685c3cf85477ff3d0087199ffbd96d1030621ba99759f112126f388a4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/spectrum_prism.png"
+hash = "1a43f95eba6f42b085c1e24a5bf2013963eb69eb58124a6b4f7e026c2bfe42a1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/star_chart.png"
+hash = "99a7b9d354e17633da4a12e2d98c83dcc0cd9951d31b7700640dfac3e276d586"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/survey_case.png"
+hash = "56c4ef8375fff69fdb3d65707e2ed2df7593568dd0926be8843ee4b41ca3287a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/survey_key.png"
+hash = "57137f1e8cbb64dcfdee0b8f0a98d6234582afdc776c3c6675b7c9b25ceda130"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/synthesis_heart.png"
+hash = "d83d997c0888016adda05d6ceadb33c2059de6930326428aa047b76a2f7bc33d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_aa.png"
+hash = "78f9b6a1f624c028cd0c57dc746217a440f032b57afc225f0a2cbf5d11d76326"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_ae.png"
+hash = "f41d7c5fdf4142240a1c6917bc9fc50f049c0fe08e9adeb48811e68c1c4eeda9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_apo.png"
+hash = "94b0f5f8ef6af96ecebe99999e0adecf845ee8e931fb4fb1efb72b7b0b8e0659"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_ars.png"
+hash = "b4306dd58da9b3d95e755b3caded955925172212ce0f065594f2430cdf6565e6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_atm.png"
+hash = "1a483c307e60b3b4c6fb9394151b9a5bf01dcab9d6f05d68da869c6c8e534de0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_atom_s1.png"
+hash = "cb5570442feffd2735ba41a08ee799edd2ca357e83d1d4db882d69d3b3b1df8c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_atom_s2.png"
+hash = "91a85a77c65f8a0f9e971806251be011f3bcfdc7f0c8edb420a6201969fedd1d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_auto_s1.png"
+hash = "641c7c6f7529603806650be444edd29b4fd0f856081a4194b5ca65b6c2f16d85"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_auto_s2.png"
+hash = "661864097caa936c54c2d63644097ff289bd269e526897059cd8f9688e5045fc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_ava.png"
+hash = "ef9248c947d1b1b6e64f6975df342434d65ea6e591be5b61b4c9344d08e38e13"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_bag.png"
+hash = "ea2a9d604ce137bd8536bc3e741e5ec53a336c0e56136640c0febbe3872757f2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_bee.png"
+hash = "6ac016b523df82116dc895aa5af535ae45f01d231f039dcaa794b7bd8cc56330"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_bumble.png"
+hash = "81cdb7de0bcfc2c5dc3f6cfa96f77f1a104a20aeb6f9db068d7a3b6a363ca342"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_cat.png"
+hash = "53ead14beba603478af805e8d31c0e682e5e0f335d2fed77f3a54aa040d87f68"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_cc.png"
+hash = "420cfd92632f13da370d7cc7463eaeb3d7752ae0909246fbe88df9cd332713b4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_cells_s1.png"
+hash = "c5da6e52c132f9a2ae209850b6c87d700ef278475798606970ddc3a03e854ad1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_cells_s2.png"
+hash = "47c7ba992d286fd9c37b84a8a087e049ee067f819fd82a8d8e4357efba24661c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_chest.png"
+hash = "c3c5ca61b96e2fec03f99f5a263fd23117172c70eba5435bd7015cb6bdb4c8c8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_dim.png"
+hash = "d33c0a9e6061debd6fd9abc74a67cec3f0cbcf9bf1dc20effc13e1568a7745b8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_drac.png"
+hash = "85953980bff4e35baea53908d8ac13b6299ca181d5efc27ad058a4046a5390d8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_drawer.png"
+hash = "38b75745217d3a9ff69d1805958277263ac0aa44192014bd6f8a206e70976cda"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_elem.png"
+hash = "ddcdecf6a40cf2750cff69e88de7a091cb65597e44150fbcb47e6e973920dd6d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_evil.png"
+hash = "65b235bd0cb04d581e6cc6d1a3506c4fc45b85d8de966a491478ff1600f57a21"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_final.png"
+hash = "4b3ffaa00b7cbafa9bd7f63c58329a0d4e92cc3a2cb977e3ac095ed4f3e7c49b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_flight.png"
+hash = "15a1176462af2be84c7bf90f27b5ce3282d0766856cf414ea4fbbfcd50e0ae9b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_food.png"
+hash = "53fe3c19f7ec6f033683fec73b35f56997327351a9fb93bcbb4b324368d54eeb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_forbid.png"
+hash = "b77a4e82ac08aac6c8c540bb3ced575bbf4d674b42257ff0bd10410982f8b49b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_force.png"
+hash = "12bf4843ae760295ccbd2e78b0a58dd7b01afc0e1b2463d8d09724b28d2dd96b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_forge.png"
+hash = "cd5d6502d051a43016ce30005b10590764c92dfe084c2bdf212d522c71b3611b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_gate.png"
+hash = "27a01bb27023308dbc4c65958169104a574c46261512afdae73373c002048b6d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_gear.png"
+hash = "9aa5faee619f245ec13be8ef933ef398274a4e90b3bcd395bb3501f80714b943"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_gen.png"
+hash = "4c0c86a0e8270a2826f269664183ed040d9a8234e31a02ab1a35ca4385b1e930"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_herb.png"
+hash = "095d5b83a4b7fc9e13bff3b179d29ba88bc7e18fbea84b31465ba24c07bb1488"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_home.png"
+hash = "717fd944bbc5edf3076c7e7e75a85e5db5d12e70836fcb479c9e3248daa9cad3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_ie.png"
+hash = "42a27204cc6191d2a86ce81408de6edb6c51c891d90ce7d1aafcb2b949bf6c2e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_immortal.png"
+hash = "8be4e435257583351bae48b2ec3429bdc5af5e40379740afcad9d51105331fe4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_ind.png"
+hash = "9f0b23d01893639a9c7e7b942a4c881b13ee4792d651d8bbf28bc91e8155e04a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_infinite.png"
+hash = "64aa31715414427b7931018a68a9379ef90ad9e1516398e5cada01e0f6664d1d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_io.png"
+hash = "0d027ec92270110a1d8eb0096a152518472f8054e98c9f71ec386fe7f85237ae"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_iron.png"
+hash = "d95dc8e8b7f8978de22ad244bb2b33b6ae63888172a1c14dd8b4b29bee181d9b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_jd.png"
+hash = "5fd72c766e1d48cb3c88c418bbd1d1c017080325f4def12d1560b023f624aadb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_kiln.png"
+hash = "43ac6750dee5e410e23e309bc9934c5969c110ae7df58d1e4f3c3de60a290f8e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_legacy.png"
+hash = "ff1367d16fbfc206a1b5de4664b6ad7c0722468c9d9194d3848cab71b9edf8a8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_logic.png"
+hash = "9d0f881d640c3af41bf7a1e106c3ffba392fa9fc5ae02ca4cf6851ac6f487332"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_mahou.png"
+hash = "cb4f7a168fb8f5b9c00ba8f7eb05c90b0f68205c40030a8f8d240eb0a86266d6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_mal.png"
+hash = "51a3d9ba842ad7722d54d666ba2a0818574ca09b5c7b06009b1e5359aed7ea76"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_map.png"
+hash = "aec1adec804abd84acafc292afaa1b56f6740bb603337267b153226211bf2dae"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_mek_s1.png"
+hash = "988fa3d125f064a7e9a3ba0538b1649679019ff160c934716af755401904688f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_mek_s2.png"
+hash = "79b36795a7375b14337d4f47a4aa511a62148d906b5e5e06ef4626e937bab70f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_metal.png"
+hash = "8b4fb6e1539fb8d443be15fe2e39fb8214867a0d6b4ef8340fe2eae16589ed22"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_metalbee.png"
+hash = "816da48a4f39e494f04098b130fa20a8e86b13485cda0995ac9d33722c0e8d30"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_mi.png"
+hash = "0ed129c45ce2b3edb8c1150bf76cbce64f1813362e2c88005985138358d02c9a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_mi2.png"
+hash = "bd813ae335ca41a534c859bb6900e15ba487db455b679800d95eb38f14bcd4a0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_mob.png"
+hash = "bb036c4d67e3a827a9d08c102d2c6bdc530da208d19c6c6ea802729eea809b02"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_nature.png"
+hash = "f7c80c6c918d26e286115dd0c7ec60c97ed99458fc9e29a927a4b9680d4a864a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_nine.png"
+hash = "8a82b37242d890880cd51fe5f2f8e5ca393437d7e2fd576c2a2d81d4637ba8cd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_occ.png"
+hash = "96d5475580e18f102d4c2a397cf7ee6971c8ff878e31e0452b7fb15222bbf53b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_omni.png"
+hash = "50e455d893bfa45313b0099975b1fdb3ea15290298a87e9ed859732e870d994b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_ore.png"
+hash = "c330018e5ae7e13f165c31ce622f65e7cbcdee34ed00c280a76ad482be74c39f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_ori.png"
+hash = "1f5729dec58fca378cb71c7506c036579302027173e00796714edb17d2cb270d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_petro.png"
+hash = "79a35a3e2d089841fb49b9306e69d8617117cb52ec6804003e177723e3282191"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_pipe.png"
+hash = "ba1887293c1794f194ed2aec635ebfa6348563dc6544c7f67ce440de95da454c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_pneu.png"
+hash = "58e3ae87ac875d6d01fa5adbc55b5edf991868b699e00d913ad6a54b29f0d9bf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_pow.png"
+hash = "561fda5d7d9778bcf660a82f9320f5b45eb898d1d13b82049ee7639bc71474b6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_quartz.png"
+hash = "f54efcfcfcf96d72b0882a2377e5076088cc0a957ada8bf58a4ac88343f37b30"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_react.png"
+hash = "3a6ad7d876ab5d92a9cca540f007d578cc07851c5e7c52800587d9ff74cbe487"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_relic.png"
+hash = "81670620d239ef5ba5bb4f4c49bf9920e183fd1bd907537fab182030709106c9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_rep.png"
+hash = "4caa0d52a8cac8f257d7ed8a313da2e2d5721bb551055c4e2092f5d1e6dcfe8b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_res.png"
+hash = "71e33a61d12137a73ab7fddbd771108b6b0163a75c9364bc2ecdb0b482ccf828"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_roots.png"
+hash = "88b0e8943181845d3e47bbcb3bf053ebd18fd6c5cae52f172af607238735d871"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_spec.png"
+hash = "4f3a1f0a34711388f1e216e1c532fc1733d87a1cf0151946baae2888e90406bd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_stabilizer.png"
+hash = "0794892e9271d0f864603967e6ed54b1399bf1b4a519511f629cfa9402cd2a63"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_star.png"
+hash = "86a6864dc476bfd87b94c18c8025122862181c6135105f681222fdc54cd178d9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_the.png"
+hash = "f6c63e583b82b4bbb2aff5a73b11e4f973b86f14d73418bfd799762d373e26de"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_tree.png"
+hash = "69b4e98a36626c793b49982286286a44a7c760047a97efd5e6262f8d9a7b0807"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_trial.png"
+hash = "9785cefd56eb206979f4f1477a9fca95ec3882fce24d5f103683e26508c84205"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_vill.png"
+hash = "55e17f3a180d56919663ce9fd6d3c1d27133557011726139be0941c8f5a9e0a6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_witch.png"
+hash = "f52e2f0dd409024097108233a507fe1147bd84adc3d492b625bac636d4d1cde7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_witness.png"
+hash = "a65a84949a780d6d961688e98771ae26bb05d56ea4be9a6b7c2d55365f23abe6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/card_xy.png"
+hash = "8c855e64456c3c2b2d9f6a12eda11670c36c4856c4008c18dc9a88034e91b03c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_aa.png"
+hash = "6f83ebc73e6cbe48c13501da1b06e6e07d27f95eade77266a162a6ba650e77d1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_ae.png"
+hash = "1dc14bd73317850fc9bd302dc498602532552960f60834d585d1684793af29d8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_apo.png"
+hash = "d99746253d76332b9bbbfb5dce583bd13a715980a1ba03efaa99a5b10507a981"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_ars.png"
+hash = "4e4980c22d7fd066153c264ff2ab27606daf069c8d9c76c9f35b1bbe0e3f832f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_atm.png"
+hash = "73c91f7ec9e4e536e1c68272dfcf55287346257915e8200cae97880e8ed3d8cd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_atom_s1.png"
+hash = "9e55873ae57824bc7ff0f5d23eb71efc5863a68f76d6b3842f31906cfb79c080"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_atom_s2.png"
+hash = "22069f821463bdb5671d3b25aa930b844e260de6bd42c01c73bb345cf63ef53e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_auto_s1.png"
+hash = "fb5143f7390dec28e2858b360f71335ef4bb25ec153ed10b8407d5a1730fea90"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_auto_s2.png"
+hash = "dcec5bf9bbe55662221c038329e56263738f9d7edf0a550468f1a162b7ad9193"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_ava.png"
+hash = "4eb9ec0c832606614c7f4d18df7a7d0755eeea4b4b960e002d145ad81119e60a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_bag.png"
+hash = "242d10b56532fa6cf338cd3a3b1aff4b4e1588489ab4a0022a3a0276cfa941e2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_bee.png"
+hash = "cc8876c8d1a3f4975f2b0953118408dbf79f479e232e2d5299fdacbffdc93467"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_bumble.png"
+hash = "ce2d2ef9ccaa31ed0e1293fd93b66502e93e129c9fdcd2a5c157d364e7e87c38"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_cat.png"
+hash = "811c53da7cb9565c4b911e585d939fee91b20d116bdcd3beaa811d6aa7949c98"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_cc.png"
+hash = "c80d82714b772396374a97ecfc2c250b0d5eaae1861886b8073d5aa15a1aca00"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_cells_s1.png"
+hash = "11db0af9d89ca5a393175b0874bf882543af727f296d8e4ba28c96a43c8a47c2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_cells_s2.png"
+hash = "a097ca989fb6e91f6d465a5b354b74f6d56e56d2c8243e1547eff9002d689dfd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_chest.png"
+hash = "19e344670ed353971502c2c92cdad2009c0402f28e9f418709acb7d38c64eb3d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_dim.png"
+hash = "d3f7890d9121f6746f424d10ef0c11eef258db013079f5050b8cc71c8d2142dc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_drac.png"
+hash = "427735c1688ab1b09509631f279e40c76a64b1734eb9acb9787f9229b3728b23"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_drawer.png"
+hash = "1b4d1ac175a2c39f6c3cd12fba747b2be4b631121c1b7d9a28748c9ec082514d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_elem.png"
+hash = "444c4577ddf27e456f986e3c6b2b3254d4be48c5e5e582087048f57ac2c65aaa"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_evil.png"
+hash = "7e609ae24712b27a307c29d704964271d519f44be0e22ce43857f336810a5baa"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_final.png"
+hash = "7dc8d790e5c3cafe2defc37ce50c4098a27db4e73bcf7c862d4e1af3bc948e4c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_flight.png"
+hash = "8b20d469f6140020dee07ebf086fd9588c5916a9422b8237975d485e212d35de"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_food.png"
+hash = "9db823369f9012089684904d19eac6f9e390d7de241453942801176d53dd407f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_forbid.png"
+hash = "d2b3b70446e7606c6985bb150e8f9ad695bdaee7e2e7ae8eb9630121364643c8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_force.png"
+hash = "2ce7faee587a9be63a4b9c91535f2f3529f11183883e9203714bdb5f8b597947"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_forge.png"
+hash = "64a2426a66c93a56e4428c79762c0a76eb256597f83b39745321fa7a017d3cc3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_gate.png"
+hash = "230adfe5cd5937426f2e053a46cb8aac6da34d9e5c048f0935e08ba9b5b1e57b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_gear.png"
+hash = "94e0f6bb2ef134b8fa93e20eabf52e4a055b42687a408558e28da2c942518bee"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_gen.png"
+hash = "d4a05bbf76e785c750a02670f0557e9229ff3280755c2d6dbe6a347b8a677351"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_herb.png"
+hash = "064bbf7660d07474a4021b8b3b9cc1c904ec0e6d87b0c6d9b6d28bd80939b21e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_home.png"
+hash = "4b10180aa50dd89dde1da85d97a37339bee9c00c28b46a18d24d800040af89d7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_ie.png"
+hash = "af831977b45940d9a52ec234b3afe74f3f05d0f3724cf9644efbf40801984f42"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_immortal.png"
+hash = "104f1bba5cc5eb6396dab6df7272967715600fc04607e5e938c03b298a336d59"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_ind.png"
+hash = "84ec03829083889f9313076a39b15a8b6a80888a993ff18786e3aff885badb2e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_infinite.png"
+hash = "c98d18c4935b79926c0e0d6bb1b558cbcd404ab47893c1cc0c99d308ea59ffc4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_io.png"
+hash = "b5f937b6d1491bcd6058d3f5a570afe876a547f77c4a8891cc7eee6c9a8f2e75"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_iron.png"
+hash = "41ec7baeae46d44b32339455a2010080090e10f6742ffd4a981f9e5898b1267a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_jd.png"
+hash = "3ba69187378d49e544ce2b7aa0c30f19f16bcb5b4e21286b6a0328782f5c03c1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_kiln.png"
+hash = "7ff865d197c5509da956987d486d11b78530bc1f944630ca2140d03761d1beb2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_legacy.png"
+hash = "ea94fb77c03d1684bc5f252a5c10281c613933d02ca5d6959f7f4a0935e92e6d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_logic.png"
+hash = "4d58b33a61c4df78f883bfe06d2f0e6dd957e8ffe72b8f3184834293496ba54e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_mahou.png"
+hash = "9fd34a246ad9a50b4d6edca938b87d70a2b7bd6e36b46d24eebe0f011d2c263b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_mal.png"
+hash = "56eeba31e902f63e05d909cda1fa32309fcef52388fc35aca2a57f010235a6da"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_map.png"
+hash = "dc5f53af255760c0a602c89a051449c1ac6f338e60bfc40786014ecc2c0dd76f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_mek_s1.png"
+hash = "c1b8423753327077bf9574107f8a30a80e143cebb6124c093d76fd36217626e3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_mek_s2.png"
+hash = "445d763ba98d03f0d6755b7d02ffd771dc64632228cdc7650d1ad9e93afe8b8b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_metal.png"
+hash = "9e1d96972f1c34f9fc9a4cdd28d833048456a8fa28524a0219c609deaa4c0540"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_metalbee.png"
+hash = "b062f3877f036d396620164fc7ad4e9a1024abb42ab080797663f527fd501452"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_mi.png"
+hash = "190e43a6e5542e94eaf09f66337ed49bb451e80863e1e12ed28afae06ad5aa2c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_mi2.png"
+hash = "32d0c9f3839e10ec8fee2599083ebb370b43d4b4ab2e4558d5b3b1a651a259cd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_mob.png"
+hash = "49038d9b2d06b64a2a73036203fbcf21a2ceb457598c22826c4d08683ffad265"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_nature.png"
+hash = "7cbab33aefda0d14d85a7988fc1e97fdb561d4114e728e8952781f030a1c755d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_nine.png"
+hash = "181f938e114b1412b7b919fe24af86b4f1c78ffc53bb73747c24f0317e88c7e7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_occ.png"
+hash = "17e838b1f308cdd4bde71b9fb0e7d1c4b05c348f224b273e92ae1157d2707cc6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_omni.png"
+hash = "dc70682ded32b7b135763bd1164b7fbed912ce9c6253bd5e2cd279607a76ce58"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_ore.png"
+hash = "a2dbf0a2e29bff923dcfd9b449e370b2300c5871f0414d25efcc7e61b384c4da"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_ori.png"
+hash = "8c616e10eebc9ba4d03a97402b6b1e88b2c9fd98cdc52c6c524fe6eda4d6b2b2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_petro.png"
+hash = "274edf1713c278955904b18bae7db7d0a57ef35ff4ebf1c1666e427e974df4e9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_pipe.png"
+hash = "e5a31c9cba694a563d64ce62aab2e8bf29d1cbbc91086087c883c5b8f387790f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_pneu.png"
+hash = "65030a744e17cafcb650a1209302b84f8d767ff84869de55cd2e125de0d3ae86"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_pow.png"
+hash = "3439c01e241b8aced465b8d5d1975dd1281178015b44764cb0efcfe47ce2153c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_quartz.png"
+hash = "b1841bcaaf349afa54478169a60711af58584571c8f8abbb107ee3c4c8cceb5a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_react.png"
+hash = "20e6fca0708a34d46769bd274f64ae87509b4df23dfb8f6cdcc4ef03cbc8cc92"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_relic.png"
+hash = "0cfd3012b23c4b23ed28e8d1d9ccc5df6fee32dcf5e3913b03523c18a7fcb50f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_rep.png"
+hash = "3311f802d6d8bca73309261b1db851f62e8946273dff1799cdd7edfe3662ff5d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_res.png"
+hash = "0d01421500c3402dca2838d7241c8256f21404e36be8ce971b5248301627b645"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_roots.png"
+hash = "cc717f8d705ec50bb9ba23401a7cd806a05fec41b8d559526b8f0e469a15890b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_spec.png"
+hash = "e3860b983d4da975cb5e560a2e3e7926f402afad3c288525264e9d418103fbd7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_stabilizer.png"
+hash = "c7183a6222d597c9357dd8fbd9e580f9cbe6c2c55e7b6305b2be7b9306025dcc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_star.png"
+hash = "0008fba33af1e5e42b0795768b76973303177486012752805074afe83761d4f0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_the.png"
+hash = "741dab8641a2374df156ec3b416d528fd2d2d8202c09f32f94576a243a797124"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_tree.png"
+hash = "2aa974e73d98687e8c0ec36802450e316e4ca44d3bb487639477bbb40cda8295"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_trial.png"
+hash = "6483b43db5f01359fd39b922739b6b4396a6befe134176ec41310e7eb057726e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_vill.png"
+hash = "46eefd025c98c3b26ffb40d4dfd4ef55ade848bcd07c46b19c3b5282d7fed158"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_witch.png"
+hash = "3a93169abafeaec341b509f3bfcb956dd17a53e3202c3aea70bcc8e86c7d7a4f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_witness.png"
+hash = "850148db1f7edc1ec670945792d86d6c0d31043676a4295396325a9f93c206d0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/hdr_xy.png"
+hash = "2b9ec45a123b9561112af305372046e2844f50f9459fc1bc0cec85ab49590494"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/mek_fission.png"
+hash = "7ff3f913f47e9ebc4d0832e7d132a8f4468385d5d4e0cc95f13638ce6f1754ab"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/mek_fusion.png"
+hash = "eaafa30c8b07462463a90850578c8a22b0c1a6ebf40b54d42128cfef2a127f87"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/mek_matrix.png"
+hash = "dab3e0c46f9ee742f2b1b1d81f4547a3f30c7b947d1cb1a55d01cad6c0cae391"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/mek_turbine.png"
+hash = "c81cc7d67b38b5e4b2bf2b281667290a016df09fc8a8ce26aeb54d7a92a94f94"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/mmr_crystallizer.png"
+hash = "9a9f80e33f7cc4e909a250285d4abae380bf84ee78fcf840fc7fa7e2b72972e8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/mmr_forge.png"
+hash = "ec44b1fcefccfb3cb5c5ac818195df250dc67c79e4bc5d0f5caf8b2331d97235"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/mmr_replicator.png"
+hash = "d072f26ee10ab41b96e5fa88301f72c0accbb92f535e15250594b4f4a16562c2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/mmr_stabilizer.png"
+hash = "b58430721cb7c51f019c10cf73737945f9a3588d80b742a2d788a7041a462383"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_ae_1.png"
+hash = "c4a41c53c17729114d0a882eda38a8d7e8b1833b77be14c1474b0f4c2d8bc196"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_ae_2.png"
+hash = "a83f1d77a6b8abd53702916fc4aea9c4cb7119ab31fd879ae7c5cf373da0b16d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_ae_3.png"
+hash = "d5a72e508ee33332ce958c3f53a3438e0f43bb142671667d57ee52d39fc4d781"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_ae_4.png"
+hash = "1c68b0abbd4442d851f7284389de1bd2c59f40ed13d60ec2aebdba24b64ed496"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_ars_1.png"
+hash = "bacabefb1ce88334592ab6c4ec1bcb18aac1d254cdcc043a50692b26513d59d9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_ars_2.png"
+hash = "0bb4ba0ff8446c1d0ead5b4bb316f2b460a75916a33dc64451989dfa7a3bee42"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_bee_1.png"
+hash = "19c52a3b2ecf20adbcc34475b7da7d925e37630e8223973e2f9f5f06df77048f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_bee_2.png"
+hash = "eca95c4fb64dfbdae5653bc9b8ca42d8836d836b8849b7e59f4a46997c40300f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_bee_3.png"
+hash = "45d28e0d681169476c35d7035269cd3b8387673e1656355b665ef814d6781f9c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_bee_4.png"
+hash = "0bf1813f868b1b87150d48eba6f15ae2762c2ecf462693991a4e229fead7b685"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_elem_1.png"
+hash = "23dbc71a48f9e048a5d71d93b16de0516a35650701a0d4e44f0619bb01d2958f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_elem_2.png"
+hash = "3941bd7fac2cb46d362d76c1f070920ada14beb1998d3aad6826b7001511382d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_flight_1.png"
+hash = "251e2e8acc1c84b78c9a72075c6ef90ab4acffdd5009816815b72c5a10afd35a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_food_1.png"
+hash = "7d7a18a9411cf4cd7efa5c6064c983784d8bc5f159792f2207c86d790ca755a1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_food_2.png"
+hash = "4cf1a8ff3a927f57734481941b201e264150c5174eff14e175e0b4e5cae2b0fb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_gear_1.png"
+hash = "3a54b65a6e1a202cdcc436e508a05771893703ef23d2ed9e4b8a0c55ffa3bb77"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_gear_2.png"
+hash = "1f7fe0f6f0e46e6ee8300cded605dbddad2cab296dd6c2af381b5da4a7026c08"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_ie_1.png"
+hash = "7b1b4bb624af6ee9bbe6e5282ac186fff38a5959fab3b59b90eb7a31a8db04fb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_ie_2.png"
+hash = "914a430b9d08b1864b0f0c3897dfffd25eafbbe13279f443752370a6fcbfbc38"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_iron_1.png"
+hash = "cd3ce4fda874cd5e609d93a252fea31b74a096040764c9eaf6c221d4c5714d32"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_iron_2.png"
+hash = "dc19e8214f8e8ba65246e9d00dd1e45a7053d82b280bd10e86272b4dcc0ad514"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_mahou_1.png"
+hash = "24d791c11ff6008d6d138a61540429607ad3dabfe86e1263983ca55add52eb79"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_mek_1.png"
+hash = "42bf2597383481cc6001cb952078c00a5738a173202746519701dae8a605c5c2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_mek_2.png"
+hash = "e7893e53b26e7e654c145dac91c473f6bbb4ef211674e1fde88ee4f8537fba27"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_mek_3.png"
+hash = "6268ce96faf6a83245de9970c4587348d3702e6f5ff0140aa6d95f4b30911f00"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_mek_4.png"
+hash = "bb590dff03c6bd221b43bd82e2971f7f1246e064b95a02c5fd1a9f8c6b4247e6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_mi_1.png"
+hash = "fe5d34e563ad52b294007a0fc2cec46f39ee1c0ea85f4437736af2940b82276e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_mi_2.png"
+hash = "4e539b9dec0f8a0c4191f7710bcb9c196e1135488d75010317246668d35cb481"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_nature_1.png"
+hash = "021a9624f9a703abc4d9aa926823f5eebc1265f626565bc4928e9bad024e6608"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_nature_2.png"
+hash = "ab2c7fffe1ba18678cc2d5b7adee37e70fcefff33321c9e93ab5e4692acba13f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_nature_3.png"
+hash = "ee2dde771069251af73f03bd9efe0104357e61f087493b42cdb7f63a7681c7f8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_occ_1.png"
+hash = "91c19da5afec6c2f0395f3d4d93386a53a30c71b20594950c61d2ffafade2269"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_omni_1.png"
+hash = "dca7334f56a5c8fb25543c0a13746df44643812abd5be25c32a16aa2cb7e0e4c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_omni_2.png"
+hash = "c636d5e6bcf04d40cdf4619d3a774514ad7833311212c6d927c430e0f2757c0d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_omni_3.png"
+hash = "286c331f2c426d3d325b0a7e1deb860d7a15229917854b01fdb7185f00d29e14"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_omni_4.png"
+hash = "d3d7895c97991289de2ad74e3ce87570d20f2fd2c43112aa1cd2308864abe5f3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_omni_5.png"
+hash = "39efc44bcd3739afddfab62552d12325cc70fe16eb6ac9d8dd6f3ae22d6a1e20"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_omni_6.png"
+hash = "0ec0ad101397cbfe21420b18e5aa157c0706028e97406d4516c7e8273f7b7e2e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_pow_1.png"
+hash = "679d92edd0f15c3e2e97539a870db18b224fedf5302da32b67d9b1dd0aa98180"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_quartz_1.png"
+hash = "bacabefb1ce88334592ab6c4ec1bcb18aac1d254cdcc043a50692b26513d59d9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_quartz_2.png"
+hash = "1f78c6e077181cb196a69487079344004d8a3ecd9be33a70f1d4d3806c1fad52"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_res_1.png"
+hash = "81c3b5c330b9919c13c49bc6fd2e1a719127fd8bf9acd70f2e9e6c9b1829b2b8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_res_2.png"
+hash = "998fef7f29e42c41882e68e8681f276f830659c260e7c1044d1eeba5fc0729b6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_res_3.png"
+hash = "16bdae9d5c07980495081300f31b54c12497239571f4a419a0f89e1bc03021e7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_res_4.png"
+hash = "6a613969ee6cbb351c07cbbed01008b7419313412c75d715e631ef66617cd7e1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_spec_1.png"
+hash = "059c699fc19ccb0ac02269bcb2978c4a6e3921b967f1976a66c58297f638ac01"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_witness_1.png"
+hash = "c8c806cdc026e02ed75d09bbbacb055557d19913808176bb817ddc8f7bda02ca"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/synthesis_book/r4/pill_witness_2.png"
+hash = "f1d6294aa6bbb1e4a9a692defae900d1db1326fee8342c977d4e259c17dbcd39"
+
+[[files]]
+file = "kubejs/assets/malum/lang/ru_ru.json"
+hash = "e0c13064fd1f2f1a96bfdfcd59a8547360933178f652465c91bc5d2d5d8f58da"
+
+[[files]]
+file = "kubejs/assets/modular_machinery_reborn/lang/ru_ru.json"
+hash = "7a2b79f394a25f391abde19481aa6e53968d2b3b9d10b0f80f3898db0bb942b1"
+
+[[files]]
+file = "kubejs/assets/modular_machinery_reborn_ars/lang/ru_ru.json"
+hash = "fd4a51980980a163f6b704fe8c264b30a1a33eb18d1de223ab091d4ccb65a2ff"
+
+[[files]]
+file = "kubejs/assets/modular_machinery_reborn_mekanism/lang/ru_ru.json"
+hash = "b5c0df9970a2c1c5d980eebcded47027b359cbc4d255fe9db48b6fc0db2e09de"
+
+[[files]]
+file = "kubejs/assets/oritech/lang/ru_ru.json"
+hash = "58a04246e82b637630d0fef2755513861b663eae3406302e232b4f12d4efe2a3"
+
+[[files]]
+file = "kubejs/assets/roots/lang/ru_ru.json"
+hash = "57c94159f9c048581608ca5bc0d7e000044fd6038e3ef5a71e2dc03109eb45df"
+
+[[files]]
+file = "kubejs/assets/sophisticatedstorage/lang/ru_ru.json"
+hash = "9600635a3bb00bfec8df9967eafd89941f708066c2f35ff76f2816a6feb33f1b"
+
+[[files]]
+file = "kubejs/assets/theurgy/lang/ru_ru.json"
+hash = "b9179fe7e52073e550bf1d9b4f6149fa5ba7445cfad845591e2dcbb438f46e1d"
+
+[[files]]
+file = "kubejs/data/computercraft/lua/rom/programs/synthesis.lua"
+hash = "86f5847887a32023157a1f0fe0cabcce23e7d0d7682f35c0268ffa862d13fd1c"
+
+[[files]]
+file = "kubejs/data/kubejs/machines/matter_replicator.json"
+hash = "65ca48e20dad33ced62c638aa86735599ed6f69941788d14083f93141b1aa812"
+
+[[files]]
+file = "kubejs/data/kubejs/machines/quantum_forge.json"
+hash = "eeaf388967ed993882bacc6a0f6242673cb28bea05eef9ef8ab5e05a46e77513"
+
+[[files]]
+file = "kubejs/data/kubejs/machines/reality_stabilizer.json"
+hash = "50146edb35fec16c6da2d8b4bd35dec1037d2a15d6a5d46dec68ba5eb431d17a"
+
+[[files]]
+file = "kubejs/data/kubejs/machines/resonance_crystallizer.json"
+hash = "9aa8952f9f7747be3af4323fb112d57139be0b94872ad2a92dd975744bdeec94"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/bronze_manifold.json"
+hash = "881ad6fcc8104215312f75e7f82511d003fd1ebbbd8c6820ee286a7801500a50"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/carbon_frame.json"
+hash = "2657603aab640d95991796d185b5eeda4bcf96cfca100c109e0407d077f3685a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/coupled_control_circuits.json"
+hash = "bd0f8679775a7f1dcbda18e45d75ec6eaacb679685ad4da805afd61240fbe28f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/coupled_item_pipes.json"
+hash = "fafb2f9cea383d7de09730efbe23347927c101d58a89865c96b7c4c8205f5062"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/coupling_loop.json"
+hash = "d11a51dbf7c5c64ca79b60f76c82d814c9fa7dd828b12e6b979b8fd612020b4a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/distribution_frame.json"
+hash = "b73fcd6b075412eb3c933316d6ca14da876b0919ebdf8c90608021ca31902c08"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/divine_pact.json"
+hash = "ab366275b7cc4f162d49cef1007642e9d83cb9c56d5dfa12e5497240dcdf7ff6"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/absolute.json"
+hash = "92bf98703136c4aa85e40257bca28c083eaa022d22eb3d3e92eb155aeb1e3bc3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/controller.json"
+hash = "0322e581ccba5bd012289f95480af99afc77825f638bb0d9db5ab837093c2b27"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/empowered.json"
+hash = "037fc244aabfdd393ce532a612c4c20d3a5976076a00f20bc4458420123acdd1"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/explorer.json"
+hash = "8b0affab2a5f411fdd6dcfec3e74ec3fac0adf24987a0f795b5172e21516095f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/fission.json"
+hash = "d9faac0827678847d74bdb09e74d5ce4f15e18b848877881b496ea3ac96f96cc"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/fusion.json"
+hash = "3e0209c98df1f6ce45b6ae39dcb147c1af6ba271d696450920be125dcacaf81b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/infuser.json"
+hash = "9cc424b81112eae10e1f1d08cfd7d03db13933da47f1534c29316ec717d8552c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/inscriber.json"
+hash = "d04ed74dde8b78e82de80e78d60baa2a5d631fcefc8bf1d8d7103ff64a71310d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/iron_farm.json"
+hash = "be850700a20386319f553dc87b146ccfb6395d982947872c547c1f83c49d1be5"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/oritech_fluid_pipe.json"
+hash = "af9de4f141c40c4716604fb41ffcd9e09dcec6ba5ddde4b6701d813f6ef5b83f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/oritech_item_pipe.json"
+hash = "fee9244a5974433080b97288f4c5eb4bb36ac80d15043b009eb077b536c34225"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/pipez_energy_pipe.json"
+hash = "7282e8fc2f1cf18c81e0bbf2b0f0e409567034aa63d1f9d2de390d38aa3f0de3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/pipez_gas_pipe.json"
+hash = "e3f2cbcf21ca3756c263d97412ae6a8c8875d4f9c76e3310560b33ea2f10e427"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/pneumatic_hopper.json"
+hash = "4fdb3b0e9f6e626ee108c9ffa426bdaa4290c119ad1a63c0c4e695c42365dd7b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expert/utilitarian_fluid_hopper.json"
+hash = "9a961b1bfa93db315bd7ac59e0fc6551f0bef1993f6eb94e9d154b5de79d8b3a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/field_signs.json"
+hash = "ef5738817e521be213bf0cdf61c52e353eab7a1f08fa4a188cd08a95f7fb28a2"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/focused_energizing_rods.json"
+hash = "148609b93bae1de3da22e8c2407d9bd06790ad483e637b38f537e91f4301466b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/framed_universal_pipes.json"
+hash = "4233b196bd9e19833f54db5a2e01c6c28ea8355627a7f20021898a44d91cc2a4"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/manifold_pipes.json"
+hash = "aaf643280f6ce83aab9a00131c04b053c2e93e1d7f3add2fb0348bf2a529d596"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/mounting_bracket.json"
+hash = "f926806c02b3eba60178609ac8f4730703879adba7c19dfe5ca84978ef925cc3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/paired_hoppers.json"
+hash = "3398a00f79ef7c008ba02d56871a4f85f26f3cf3b09ffd2d860481b2563aedf6"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/resonant_lens.json"
+hash = "a48dd09866736ec10430a53545f3cee40a810ac4bc9f238181a1216b536dce17"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seal_mal.json"
+hash = "767dcda4989abcc5c5eee1e59a3a7ab16bf007b3fd55cdd35cf73a93f1aa6cf7"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seal_nature.json"
+hash = "b3f84fcd9913f54bad7749949eda2b11362c07f95a18cde28f53f9e3160403c9"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seal_occ.json"
+hash = "a6fa8e26c1543ce7a30c91ded3e9f03191c9b491cb7c7cc0df559b88297bf9b8"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seal_roots.json"
+hash = "7ec8ab860d789c2443e667d2f26663e708011f70ca5004b01013c6e6687c0f80"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seal_spec.json"
+hash = "804156416ee418c7c5932a166008a269369d45341c4dd385339070111eaa691b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seal_the.json"
+hash = "46e4d2cd3ffebe9b056d8ecb9971be4a1a1c908cf9491c9774cdd509259107f1"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_mal_nature.json"
+hash = "48f5b7cfc1c76fc51aa7c57c2f2478268308d216a8781a841ffea97e1e3b4ef3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_mal_roots.json"
+hash = "c313fc69087220f6bf3040654325a9eddd7e551ef0a8bd08e23f30b2b721eb92"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_mal_spec.json"
+hash = "3b90fe397ba84cf37999f88a16e8ad98be4051118e3d5e29b9ee5bb5e99da645"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_mal_the.json"
+hash = "bfdabb9d8b8c3a7d84cef6f354354c7596b4428fbd25d33f4d8cd4ab49f32c32"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_nature_roots.json"
+hash = "ab7caf308fc2b38653a20c8e6615674659d682df24f80de0bcf89f0893c944d7"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_occ_mal.json"
+hash = "d1988d0fbb5c3663acfaab19ee512ff6b6d9219d637686f925c7957d29857e35"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_occ_nature.json"
+hash = "4cba59407a0ad75dcfe1456043b33e749918e3f6c0026ae3ba13977ffd10800a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_occ_roots.json"
+hash = "1ef5a686f8e385d653751a3c6fbe3b15c7650a4926c5ba72bbe7a49cbf0d6510"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_occ_spec.json"
+hash = "cee39e0b2f2a84de2df2ebc6609276c21a90a9cfc8e2692af46b7e95b70f80b5"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_occ_the.json"
+hash = "9d8510e6296568442fa10d7797bb57ff9442b3964ec7e96ee844f2939112bdb1"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_spec_nature.json"
+hash = "4d7e4161451c1930adfe33db0c3fc59d95588222a88872b520c706df3b844710"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_spec_roots.json"
+hash = "9b38ec49633f5dbddfb544a7b977878080f2986e43a0aa1d1b0b1269e406c2ee"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_the_nature.json"
+hash = "29f3230977a69a9e1cb58ec4f6cdd92099d86b37d11c04d1006b24cb2ba0a382"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_the_roots.json"
+hash = "1d715bfcf2d200dc601b1b07838124c8c8985c7955c7fe0746ef0d5cac186008"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/seed_the_spec.json"
+hash = "acc8e99a1d849c97a36e4c8b8f439e92d8d03015e001ea9de410f1683468d872"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/survey_case.json"
+hash = "3b0f84e1720daa7c97aaac27e2050ff229456aed91e8929d6351a9e4aef90358"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/expeditions/survey_key.json"
+hash = "6f9601fce77afe203802ad3dbb18b6fd5b76f3fe75472f03b173b8fd3aa6a91a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/cold_start.json"
+hash = "422bd7ba8d508c9c0b702f40d0dd88ba1ba01c2916a71af373500c516ba09d89"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/cosmic_axis.json"
+hash = "fbb55299121fc3fc23e4876920adcf31c3621c915dbab7ce32c6a792c30e3512"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/flux_stator.json"
+hash = "2f2d656fd98076f16c084e882ea4b11c71176c929be168cfd64f69d1687940e7"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/guardian_plate.json"
+hash = "03d300e6ce6060c9012ed44e997abb3ecccd02d2af0bc313b27c6d42d26bf024"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/matrix_nine.json"
+hash = "bd39b7ab2c6ceddd01ff41071ab53de22a4f5d1c04751db17f83a26680a04b45"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/matter_lattice.json"
+hash = "7a3e03ad68e68b4c6d0e9e33a6350a07d2b78a3d19a4e8ebea3c35e81def829d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/matter_replicator.json"
+hash = "c872dcfeb226c141801cdb61fa464af01b8cfaae0cf7989ea9cc29531811bd8a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/pillar_breath.json"
+hash = "70cdee1341974df10ddcfa270679335f3ed50067a977454dbb5a3d0180dcfb65"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/pillar_life.json"
+hash = "b534c9f121100121300f5b9284723853dd35fa304ec2ca094c2dd6bb29706689"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/pillar_sky.json"
+hash = "dbb991fc6f9e9d93537c86ea194f7c4ac7474e656d80117d20d1016ea683a18e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/pillar_spark.json"
+hash = "9c3cc7177fddef1c4ac12aa84ee5efbf935ffc7a59e90eefa90e17ed78eff892"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/pillar_spring.json"
+hash = "0e233643ce69e881dc1713bf1bad2d491cdbc370d87d015a94052238f0d82965"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/pillar_stone.json"
+hash = "0a506f75d57cd93d6ae13b75289db10771b42c26700451221c9cae097d52c114"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/pillar_tide.json"
+hash = "2339a68d17721887b429ab843c94f159f14954199ff0e963b545ff023b761616"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/pressure_bridge.json"
+hash = "57fb53221acb4ee15b4d6f7a0d361da57a244b08668b78f5d845d64276a626f6"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/quantum_forge.json"
+hash = "11bc89969416a13eb4e1ab946da854e2771b528373e1a4eea646978c9a9b3805"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/quantum_frame.json"
+hash = "43286f58e5e1d9acd9844f6a1216fe004eaa5af77ea385650e69129e227dfdcf"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/reality_stabilizer.json"
+hash = "1216b20d82d307d45853cc4b5de317e0e69be54e34f513bf9145ac874526600f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/replicate_allthemodium_ingot.json"
+hash = "d3b8197f1ac9df84b5f416c41cdf87664dea178cc5435d236df1e3d9167d99c8"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/replicate_unobtainium_ingot.json"
+hash = "03f1fc707ae1fe62301be2b6822f2d2e44a307d8c2895e3e7c15dae18903286c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/replicate_vibranium_ingot.json"
+hash = "c816c60de8be5ab25949e6625d1f5690a7d923fe74762159af804c0bbfa9e9a3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/reserve_amethyst_shard.json"
+hash = "81c4dec55b154d2ccd577bb5896b9e562bf7f0bcf71eeece7dfacebe956bd5d0"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/reserve_clay_ball.json"
+hash = "bcf07bf3924c3fcba3b5bb0eac436266acd95e6da3a022cca92b3a0fc5c43c25"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/reserve_coal.json"
+hash = "f688e22ff96512e9f671450ef4f1889492ede8f293d2f461b2c5eeb3b643ead6"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/reserve_copper_ingot.json"
+hash = "327e075560b4e6bd5a2219a18e414648a3b9a8fde33f823f32f19bb1509e909f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/reserve_glass.json"
+hash = "0ca12fa01e8d121b2d02dd2ae505fae3e0b557c0b3a8be4e686b1b189446fb0e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/reserve_gold_ingot.json"
+hash = "b34672ddec92f5339853e6587d3442eba986355937e31a7c827d7612abee1ee4"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/reserve_iron_ingot.json"
+hash = "c1613fb2073bd1cfb30e6a0965aedd7a78c36bf496548b2893cf76edcb2b663b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/reserve_lapis_lazuli.json"
+hash = "c5fb1a044ce155eb3a8a8a26c03a11c3c1b8c1d09f82bb51d38d2fd61b1ff73e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/reserve_obsidian.json"
+hash = "c841d21af69e7d7c0e5e5ae1dc8574dd76f297f73801e1331ca781224c5e5bcb"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/reserve_quartz.json"
+hash = "939dd2d583664d0ef59ea59e314f91a392ad085190733bb14d499ea22cb763ec"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/reserve_redstone.json"
+hash = "b95723eb0a3449df016b249239c9167c2c1060f0ed9687932f9c6b3d12ff4ab9"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/reserve_sand.json"
+hash = "fcbb103c4ffdbc0b2ce7e3a415a3225effbeae1c45877135d9a90602438adbe8"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/sample_library.json"
+hash = "8175cc80f69b7d6ebb88f623662450f2bb368d47303bf10fab7f0ede94e0c781"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/source_breath.json"
+hash = "61b0a1bfd40875ae50f3500ea5cf6fc1a5e276e9bf873c607e1842c97e6457bd"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/source_spark.json"
+hash = "290cb50e15f4ac0c8f2935f623f735b0cccf9573f854fe6092a67eca91870328"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/source_spring.json"
+hash = "81b3903d74af78620f005245bc5af3ff82752bcfae0eac19d87c0d334dc494df"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/source_tide.json"
+hash = "4a4cbb467c0b3120e17768bdcb833506ba39c8b91bfb02b22ce51792b7ac64b2"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/star_chart.json"
+hash = "ff791ea139cd06bd5ac7c75c37f2e3a7bf488695dd8dc78035eb70b3bc5d4bc6"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/synthesis_heart.json"
+hash = "557b652928e5acbf6051e18d316e65cd538774abdd5fbeb8b926fad383e270e2"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/upgrade_chemical.json"
+hash = "cae5c0d8017ba9bcb5f71c9d8de220c76d36b79779b0de85f686f6840ab45a31"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/upgrade_energy.json"
+hash = "25f047ca031a7c971d2414b79d5aa1bacefd932bb43bd2803262ce9c3b1b75ce"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/upgrade_fluid.json"
+hash = "bee78720d72cd7e1935a7dd64c674d656f6115e1e785d86b0e32d62d9ceacaa8"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/upgrade_items.json"
+hash = "eccd6a58ee1c052551baacf0eba2083819b04a64a1a5a2d14b1f2666aac2cbaf"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/upgrade_products.json"
+hash = "206bcd40b897deb6fd46e9462c31ef79b41354dbe823e8a5ff512aa4e1a81628"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/factory/upgrade_source.json"
+hash = "e6392fc53ff44d05665e11d8d938feb797e72cd0ab1b76a7dfe91b2dc1f8480f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/chemical_inlet.json"
+hash = "8454602d3b0f97900efa4247bf644c8b1cd8d54fbe282a62dbc1bf39586b4a16"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/dispatch_board.json"
+hash = "74b53e78a9a6fbee15cb8fe5dc559ce009fda7076e7ab579c86d0873bc2ec14e"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/facet_bond.json"
+hash = "b9b15455fb29b01746323a94e4cc184acbbb3229c24b228a6c4177ed7f00440b"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/facet_light.json"
+hash = "cb1d946902bf0c7ced81602285aaee3910e92ffd75aff84ed0cdb8099722850a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/facet_pulse.json"
+hash = "85fe5997d39187fecd2881fd0f7cc75004d92aab4b45cbf7c206ccaa84cfa7e7"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/facet_shift.json"
+hash = "e536afe4f73b5228efc3081139d323bd7fe410d94ccb828c318a95e16b405d42"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/facet_trace.json"
+hash = "b611d8f542d23c1af9620cafb96e1d4b40f638ca24b8f9bb202d866391fd940a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_mal_nature.json"
+hash = "e8413601b0e3e4f770bac4384d53eda3a6b74a7ac50a31f6aabafdbc0fdfd400"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_mal_roots.json"
+hash = "2f61d97506cb097fefc8600e6decc4bebfe7f1ffec29c08604e0f55818321a74"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_mal_spec.json"
+hash = "2814c91158aaace9642a83ea18a276f363d18fc73e9701821f0f0e95df0f3d80"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_mal_the.json"
+hash = "b4571bd9e29aa29a07b2e7978cb397e66352850dadf7941afd557899c0f5d2a3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_nature_roots.json"
+hash = "d284b3485564f9e0e59c59c3e2389db0bed32c127568334fe30c50d8d698db10"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_occ_mal.json"
+hash = "bfdae412b5b16922f970586be724ec6fb7d88dbb18e58d514969559660be039a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_occ_nature.json"
+hash = "2cadcd0d6e86b07fd18da9f503ba56186b1581dd80f7d5410cb1f56d7035401c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_occ_roots.json"
+hash = "a4367d03ced5024a70cd6ee4948d10842c50780ef48c10df3c85b6f7acb33044"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_occ_spec.json"
+hash = "9c2452cc2683fb379e75f6ff356c3d41ee628eff2c0bc1073d1370fd1a2451a0"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_occ_the.json"
+hash = "dfc3ef0433829f1363e0e9478b74104026df7b4c2699103f4d9ce37fc8656dde"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_spec_nature.json"
+hash = "9ad4219afbbe34d34e62445ac8f711b15f18d045f7bba6a97c31557b46d04381"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_spec_roots.json"
+hash = "fcdf0704751e60fe9e1425541c518e75801ee519162c0e4550a5e6b03bdba9d4"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_the_nature.json"
+hash = "823236df52e4b2deea0c058ebbca126ae218dcc833c10146f465f46e52a3b123"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_the_roots.json"
+hash = "5f377c9ffc087c8cf59f34137d7354a52011e46da9a573ae80bd7a3d7e625c59"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/grow_the_spec.json"
+hash = "1e283c878df05e845cdcea9ccc97384c78246bb3bb2d4468b4421a5795e3d957"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/refracted_growth.json"
+hash = "517b57f1799a124dd26e4e10667a65606274d36f075517e8c637bf1442afe9ad"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/resonance_bed.json"
+hash = "248eca7f54b941bc5ed222460316775d01c0a9678452dc2c0874cd209436a40f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/resonance_crystallizer.json"
+hash = "2b3a0f2923a0b57640af97b4bc153c5272c066d84717b145c98c1fb7a63fe8fa"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/rotor_insert.json"
+hash = "86328c72958128df2b981748af5c9b01a803324be339e57f03d2a86a38704e19"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/route_beacon.json"
+hash = "42f81e317dc5ad58db37eb2c002955580ece7f1e9870cab85c9a5a44b1d9e481"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/source_inlet.json"
+hash = "5bb912c541f7bdd1982303663ab4995e1d49454a1f93c38918a4df25b1352df9"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/synthesis/resonance/spectrum_prism.json"
+hash = "5d786144b8c8d9c2ed12813e8b51910609053f9ccd659d38eaa72cfa2fa55047"
+
+[[files]]
+file = "kubejs/data/kubejs/tags/item/resonance_seeds.json"
+hash = "bd966bd0917cbf68a15aa498ba16c8c7e0ea0d00c578866de6462e5e3b75103b"
+
+[[files]]
+file = "kubejs/data/kubejs/tags/item/school_seals.json"
+hash = "413d1a4b84a8f8302a3b68809f885d139249b00bf8e6f057bb91e52190b1d124"
+
+[[files]]
+file = "kubejs/server_scripts/synthesis_bundles.js"
+hash = "95e83c40ca31472663b419f075e39c24dcfc838d65004639328397b9de0b95e8"
+
+[[files]]
+file = "kubejs/server_scripts/synthesis_expeditions.js"
+hash = "2960855c88bdcba7244d7f27e7971ccd43c9bd199e3329500e2ff71b3b46a4f9"
+
+[[files]]
+file = "kubejs/server_scripts/synthesis_expert.js"
+hash = "28a869b11ef9d4a7aa99ecc332938c4ada6545cb38bd0deb88391fa3d5eebc46"
+
+[[files]]
+file = "kubejs/startup_scripts/synthesis_ancient.js"
+hash = "d6e4b45ace24ffaa3f8716bd8ffe5746e011b659dd470c2a60e103b1c510e354"
+
+[[files]]
+file = "kubejs/startup_scripts/synthesis_base.js"
+hash = "d8bb5068eff90af15ab4595325ae4fcf39e3311f1c5b9b0e1b4e1950ffa38ef1"
+
+[[files]]
+file = "kubejs/startup_scripts/synthesis_expeditions.js"
+hash = "6a8fa4a296f2036268907e2b9cbf9e6c8ec1b2fe5fa38593fa6991670774a75f"
+
+[[files]]
+file = "kubejs/startup_scripts/synthesis_factory.js"
+hash = "742d43c18de927740a9700583d8b0e6fb8bea001644f2fe23979f1d4141be821"
+
+[[files]]
+file = "kubejs/startup_scripts/synthesis_first_trace.js"
+hash = "0d5dec7cfd631a27bb7bc22015e9700c470abd78af95d15c572f65aeccbe2033"
+
+[[files]]
+file = "kubejs/startup_scripts/synthesis_resonance.js"
+hash = "b65bca573bd739345ca85bcb43dcdd461fac1c84d8c567be8d77d76e28b2de59"
+
+[[files]]
+file = "kubejs/startup_scripts/synthesis_witness.js"
+hash = "ccc3655316ffc8dcc41ec17daf56c36ebb99a6376a6d571ac48420994368d6c6"

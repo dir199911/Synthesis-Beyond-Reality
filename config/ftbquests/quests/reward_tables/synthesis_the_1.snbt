@@ -1,0 +1,91 @@
+{
+  id: "53B9F1DE1BE3AFB0"
+  order_index: 67
+  icon: { count: 1, id: "theurgy:sal_ammoniac_crystal" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA7AB921D8E3F9"
+      type: "item"
+      item: { count: 1, id: "theurgy:sal_ammoniac_crystal" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BA9B67E71815C7"
+      type: "item"
+      item: { count: 1, id: "theurgy:mercury_shard" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BAEFE010A4AF9A"
+      type: "item"
+      item: { count: 1, id: "theurgy:alchemical_salt_mineral" }
+      count: 4
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BAC806B9C65474"
+      type: "item"
+      item: { count: 1, id: "theurgy:alchemical_salt_plant" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA86FC02482F6A"
+      type: "item"
+      item: { count: 1, id: "theurgy:alchemical_salt_creature" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAC416E0B281FA"
+      type: "item"
+      item: { count: 1, id: "theurgy:alchemical_salt_strata" }
+      count: 4
+      random_bonus: 4
+      weight: 8.0f
+    }
+    {
+      id: "53BA3C6ADC093A8F"
+      type: "item"
+      item: { count: 1, id: "theurgy:alchemical_sulfur_iron" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BA9A4375AD222F"
+      type: "item"
+      item: { count: 1, id: "theurgy:alchemical_sulfur_gold" }
+      count: 3
+      random_bonus: 3
+      weight: 5.0f
+    }
+    {
+      id: "53BA297AB7FFA26B"
+      type: "item"
+      item: { count: 1, id: "theurgy:alchemical_sulfur_copper" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BA3323329D94DB"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 2.0f
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:ingots/osmium"
+    },
+    {
+      "tag": "c:ingots/osmium"
+    },
+    {
+      "item": "actuallyadditions:empowered_restonia_crystal"
+    },
+    {
+      "item": "kubejs:coupling_loop"
+    }
+  ],
+  "result": {
+    "id": "mekanism:basic_control_circuit",
+    "count": 6
+  }
+}

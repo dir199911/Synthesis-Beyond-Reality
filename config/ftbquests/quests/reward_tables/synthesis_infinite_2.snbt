@@ -1,0 +1,91 @@
+{
+  id: "53B96B889DB67E6C"
+  order_index: 204
+  icon: { count: 1, id: "avaritia:compressed_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 4
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA09F201DE0B6F"
+      type: "item"
+      item: { count: 1, id: "avaritia:compressed_chest" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA129A5ABA2D02"
+      type: "item"
+      item: { count: 1, id: "avaritia:star_fuel" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAF2C97B74ABD6"
+      type: "item"
+      item: { count: 1, id: "avaritia:refined_coal" }
+      count: 16
+      random_bonus: 16
+      weight: 10.0f
+    }
+    {
+      id: "53BAB95E8C03C166"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_tank" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAC004A0E16A5C"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_barrel" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA5D2723E36D22"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_chest" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA34B2E5543C07"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
+      count: 2
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BADE9AB1B7CD6A"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BA7529DA4296A5"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:inception_upgrade" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BA7D81F38FB5D1"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_omega_tier" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+  ]
+}

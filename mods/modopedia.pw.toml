@@ -1,0 +1,12 @@
+filename = "modopedia-neoforge-1.21.1-1.1.11.jar"
+name = "Modopedia"
+side = "both"
+
+[download]
+hash = "086e80d3d763c491576012ff230b45ba6f477e83"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8043293
+project-id = 1132038

@@ -1,0 +1,12 @@
+filename = "ftb-xmod-compat-neoforge-21.1.15.jar"
+name = "FTB XMod Compat"
+side = "both"
+
+[download]
+hash = "8c5fe7c6f070ef82603a9a95ee84bd6bfac4e38f"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10118842
+project-id = 889915

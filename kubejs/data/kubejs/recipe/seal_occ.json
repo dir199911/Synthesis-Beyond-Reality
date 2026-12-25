@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "kubejs:coupling_loop"
+    },
+    {
+      "item": "ars_nouveau:source_gem"
+    },
+    {
+      "item": "occultism:spirit_attuned_gem"
+    },
+    {
+      "item": "occultism:book_of_binding_bound_foliot"
+    }
+  ],
+  "result": {
+    "id": "kubejs:seal_occ",
+    "count": 1
+  }
+}

@@ -1,0 +1,91 @@
+{
+  id: "53B9CFF7551A29FE"
+  order_index: 4
+  icon: { count: 1, id: "minecraft:copper_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAA00695CD300B"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 14.0f
+    }
+    {
+      id: "53BA638111C1738E"
+      type: "item"
+      item: { count: 1, id: "minecraft:copper_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 14.0f
+    }
+    {
+      id: "53BA88AFA1C1762F"
+      type: "item"
+      item: { count: 1, id: "minecraft:coal" }
+      count: 6
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA1D4C70B6B1C2"
+      type: "item"
+      item: { count: 1, id: "minecraft:charcoal" }
+      count: 6
+      random_bonus: 4
+      weight: 12.0f
+    }
+    {
+      id: "53BA5B9AA67F488B"
+      type: "item"
+      item: { count: 1, id: "minecraft:flint" }
+      count: 4
+      random_bonus: 4
+      weight: 11.0f
+    }
+    {
+      id: "53BA42CB144EC0D9"
+      type: "item"
+      item: { count: 1, id: "minecraft:sand" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA724B1989614C"
+      type: "item"
+      item: { count: 1, id: "minecraft:gravel" }
+      count: 8
+      random_bonus: 8
+      weight: 9.0f
+    }
+    {
+      id: "53BAD64511882D07"
+      type: "item"
+      item: { count: 1, id: "minecraft:clay_ball" }
+      count: 6
+      random_bonus: 6
+      weight: 7.0f
+    }
+    {
+      id: "53BAA70EAF5408DF"
+      type: "item"
+      item: { count: 1, id: "minecraft:leather" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BAF41066877632"
+      type: "item"
+      item: { count: 1, id: "minecraft:paper" }
+      count: 4
+      random_bonus: 4
+      weight: 4.0f
+    }
+  ]
+}

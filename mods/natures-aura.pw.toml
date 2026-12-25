@@ -1,0 +1,12 @@
+filename = "NaturesAura-41.10.jar"
+name = "Nature's Aura"
+side = "both"
+
+[download]
+hash = "58e4f9a07e5320432d11aaa3d876337edeeeb8db"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8809415
+project-id = 306626

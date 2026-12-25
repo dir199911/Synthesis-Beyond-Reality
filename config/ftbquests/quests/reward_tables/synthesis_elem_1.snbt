@@ -1,0 +1,91 @@
+{
+  id: "53B9F00B5099719D"
+  order_index: 77
+  icon: { count: 1, id: "ars_nouveau:fire_essence" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA8B8551E9ABF4"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:air_essence" }
+      count: 3
+      random_bonus: 3
+      weight: 20.0f
+    }
+    {
+      id: "53BA9EDFCFF2FA19"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:earth_essence" }
+      count: 3
+      random_bonus: 3
+      weight: 18.0f
+    }
+    {
+      id: "53BAB5086F09543C"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:fire_essence" }
+      count: 3
+      random_bonus: 3
+      weight: 15.0f
+    }
+    {
+      id: "53BA5A1D11B11A31"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:water_essence" }
+      count: 3
+      random_bonus: 3
+      weight: 13.0f
+    }
+    {
+      id: "53BAFA34436F1D31"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:source_gem" }
+      count: 8
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA03E047733BF4"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:magebloom_fiber" }
+      count: 8
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BA3D1F8A2C6F85"
+      type: "item"
+      item: { count: 1, id: "ars_elemental:yellow_archwood_log" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BA29FB96256D92"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:abjuration_essence" }
+      count: 3
+      random_bonus: 3
+      weight: 5.0f
+    }
+    {
+      id: "53BA4C518E5D0E1C"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:conjuration_essence" }
+      count: 3
+      random_bonus: 3
+      weight: 3.0f
+    }
+    {
+      id: "53BA4FE86E9E8539"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:manipulation_essence" }
+      count: 3
+      random_bonus: 3
+      weight: 2.0f
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  id: "53B9699A9CA47BF3"
+  order_index: 98
+  icon: { count: 1, id: "industrialforegoing:plastic" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA976728E47BD0"
+      type: "item"
+      item: { count: 1, id: "industrialforegoing:plastic" }
+      count: 8
+      random_bonus: 8
+      weight: 20.0f
+    }
+    {
+      id: "53BA5C73364B0B93"
+      type: "item"
+      item: { count: 1, id: "industrialforegoing:dryrubber" }
+      count: 8
+      random_bonus: 8
+      weight: 18.0f
+    }
+    {
+      id: "53BAF503139D1C98"
+      type: "item"
+      item: { count: 1, id: "industrialforegoing:pink_slime" }
+      count: 2
+      random_bonus: 2
+      weight: 15.0f
+    }
+    {
+      id: "53BAEFFB3750D76B"
+      type: "item"
+      item: { count: 1, id: "industrialforegoing:fertilizer" }
+      count: 8
+      random_bonus: 8
+      weight: 13.0f
+    }
+    {
+      id: "53BAE093AA4086C5"
+      type: "item"
+      item: { count: 1, id: "minecraft:slime_ball" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BACF55CF18343C"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BA7C108D92FC90"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BA2B3143EBB759"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 8
+      weight: 5.0f
+    }
+    {
+      id: "53BAA0DE25795405"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 2
+      random_bonus: 2
+      weight: 3.0f
+    }
+    {
+      id: "53BA42AD0AD7A56A"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 2.0f
+    }
+  ]
+}

@@ -1,0 +1,1663 @@
+{
+  id: "53B0012000000063"
+  filename: "synthesis_react"
+  group: "53B0011000000007"
+  order_index: 1
+  icon: {
+    count: 1
+    id: "bigreactors:basic_reactorcontroller"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_react.png"
+      x: 0.146d
+      y: -0.33d
+      width: 40.447d
+      height: 23.926d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_react.png"
+      x: 0.146d
+      y: -8.359d
+      width: 36.389d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000062001"
+      x: -14.712d
+      y: 2.745d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000062001"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:graphite_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062001"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062001"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062002"
+      x: -12.962d
+      y: 2.745d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000062001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062002"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/uranium)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062002"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062003"
+      x: -11.212d
+      y: 2.745d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062003"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:basic_reactorcasing"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 20L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062003"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062003"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062004"
+      x: -9.462d
+      y: 2.745d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062004"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:basic_reactorfuelrod"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062004"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062005"
+      x: -7.712d
+      y: 2.745d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062005"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:basic_reactorcontrolrod"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062005"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062005"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062006"
+      x: -5.962d
+      y: 2.745d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062006"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:basic_reactorcontroller"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062006"
+          type: "random"
+          table_id: 6032987142036026831L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062006"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062007"
+      x: -4.212d
+      y: 2.745d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062007"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:basic_reactorsolidaccessport"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062007"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062007"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062008"
+      x: -2.463d
+      y: 2.745d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062008"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:basic_reactorpowertapfe_passive"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062008"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062008"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062009"
+      x: -0.713d
+      y: 2.745d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000062008"
+      ]
+      icon: {
+        count: 1
+        id: "bigreactors:basic_reactorcontroller"
+      }
+      tasks: [
+        {
+          id: "53B0014000062009"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "bigreactors:basic_reactorcontroller"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062009"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062009"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062010"
+      x: 1.037d
+      y: 2.745d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062010"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:cyanite_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062010"
+          type: "random"
+          table_id: 6032987142036026831L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062010"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000062010"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000062011"
+      x: 2.787d
+      y: -0.555d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062011"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_reactorcasing"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062011"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062011"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062012"
+      x: 4.538d
+      y: -0.555d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062012"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_reactorfuelrod"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062012"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062012"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062013"
+      x: 6.288d
+      y: -0.555d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062013"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_reactorcontrolrod"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062013"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062013"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062014"
+      x: 8.038d
+      y: -0.555d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062014"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_reactorsolidaccessport"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062014"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062014"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062015"
+      x: 9.788d
+      y: -0.555d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062015"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_reactorfluidport_forge_passive"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062015"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062015"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062016"
+      x: 11.538d
+      y: -0.555d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062016"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_reactorcontroller"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062016"
+          type: "random"
+          table_id: 6032987142036026831L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062016"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000062016"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000062017"
+      x: 2.787d
+      y: 2.745d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062017"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_turbinecasing"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062017"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062017"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062018"
+      x: 4.538d
+      y: 2.745d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062018"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_turbinerotorbearing"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062018"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062018"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062019"
+      x: 6.288d
+      y: 2.745d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062019"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_turbinerotorshaft"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 3L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062019"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062019"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062020"
+      x: 8.038d
+      y: 2.745d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062020"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_turbinerotorblade"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062020"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062020"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062021"
+      x: 9.788d
+      y: 2.745d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000062020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062021"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:iron_block"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062021"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062021"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062022"
+      x: 11.538d
+      y: 2.745d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062022"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_turbinecontroller"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062022"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062022"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062023"
+      x: 2.787d
+      y: 6.045d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062023"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_turbinefluidport_forge_passive"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062023"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062023"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062024"
+      x: 4.538d
+      y: 6.045d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062024"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_turbinepowertapfe_passive"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062024"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062024"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062025"
+      x: 6.288d
+      y: 6.045d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000062024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062025"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:advanced_mechanical_pipe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062025"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062025"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062026"
+      x: 8.038d
+      y: 6.045d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000062025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062026"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:advanced_fluid_tank"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062026"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062026"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062027"
+      x: 9.788d
+      y: 6.045d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000062026"
+      ]
+      icon: {
+        count: 1
+        id: "bigreactors:reinforced_turbinecontroller"
+      }
+      tasks: [
+        {
+          id: "53B0014000062027"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "bigreactors:reinforced_turbinecontroller"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062027"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062027"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062028"
+      x: 11.538d
+      y: 6.045d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000062027"
+      ]
+      icon: {
+        count: 1
+        id: "bigreactors:reinforced_reactorcontroller"
+      }
+      tasks: [
+        {
+          id: "53B0014000062028"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "bigreactors:reinforced_reactorcontroller"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062028"
+          type: "random"
+          table_id: 6032987142036026831L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062028"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000062028"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000062029"
+      x: 13.288d
+      y: 2.745d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000062016"
+        "53B0013000062022"
+        "53B0013000062028"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:map"
+      }
+      tasks: [
+        {
+          id: "53B0014000062029"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062029"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000062030"
+      x: -11.212d
+      y: 1.095d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000062003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062030"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:wrench"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062030"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062030"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062031"
+      x: -11.212d
+      y: -0.555d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000062030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062031"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:basic_reactorglass"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062031"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062031"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062032"
+      x: -11.212d
+      y: -2.205d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000062031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062032"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:basic_reactorpowertapfe_active"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062032"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062032"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062033"
+      x: -11.212d
+      y: -3.855d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000062032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062033"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:basic_reactorchargingportfe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062033"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062033"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062034"
+      x: -2.463d
+      y: 4.395d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000062008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062034"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:basic_reactorredstoneport"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062034"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062034"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062035"
+      x: -2.463d
+      y: 6.045d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000062034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062035"
+          type: "item"
+          item: {
+            count: 1
+            id: "integrateddynamics:part_redstone_writer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062035"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062035"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062036"
+      x: -2.463d
+      y: 7.695d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000062035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062036"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:ultimate_energy_cube"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062036"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062036"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062037"
+      x: 8.038d
+      y: -2.205d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000062014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062037"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_reactorredstoneport"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062037"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062037"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062038"
+      x: 8.038d
+      y: -3.855d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000062037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062038"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_reactorcomputerport"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062038"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062038"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062039"
+      x: 8.038d
+      y: -5.505d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000062038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062039"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_reactorglass"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062039"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062039"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062040"
+      x: 15.038d
+      y: 4.395d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000062029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062040"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_turbineredstoneport"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062040"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062040"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062041"
+      x: 15.038d
+      y: 6.045d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000062040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062041"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_turbinecomputerport"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062041"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062041"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000062042"
+      x: 15.038d
+      y: 7.695d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000062041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000062042"
+          type: "item"
+          item: {
+            count: 1
+            id: "bigreactors:reinforced_turbineglass"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000062042"
+          type: "random"
+          table_id: 6033080416122562165L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000062042"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

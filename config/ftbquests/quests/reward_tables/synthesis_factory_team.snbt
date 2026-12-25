@@ -1,0 +1,91 @@
+{
+  id: "53B94148A28E4C49"
+  order_index: 41
+  icon: { count: 1, id: "minecraft:ender_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAC4050707553E"
+      type: "item"
+      item: { count: 1, id: "alltheores:steel_ingot" }
+      count: 8
+      random_bonus: 8
+      weight: 20.0f
+    }
+    {
+      id: "53BA66929845D716"
+      type: "item"
+      item: { count: 1, id: "alltheores:aluminum_ingot" }
+      count: 8
+      random_bonus: 8
+      weight: 18.0f
+    }
+    {
+      id: "53BADEE84CF401F6"
+      type: "item"
+      item: { count: 1, id: "alltheores:invar_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BA379686960523"
+      type: "item"
+      item: { count: 1, id: "alltheores:electrum_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BA300E27E64D08"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 16
+      random_bonus: 16
+      weight: 10.0f
+    }
+    {
+      id: "53BA418ADC41A321"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 12
+      random_bonus: 12
+      weight: 8.0f
+    }
+    {
+      id: "53BA014F89AA8B39"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:iron_to_gold_tier_upgrade" }
+      count: 2
+      random_bonus: 0
+      weight: 6.0f
+    }
+    {
+      id: "53BABE11C61B2DA1"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_2" }
+      count: 2
+      random_bonus: 0
+      weight: 5.0f
+    }
+    {
+      id: "53BAA1C06857C5C5"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:advanced_pickup_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 3.0f
+    }
+    {
+      id: "53BA7A7BB858FFA5"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:advanced_magnet_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 2.0f
+    }
+  ]
+}

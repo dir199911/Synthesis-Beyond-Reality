@@ -1,0 +1,91 @@
+{
+  id: "53B949973DC4B8FF"
+  order_index: 216
+  icon: { count: 1, id: "avaritia:star_fuel_block" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 4
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA5326DD41ACA5"
+      type: "item"
+      item: { count: 1, id: "avaritia:star_fuel_block" }
+      count: 4
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAEEEC6F31B61E"
+      type: "item"
+      item: { count: 1, id: "avaritia:compressed_chest" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BACB4221721A0D"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_tank" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAB8ACD1765185"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_chest" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA5E528BAE82E0"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
+      count: 4
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAD580E645189B"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
+      count: 3
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA3BC38BAB65CF"
+      type: "item"
+      item: { count: 1, id: "mekanism:ultimate_induction_provider" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BA6F17101CAD29"
+      type: "item"
+      item: { count: 1, id: "mekanism:ultimate_induction_cell" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BAF7289936B5C4"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_omega_tier" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BAC6A44D248DEF"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_omega_tier" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+  ]
+}

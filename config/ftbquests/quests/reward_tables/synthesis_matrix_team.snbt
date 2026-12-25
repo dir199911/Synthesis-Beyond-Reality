@@ -1,0 +1,91 @@
+{
+  id: "53B945B44FC8970D"
+  order_index: 169
+  icon: { count: 1, id: "minecraft:ender_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA3B15C1C9CE3D"
+      type: "item"
+      item: { count: 1, id: "avaritia:diamond_lattice" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BA20C2040B1673"
+      type: "item"
+      item: { count: 1, id: "avaritia:refined_coal" }
+      count: 16
+      random_bonus: 16
+      weight: 18.0f
+    }
+    {
+      id: "53BAC48B4F5D45DE"
+      type: "item"
+      item: { count: 1, id: "avaritia:star_fuel" }
+      count: 4
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BA09E639FC743F"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_chest" }
+      count: 2
+      random_bonus: 2
+      weight: 13.0f
+    }
+    {
+      id: "53BA8983DC241E7C"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_tank" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA4A8D12ED55C4"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:inception_upgrade" }
+      count: 2
+      random_bonus: 1
+      weight: 8.0f
+    }
+    {
+      id: "53BAE3D0513CA511"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:everlasting_upgrade" }
+      count: 2
+      random_bonus: 1
+      weight: 6.0f
+    }
+    {
+      id: "53BACEAD78FCC8AD"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
+      count: 2
+      random_bonus: 1
+      weight: 5.0f
+    }
+    {
+      id: "53BA34A2ED3B8CBE"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
+      count: 2
+      random_bonus: 1
+      weight: 3.0f
+    }
+    {
+      id: "53BA4BDB6F480221"
+      type: "item"
+      item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+      count: 6
+      random_bonus: 4
+      weight: 2.0f
+    }
+  ]
+}

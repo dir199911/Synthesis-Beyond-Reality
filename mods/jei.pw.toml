@@ -1,0 +1,12 @@
+filename = "jei-1.21.1-neoforge-19.76.1.484.jar"
+name = "Just Enough Items (JEI)"
+side = "both"
+
+[download]
+hash = "fddcd847175d82282d6f406c9efa3ff1a95b71de"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9882346
+project-id = 238222

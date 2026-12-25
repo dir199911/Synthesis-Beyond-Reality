@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ACA",
+    "RQR",
+    "ACA"
+  ],
+  "key": {
+    "A": {
+      "item": "mekanism_extras:alloy_radiance"
+    },
+    "C": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "R": {
+      "item": "kubejs:resonant_crystal"
+    },
+    "Q": {
+      "item": "kubejs:quantum_frame"
+    }
+  },
+  "result": {
+    "id": "mekanism_extras:absolute_control_circuit",
+    "count": 2
+  }
+}

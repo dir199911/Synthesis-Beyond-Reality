@@ -1,0 +1,12 @@
+filename = "ApothicSpawners-1.21.1-1.4.0.jar"
+name = "Apothic Spawners"
+side = "both"
+
+[download]
+hash = "b3be29751daea738e691db8949cce079e5aae3be"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8469405
+project-id = 986583

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "EFE"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:quantum_frame"
+    },
+    "B": {
+      "item": "kubejs:sample_library"
+    },
+    "C": {
+      "item": "mekanism_extras:ingot_naquadah"
+    },
+    "D": {
+      "item": "mekanism:steel_casing"
+    },
+    "E": {
+      "item": "mekanism:pellet_polonium"
+    },
+    "F": {
+      "item": "advanced_ae:quantum_core"
+    }
+  },
+  "result": {
+    "id": "modular_machinery_reborn:controller",
+    "count": 1,
+    "components": {
+      "modular_machinery_reborn:machine": "kubejs:matter_replicator"
+    }
+  }
+}

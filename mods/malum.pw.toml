@@ -1,0 +1,12 @@
+filename = "malum-1.21.1-1.8.2.jar"
+name = "Malum"
+side = "both"
+
+[download]
+hash = "7bea3f874f186a17ad3e271df145c179e81c2a1d"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 7307339
+project-id = 484064

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "EFE"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:quantum_frame"
+    },
+    "B": {
+      "item": "avaritia:infinity_catalyst"
+    },
+    "C": {
+      "item": "draconicevolution:awakened_core"
+    },
+    "D": {
+      "item": "kubejs:cosmic_axis"
+    },
+    "E": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "F": {
+      "item": "modern_industrialization:quantum_circuit"
+    }
+  },
+  "result": {
+    "id": "modular_machinery_reborn:controller",
+    "count": 1,
+    "components": {
+      "modular_machinery_reborn:machine": "kubejs:reality_stabilizer"
+    }
+  }
+}

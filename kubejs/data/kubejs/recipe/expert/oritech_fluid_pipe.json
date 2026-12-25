@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "SMS",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "tag": "c:ingots/copper"
+    },
+    "S": {
+      "tag": "c:silicon"
+    },
+    "M": {
+      "item": "kubejs:bronze_manifold"
+    }
+  },
+  "result": {
+    "id": "oritech:fluid_pipe",
+    "count": 12
+  }
+}

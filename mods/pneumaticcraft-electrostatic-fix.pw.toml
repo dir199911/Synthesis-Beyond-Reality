@@ -1,0 +1,12 @@
+filename = "pnc_electrostatic_fix-1.21.1-1.0.2.jar"
+name = "PneumaticCraft Electrostatic Fix"
+side = "both"
+
+[download]
+hash = "718bf378226cd184985ae621752e8df34af1c463"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9244197
+project-id = 1493981

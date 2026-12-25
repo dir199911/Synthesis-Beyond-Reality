@@ -1,0 +1,91 @@
+{
+  id: "53BA3B65571F5DE1"
+  order_index: 228
+  icon: { count: 1, id: "ae2:certus_quartz_crystal" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA0FEF9420B3A5"
+      type: "item"
+      item: { count: 1, id: "ae2:certus_quartz_crystal" }
+      count: 6
+      random_bonus: 6
+      weight: 20.0f
+    }
+    {
+      id: "53BA67F6BB98B995"
+      type: "item"
+      item: { count: 1, id: "ae2:certus_quartz_dust" }
+      count: 6
+      random_bonus: 6
+      weight: 18.0f
+    }
+    {
+      id: "53BA44BE41E1183B"
+      type: "item"
+      item: { count: 1, id: "ae2:charged_certus_quartz_crystal" }
+      count: 3
+      random_bonus: 3
+      weight: 15.0f
+    }
+    {
+      id: "53BAB54B557F8121"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_crystal" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BAD1697B1860A3"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_dust" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA18364394E0DF"
+      type: "item"
+      item: { count: 1, id: "ae2:sky_stone_brick" }
+      count: 8
+      random_bonus: 8
+      weight: 8.0f
+    }
+    {
+      id: "53BAC5D9C827722E"
+      type: "item"
+      item: { count: 1, id: "ae2:quartz_glass" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BAD4B4A39C3A42"
+      type: "item"
+      item: { count: 1, id: "ae2:silicon" }
+      count: 6
+      random_bonus: 6
+      weight: 5.0f
+    }
+    {
+      id: "53BA6C61736F3AD6"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 3.0f
+    }
+    {
+      id: "53BA47A387FD0327"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 6
+      weight: 2.0f
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BQB",
+    "CLC",
+    "BQB"
+  ],
+  "key": {
+    "B": {
+      "item": "powah:capacitor_basic_tiny"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "C": {
+      "item": "powah:dielectric_casing"
+    },
+    "L": {
+      "item": "kubejs:resonant_lens"
+    }
+  },
+  "result": {
+    "id": "kubejs:energizing_rod_bundle",
+    "count": 1
+  }
+}

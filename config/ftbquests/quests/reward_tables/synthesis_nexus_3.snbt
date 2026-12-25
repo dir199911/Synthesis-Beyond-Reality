@@ -1,0 +1,91 @@
+{
+  id: "53B95EE34FBC37E8"
+  order_index: 227
+  icon: { count: 1, id: "minecraft:ender_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 8
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAD9C89CC6B465"
+      type: "item"
+      item: { count: 1, id: "advanced_ae:stock_export_bus_part" }
+      count: 8
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAB4C647BBF491"
+      type: "item"
+      item: { count: 1, id: "advanced_ae:auto_stock_card" }
+      count: 16
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA8ACC3337F82E"
+      type: "item"
+      item: { count: 1, id: "ae2:item_p2p_tunnel" }
+      count: 32
+      random_bonus: 16
+      weight: 10.0f
+    }
+    {
+      id: "53BA5C786AA699ED"
+      type: "item"
+      item: { count: 1, id: "ae2:fluid_p2p_tunnel" }
+      count: 32
+      random_bonus: 16
+      weight: 10.0f
+    }
+    {
+      id: "53BA50238C022ED5"
+      type: "item"
+      item: { count: 1, id: "ae2:fe_p2p_tunnel" }
+      count: 32
+      random_bonus: 16
+      weight: 10.0f
+    }
+    {
+      id: "53BA676DAF89865C"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_omega_tier" }
+      count: 2
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BA565407096DA8"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_omega_tier" }
+      count: 2
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BA2478C065E51D"
+      type: "item"
+      item: { count: 1, id: "extendedae:ex_interface" }
+      count: 8
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA16FECFA010D4"
+      type: "item"
+      item: { count: 1, id: "advanced_ae:advanced_io_bus_part" }
+      count: 8
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA80FEF16B2354"
+      type: "item"
+      item: { count: 1, id: "extendedae:ex_drive" }
+      count: 8
+      random_bonus: 4
+      weight: 10.0f
+    }
+  ]
+}

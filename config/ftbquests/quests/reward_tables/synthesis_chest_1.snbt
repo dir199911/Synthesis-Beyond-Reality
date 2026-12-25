@@ -1,0 +1,91 @@
+{
+  id: "53B9C90E653FE035"
+  order_index: 19
+  icon: { count: 1, id: "sophisticatedstorage:basic_tier_upgrade" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA2BADD571747D"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BA57404E286E61"
+      type: "item"
+      item: { count: 1, id: "minecraft:copper_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BA8952E45EE52D"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 15.0f
+    }
+    {
+      id: "53BA536EEA65BD39"
+      type: "item"
+      item: { count: 1, id: "minecraft:leather" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BAF89CDC7309E2"
+      type: "item"
+      item: { count: 1, id: "minecraft:paper" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA822C3E846F90"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:basic_tier_upgrade" }
+      count: 1
+      random_bonus: 1
+      weight: 8.0f
+    }
+    {
+      id: "53BAE7DCDA875142"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:copper_to_iron_tier_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 6.0f
+    }
+    {
+      id: "53BA4356C930A2E4"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:iron_to_gold_tier_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 5.0f
+    }
+    {
+      id: "53BA2C6C6968EF30"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1" }
+      count: 1
+      random_bonus: 0
+      weight: 3.0f
+    }
+    {
+      id: "53BA94A71F3C7600"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:crafting_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 2.0f
+    }
+  ]
+}

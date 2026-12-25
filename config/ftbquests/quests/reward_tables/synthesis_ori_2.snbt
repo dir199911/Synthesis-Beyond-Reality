@@ -1,0 +1,91 @@
+{
+  id: "53B97AEBE8DE6EA1"
+  order_index: 49
+  icon: { count: 1, id: "oritech:nickel_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA12E6D3211962"
+      type: "item"
+      item: { count: 1, id: "oritech:nickel_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 14.0f
+    }
+    {
+      id: "53BAEB757C503903"
+      type: "item"
+      item: { count: 1, id: "oritech:platinum_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 14.0f
+    }
+    {
+      id: "53BA54E5D2ADAD91"
+      type: "item"
+      item: { count: 1, id: "oritech:electrum_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 13.0f
+    }
+    {
+      id: "53BA8F0BCF69A68E"
+      type: "item"
+      item: { count: 1, id: "oritech:biosteel_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 12.0f
+    }
+    {
+      id: "53BAAC50A545E70E"
+      type: "item"
+      item: { count: 1, id: "oritech:carbon_fibre_strands" }
+      count: 4
+      random_bonus: 4
+      weight: 11.0f
+    }
+    {
+      id: "53BA57D7B7007E34"
+      type: "item"
+      item: { count: 1, id: "oritech:plastic_sheet" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA1991F0F79713"
+      type: "item"
+      item: { count: 1, id: "oritech:biomass" }
+      count: 6
+      random_bonus: 6
+      weight: 9.0f
+    }
+    {
+      id: "53BAEBC207953FA1"
+      type: "item"
+      item: { count: 1, id: "oritech:fluxite" }
+      count: 3
+      random_bonus: 3
+      weight: 7.0f
+    }
+    {
+      id: "53BAAC268811091A"
+      type: "item"
+      item: { count: 1, id: "oritech:adamant_dust" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BA30A7D65286FA"
+      type: "item"
+      item: { count: 1, id: "oritech:coal_dust" }
+      count: 6
+      random_bonus: 6
+      weight: 4.0f
+    }
+  ]
+}

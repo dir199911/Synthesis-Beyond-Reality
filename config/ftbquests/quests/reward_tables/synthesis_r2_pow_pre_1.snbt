@@ -1,0 +1,91 @@
+{
+  id: "53BAB7A44F4F87D3"
+  order_index: 257
+  icon: { count: 1, id: "powah:dielectric_paste" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA33B40092C95E"
+      type: "item"
+      item: { count: 1, id: "powah:dielectric_paste" }
+      count: 8
+      random_bonus: 8
+      weight: 20.0f
+    }
+    {
+      id: "53BA6E0694C0C0EB"
+      type: "item"
+      item: { count: 1, id: "powah:capacitor_basic" }
+      count: 2
+      random_bonus: 2
+      weight: 18.0f
+    }
+    {
+      id: "53BA4C278F94807D"
+      type: "item"
+      item: { count: 1, id: "powah:capacitor_basic_large" }
+      count: 1
+      random_bonus: 1
+      weight: 15.0f
+    }
+    {
+      id: "53BA217ABD89182C"
+      type: "item"
+      item: { count: 1, id: "powah:dry_ice" }
+      count: 2
+      random_bonus: 2
+      weight: 13.0f
+    }
+    {
+      id: "53BA49597FA7B19C"
+      type: "item"
+      item: { count: 1, id: "powah:uraninite" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BAB186E564AAB6"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 8.0f
+    }
+    {
+      id: "53BAA8CF13049737"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 6.0f
+    }
+    {
+      id: "53BA7AB24DAF7834"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 6
+      weight: 5.0f
+    }
+    {
+      id: "53BAAEAA9A158703"
+      type: "item"
+      item: { count: 1, id: "minecraft:coal" }
+      count: 8
+      random_bonus: 6
+      weight: 3.0f
+    }
+    {
+      id: "53BA8B28180C91F0"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 2.0f
+    }
+  ]
+}

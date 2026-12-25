@@ -1,0 +1,12 @@
+filename = "easy-villagers-neoforge-1.21.1-1.1.49.jar"
+name = "Easy Villagers"
+side = "both"
+
+[download]
+hash = "bb021918037fb2ceba03456948eaa966c7f28d53"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9289481
+project-id = 400514

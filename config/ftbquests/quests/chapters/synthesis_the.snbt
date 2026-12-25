@@ -1,0 +1,2382 @@
+{
+  id: "53B0012000000030"
+  filename: "synthesis_the"
+  group: "53B0011000000004"
+  order_index: 2
+  icon: {
+    count: 1
+    id: "theurgy:calcination_oven"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_the.png"
+      x: 0.093d
+      y: -0.33d
+      width: 30.388d
+      height: 26.813d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_the.png"
+      x: 0.093d
+      y: -9.596d
+      width: 27.352d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000029001"
+      x: -10.407d
+      y: -1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000029001"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:pyromantic_brazier"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029001"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029001"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000029001"
+          type: "random"
+          table_id: 6033002886943513656L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000029002"
+      x: -10.407d
+      y: -4.267d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000029001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029002"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:calcination_oven"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029002"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029002"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029003"
+      x: -10.407d
+      y: -5.917d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000029002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029003"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_salt_mineral"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029003"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029003"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029004"
+      x: -10.407d
+      y: 0.682d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000029001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029004"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:distiller"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029004"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029004"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029005"
+      x: -10.407d
+      y: 2.332d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000029004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029005"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:mercury_shard"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029005"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029005"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029006"
+      x: -10.407d
+      y: 3.982d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000029005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029006"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:mercury_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029006"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029006"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029007"
+      x: -7.783d
+      y: -1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000029001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029007"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:sal_ammoniac_tank"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029007"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029007"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029008"
+      x: -6.033d
+      y: -1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000029007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029008"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:sal_ammoniac_accumulator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029008"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029008"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029009"
+      x: -4.283d
+      y: -1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000029008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029009"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:sal_ammoniac_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029009"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029009"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000029009"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000029010"
+      x: -1.658d
+      y: -1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000029009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029010"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:liquefaction_cauldron"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029010"
+          type: "random"
+          table_id: 6033133721420594041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029010"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029011"
+      x: 0.092d
+      y: -1.793d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000029010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029011"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_gold"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029011"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029011"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029012"
+      x: 1.842d
+      y: -1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000029011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029012"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:incubator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029012"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029012"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029013"
+      x: 3.592d
+      y: -1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000029012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029013"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:incubator_salt_vessel"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029013"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029013"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029014"
+      x: 5.342d
+      y: -1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000029013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029014"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:incubator_mercury_vessel"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029014"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029014"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029015"
+      x: 7.092d
+      y: -1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000029014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029015"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:incubator_sulfur_vessel"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029015"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029015"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029016"
+      x: 8.843d
+      y: -1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000029015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029016"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:gold_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029016"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029016"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029017"
+      x: 10.593d
+      y: -1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000029016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029017"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seal_the"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029017"
+          type: "random"
+          table_id: 6033133721420594041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029017"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000029017"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000029018"
+      x: -6.033d
+      y: -3.855d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029018"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:sal_ammoniac_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029018"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029018"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029019"
+      x: -4.283d
+      y: -3.855d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029019"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_sal_ammoniac"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029019"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029019"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029020"
+      x: 0.092d
+      y: -3.855d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029020"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_iron"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029020"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029020"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029021"
+      x: 1.842d
+      y: -3.855d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029021"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_copper"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029021"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029021"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029022"
+      x: 3.592d
+      y: -3.855d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029022"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_tin"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029022"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029022"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029023"
+      x: 0.092d
+      y: 0.27d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029023"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_osmium"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029023"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029023"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029024"
+      x: 1.842d
+      y: 0.27d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029024"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_silver"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029024"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029024"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029025"
+      x: -8.657d
+      y: -6.742d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029025"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_salt_plant"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029025"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029025"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029026"
+      x: -6.908d
+      y: -6.742d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029026"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_oak_log"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029026"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029026"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029027"
+      x: -5.158d
+      y: -6.742d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029027"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_wheat"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029027"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029027"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029028"
+      x: -8.657d
+      y: -5.092d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029028"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_salt_creature"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029028"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029028"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029029"
+      x: -6.908d
+      y: -5.092d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029029"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_ender_pearl"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029029"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029029"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029030"
+      x: -4.283d
+      y: 0.27d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029030"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:fermentation_vat"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029030"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029030"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029031"
+      x: -4.283d
+      y: 1.92d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029031"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:fermentation_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029031"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029031"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029032"
+      x: -2.533d
+      y: 1.92d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029032"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_niter_metals_common"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029032"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029032"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029033"
+      x: -0.783d
+      y: 1.92d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029033"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:digestion_vat"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029033"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029033"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029034"
+      x: 0.967d
+      y: 1.92d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029034"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:purified_gold"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029034"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029034"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029035"
+      x: 2.717d
+      y: 1.92d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029035"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_niter_metals_rare"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029035"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029035"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029036"
+      x: 4.467d
+      y: 1.92d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029036"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_niter_metals_precious"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029036"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029036"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029037"
+      x: -2.533d
+      y: 3.57d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029037"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_niter_gems_common"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029037"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029037"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029038"
+      x: -0.783d
+      y: 3.57d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029038"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_niter_gems_rare"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029038"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029038"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029039"
+      x: -8.657d
+      y: 5.632d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029039"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:mercury_catalyst"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029039"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029039"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029040"
+      x: -6.908d
+      y: 5.632d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029040"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:mercurial_wand"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029040"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029040"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029041"
+      x: -5.158d
+      y: 5.632d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029041"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:reformation_target_pedestal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029041"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029041"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029042"
+      x: -3.408d
+      y: 5.632d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029042"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:reformation_source_pedestal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029042"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029042"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029043"
+      x: -1.658d
+      y: 5.632d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029042"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029043"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:reformation_result_pedestal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029043"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029043"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029044"
+      x: 0.092d
+      y: 5.632d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029044"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_gold"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029044"
+          type: "random"
+          table_id: 6033133721420594041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029044"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000029044"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000029045"
+      x: -5.158d
+      y: 7.282d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029045"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:copper_wire"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029045"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029045"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029046"
+      x: -3.408d
+      y: 7.282d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029046"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:logistics_connector_node"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029046"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029046"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029047"
+      x: -1.658d
+      y: 7.282d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029046"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029047"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:logistics_item_extractor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029047"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029047"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029048"
+      x: 0.092d
+      y: 7.282d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029047"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029048"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:logistics_item_inserter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029048"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029048"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029049"
+      x: 1.842d
+      y: 7.282d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029048"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029049"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:list_filter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029049"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029049"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029050"
+      x: 3.592d
+      y: 7.282d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029049"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029050"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:attribute_filter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029050"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029050"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029051"
+      x: -1.658d
+      y: 8.933d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029046"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029051"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:logistics_fluid_extractor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029051"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029051"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029052"
+      x: 0.092d
+      y: 8.933d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029051"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029052"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:logistics_fluid_inserter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029052"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029052"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029053"
+      x: -8.657d
+      y: 2.332d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029053"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:amethyst_divination_rod"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029053"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029053"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029054"
+      x: -8.657d
+      y: 0.682d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029053"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029054"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:sulfur_attuned_divination_rod_abundant"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029054"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029054"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029055"
+      x: -6.908d
+      y: 0.682d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029054"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029055"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:sulfur_attuned_divination_rod_common"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029055"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029055"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029056"
+      x: -6.908d
+      y: 2.332d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029055"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029056"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:sulfur_attuned_divination_rod_rare"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029056"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029056"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029057"
+      x: -6.908d
+      y: 3.982d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000029056"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029057"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:sulfur_attuned_divination_rod_precious"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029057"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029057"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029058"
+      x: -1.658d
+      y: -3.855d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029058"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_amethyst"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029058"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029058"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029059"
+      x: -1.658d
+      y: -5.505d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029058"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029059"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_quartz"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029059"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029059"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029060"
+      x: 0.967d
+      y: 3.57d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029060"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_diamond"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029060"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029060"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000029061"
+      x: 2.717d
+      y: 3.57d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000029060"
+      ]
+      tasks: [
+        {
+          id: "53B0014000029061"
+          type: "item"
+          item: {
+            count: 1
+            id: "theurgy:alchemical_sulfur_emerald"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000029061"
+          type: "random"
+          table_id: 6033119112092430256L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000029061"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

@@ -1,0 +1,91 @@
+{
+  id: "53B9280E9CBD3219"
+  order_index: 107
+  icon: { count: 1, id: "computercraft:cable" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA4BA3D1CD97C6"
+      type: "item"
+      item: { count: 1, id: "computercraft:cable" }
+      count: 6
+      random_bonus: 6
+      weight: 20.0f
+    }
+    {
+      id: "53BA01800EF1A624"
+      type: "item"
+      item: { count: 1, id: "computercraft:wired_modem" }
+      count: 2
+      random_bonus: 2
+      weight: 18.0f
+    }
+    {
+      id: "53BA59509FEC73A2"
+      type: "item"
+      item: { count: 1, id: "computercraft:disk" }
+      count: 1
+      random_bonus: 0
+      weight: 15.0f
+    }
+    {
+      id: "53BA4D8FCF347D1F"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA7F777E6DCB31"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BABEA1FFA2849F"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 8
+      weight: 8.0f
+    }
+    {
+      id: "53BADF5CD6AED7FE"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BA94D835AAA8A8"
+      type: "item"
+      item: { count: 1, id: "minecraft:glowstone_dust" }
+      count: 4
+      random_bonus: 4
+      weight: 5.0f
+    }
+    {
+      id: "53BA0AAF02A9F967"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 2
+      random_bonus: 2
+      weight: 3.0f
+    }
+    {
+      id: "53BAB2A34DE075BF"
+      type: "item"
+      item: { count: 1, id: "minecraft:paper" }
+      count: 8
+      random_bonus: 8
+      weight: 2.0f
+    }
+  ]
+}

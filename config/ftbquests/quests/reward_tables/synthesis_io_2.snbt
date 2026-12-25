@@ -1,0 +1,91 @@
+{
+  id: "53B96785FFD98224"
+  order_index: 92
+  icon: { count: 1, id: "enderio:energetic_alloy_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAB8AA8B205A4E"
+      type: "item"
+      item: { count: 1, id: "enderio:conductive_alloy_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 14.0f
+    }
+    {
+      id: "53BA871CBB3B2041"
+      type: "item"
+      item: { count: 1, id: "enderio:redstone_alloy_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 14.0f
+    }
+    {
+      id: "53BA5371643C7C7B"
+      type: "item"
+      item: { count: 1, id: "enderio:pulsating_alloy_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 13.0f
+    }
+    {
+      id: "53BA22FCAD4A5242"
+      type: "item"
+      item: { count: 1, id: "enderio:energetic_alloy_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 12.0f
+    }
+    {
+      id: "53BA7D0FA79A12FA"
+      type: "item"
+      item: { count: 1, id: "enderio:vibrant_alloy_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 11.0f
+    }
+    {
+      id: "53BACB97A5B7D88B"
+      type: "item"
+      item: { count: 1, id: "enderio:dark_steel_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BACC57D05A9D63"
+      type: "item"
+      item: { count: 1, id: "enderio:soularium_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 9.0f
+    }
+    {
+      id: "53BAF50AEB326BBB"
+      type: "item"
+      item: { count: 1, id: "enderio:grains_of_infinity" }
+      count: 6
+      random_bonus: 6
+      weight: 7.0f
+    }
+    {
+      id: "53BABF8758072279"
+      type: "item"
+      item: { count: 1, id: "enderio:conduit_binder" }
+      count: 8
+      random_bonus: 8
+      weight: 6.0f
+    }
+    {
+      id: "53BAEA91D47F70CA"
+      type: "item"
+      item: { count: 1, id: "enderio:basic_capacitor" }
+      count: 2
+      random_bonus: 2
+      weight: 4.0f
+    }
+  ]
+}

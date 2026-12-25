@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " X ",
+    "EME",
+    " B "
+  ],
+  "key": {
+    "X": {
+      "tag": "c:gems/xychorium"
+    },
+    "E": {
+      "item": "enderio:energetic_alloy_ingot"
+    },
+    "M": {
+      "item": "oritech:motor"
+    },
+    "B": {
+      "item": "justdirethings:blazegold_ingot"
+    }
+  },
+  "result": {
+    "id": "kubejs:rotor_insert",
+    "count": 1
+  }
+}

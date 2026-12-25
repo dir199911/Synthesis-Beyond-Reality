@@ -1,0 +1,91 @@
+{
+  id: "53B999ED41D6D0B4"
+  order_index: 182
+  icon: { count: 1, id: "alltheores:steel_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA910FAF171287"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 14.0f
+    }
+    {
+      id: "53BAC09EEB5D8BB4"
+      type: "item"
+      item: { count: 1, id: "minecraft:copper_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 14.0f
+    }
+    {
+      id: "53BA12CA7D34353A"
+      type: "item"
+      item: { count: 1, id: "alltheores:steel_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA2314648298F0"
+      type: "item"
+      item: { count: 1, id: "alltheores:aluminum_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 12.0f
+    }
+    {
+      id: "53BAB853290D453B"
+      type: "item"
+      item: { count: 1, id: "alltheores:nickel_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 11.0f
+    }
+    {
+      id: "53BA0BEA49C13A27"
+      type: "item"
+      item: { count: 1, id: "alltheores:lead_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAF289BEF5ABC0"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 8
+      weight: 9.0f
+    }
+    {
+      id: "53BA1471AFDFCB99"
+      type: "item"
+      item: { count: 1, id: "minecraft:glowstone_dust" }
+      count: 6
+      random_bonus: 6
+      weight: 7.0f
+    }
+    {
+      id: "53BA9B684F033788"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BA42B53A3E2D29"
+      type: "item"
+      item: { count: 1, id: "minecraft:coal" }
+      count: 8
+      random_bonus: 8
+      weight: 4.0f
+    }
+  ]
+}

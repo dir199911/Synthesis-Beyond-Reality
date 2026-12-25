@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "kubejs:coupling_loop"
+    },
+    {
+      "item": "ars_nouveau:source_gem"
+    },
+    {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    {
+      "item": "malum:soulwoven_silk"
+    }
+  ],
+  "result": {
+    "id": "kubejs:seal_mal",
+    "count": 1
+  }
+}

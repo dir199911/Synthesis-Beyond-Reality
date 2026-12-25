@@ -1,0 +1,91 @@
+{
+  id: "53B9A1896C23EB69"
+  order_index: 118
+  icon: { count: 1, id: "apotheosis:gem_dust" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAA5AC2A4F5327"
+      type: "item"
+      item: { count: 1, id: "apotheosis:gem_dust" }
+      count: 6
+      random_bonus: 6
+      weight: 14.0f
+    }
+    {
+      id: "53BA6C5B3FA53809"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 12
+      random_bonus: 8
+      weight: 14.0f
+    }
+    {
+      id: "53BADD4710B81870"
+      type: "item"
+      item: { count: 1, id: "minecraft:lapis_lazuli" }
+      count: 10
+      random_bonus: 10
+      weight: 13.0f
+    }
+    {
+      id: "53BA76B2F04E4572"
+      type: "item"
+      item: { count: 1, id: "minecraft:amethyst_shard" }
+      count: 8
+      random_bonus: 6
+      weight: 12.0f
+    }
+    {
+      id: "53BAB69BB5C2C908"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:helmet_tome" }
+      count: 1
+      random_bonus: 0
+      weight: 11.0f
+    }
+    {
+      id: "53BA83EDCA31470E"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:chestplate_tome" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BA8336E6AF2AFB"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:leggings_tome" }
+      count: 1
+      random_bonus: 0
+      weight: 9.0f
+    }
+    {
+      id: "53BABD02AE291894"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:boots_tome" }
+      count: 1
+      random_bonus: 0
+      weight: 7.0f
+    }
+    {
+      id: "53BA35F6261656EB"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:weapon_tome" }
+      count: 1
+      random_bonus: 0
+      weight: 6.0f
+    }
+    {
+      id: "53BA676A5007D2C8"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:pickaxe_tome" }
+      count: 1
+      random_bonus: 0
+      weight: 4.0f
+    }
+  ]
+}

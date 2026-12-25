@@ -1,0 +1,91 @@
+{
+  id: "53B9BB2E308D530F"
+  order_index: 166
+  icon: { count: 1, id: "mekanism:ingot_refined_obsidian" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 3
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA34F4FEA2E469"
+      type: "item"
+      item: { count: 1, id: "mekanism:alloy_atomic" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAA6BA6EA32C5E"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_refined_obsidian" }
+      count: 8
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA2AB6CAB3F3B9"
+      type: "item"
+      item: { count: 1, id: "mekanism:induction_casing" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA7B407C39403B"
+      type: "item"
+      item: { count: 1, id: "mekanism:induction_port" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BA153B41868621"
+      type: "item"
+      item: { count: 1, id: "mekanism:hdpe_sheet" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA768450F71F88"
+      type: "item"
+      item: { count: 1, id: "ae2:engineering_processor" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA3F5338F920D0"
+      type: "item"
+      item: { count: 1, id: "ae2:calculation_processor" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA6F53CAAB04C4"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_4" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BA739B65CD1800"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_tank" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BA2EE4BF248EBE"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_barrel" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  id: "53B99C50AA5C768F"
+  order_index: 60
+  icon: { count: 1, id: "productivebees:honey_treat" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA27D6B810252B"
+      type: "item"
+      item: { count: 1, id: "productivebees:honey_treat" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BAC4D1CA034452"
+      type: "item"
+      item: { count: 1, id: "productivebees:wax" }
+      count: 8
+      random_bonus: 8
+      weight: 18.0f
+    }
+    {
+      id: "53BA7F1D7F7DF380"
+      type: "item"
+      item: { count: 1, id: "productivebees:sturdy_bee_cage" }
+      count: 1
+      random_bonus: 1
+      weight: 15.0f
+    }
+    {
+      id: "53BACDA21935E678"
+      type: "item"
+      item: { count: 1, id: "productivebees:honeycomb_ghostly" }
+      count: 3
+      random_bonus: 3
+      weight: 13.0f
+    }
+    {
+      id: "53BAE24FDD08F140"
+      type: "item"
+      item: { count: 1, id: "productivebees:honeycomb_milky" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BA458485CBE99F"
+      type: "item"
+      item: { count: 1, id: "productivebees:honeycomb_powdery" }
+      count: 3
+      random_bonus: 3
+      weight: 8.0f
+    }
+    {
+      id: "53BA6352385639E1"
+      type: "item"
+      item: { count: 1, id: "minecraft:honeycomb" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BA24A4EBA196F3"
+      type: "item"
+      item: { count: 1, id: "minecraft:sugar" }
+      count: 8
+      random_bonus: 8
+      weight: 5.0f
+    }
+    {
+      id: "53BA9F0ED98EE1CE"
+      type: "item"
+      item: { count: 1, id: "minecraft:slime_ball" }
+      count: 3
+      random_bonus: 3
+      weight: 3.0f
+    }
+    {
+      id: "53BA4BDC093FD4C6"
+      type: "item"
+      item: { count: 1, id: "minecraft:glowstone_dust" }
+      count: 4
+      random_bonus: 4
+      weight: 2.0f
+    }
+  ]
+}

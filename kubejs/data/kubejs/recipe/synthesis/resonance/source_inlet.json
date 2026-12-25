@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "JCH",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "ars_nouveau:source_gem"
+    },
+    "C": {
+      "item": "modular_machinery_reborn:casing_plain"
+    },
+    "J": {
+      "item": "ars_nouveau:source_jar"
+    },
+    "H": {
+      "item": "arseng:source_cell_housing"
+    }
+  },
+  "result": {
+    "id": "modular_machinery_reborn_ars:sourceinputhatch_small",
+    "count": 1
+  }
+}

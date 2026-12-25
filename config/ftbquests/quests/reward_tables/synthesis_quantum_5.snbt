@@ -1,0 +1,91 @@
+{
+  id: "53B99CA0CD479BBA"
+  order_index: 142
+  icon: { count: 1, id: "minecraft:ender_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 5
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA0F8FF9146B89"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:advanced_motor" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA65D429A2F117"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:advanced_pump" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA09B03DCE92C9"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:superconductor_plate" }
+      count: 8
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA7916DED8C779"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:superconductor_ingot" }
+      count: 8
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAD2ECBA9DF7B0"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:quantum_machine_casing" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA687C47BDE8A2"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:superconductor_coil" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAC519BA3C8B14"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:quantum_machine_hull" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BAAB5203443B28"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:quantum_barrel" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BAE3F405DEBDAA"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:quantum_tank" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BAEFC1C4160A3A"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:quantum_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+  ]
+}

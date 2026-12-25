@@ -1,0 +1,91 @@
+{
+  id: "53B964A5B63589CC"
+  order_index: 26
+  icon: { count: 1, id: "immersiveengineering:ingot_steel" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA10D4950117BE"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:ingot_steel" }
+      count: 3
+      random_bonus: 3
+      weight: 20.0f
+    }
+    {
+      id: "53BABA6C4F447B60"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:treated_wood_horizontal" }
+      count: 8
+      random_bonus: 8
+      weight: 18.0f
+    }
+    {
+      id: "53BAA74F741283F4"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:coal_coke" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BA09CC7BF5F028"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:plate_iron" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA682E849C7281"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:plate_copper" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA86E2EF164EF1"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:plate_steel" }
+      count: 2
+      random_bonus: 2
+      weight: 8.0f
+    }
+    {
+      id: "53BA3A0FF2B9B527"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:wire_copper" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BA74B7BC2C4E23"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:wire_electrum" }
+      count: 4
+      random_bonus: 4
+      weight: 5.0f
+    }
+    {
+      id: "53BA1EBFB724D002"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:hemp_fiber" }
+      count: 6
+      random_bonus: 6
+      weight: 3.0f
+    }
+    {
+      id: "53BAD16FA24104E5"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:ingot_aluminum" }
+      count: 3
+      random_bonus: 3
+      weight: 2.0f
+    }
+  ]
+}

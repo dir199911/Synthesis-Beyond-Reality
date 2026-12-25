@@ -1,0 +1,12 @@
+filename = "IronJetpacks-1.21.1-8.0.12.jar"
+name = "Iron Jetpacks"
+side = "both"
+
+[download]
+hash = "baa631edbf30ea2853247554292faeedf881afce"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10125849
+project-id = 284497

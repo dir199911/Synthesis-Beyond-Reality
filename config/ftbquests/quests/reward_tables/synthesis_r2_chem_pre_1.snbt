@@ -1,0 +1,91 @@
+{
+  id: "53BA34950C093E52"
+  order_index: 254
+  icon: { count: 1, id: "mekanism:fluorite_gem" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA6EAD30697732"
+      type: "item"
+      item: { count: 1, id: "mekanism:fluorite_gem" }
+      count: 6
+      random_bonus: 8
+      weight: 20.0f
+    }
+    {
+      id: "53BA9A3CA03F92F3"
+      type: "item"
+      item: { count: 1, id: "mekanism:dust_sulfur" }
+      count: 6
+      random_bonus: 8
+      weight: 18.0f
+    }
+    {
+      id: "53BA2F9106C96EE7"
+      type: "item"
+      item: { count: 1, id: "mekanism:dust_lithium" }
+      count: 4
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BA2B8820A995A1"
+      type: "item"
+      item: { count: 1, id: "mekanism:salt" }
+      count: 8
+      random_bonus: 8
+      weight: 13.0f
+    }
+    {
+      id: "53BA0824452C0312"
+      type: "item"
+      item: { count: 1, id: "mekanism:bio_fuel" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA451A8C7C5821"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_osmium" }
+      count: 6
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BA732E943021D1"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_steel" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BA07D20B66926A"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_bronze" }
+      count: 4
+      random_bonus: 4
+      weight: 5.0f
+    }
+    {
+      id: "53BA9F074E488D41"
+      type: "item"
+      item: { count: 1, id: "mekanism:alloy_infused" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BA90D0A1956A3D"
+      type: "item"
+      item: { count: 1, id: "mekanism:substrate" }
+      count: 4
+      random_bonus: 4
+      weight: 2.0f
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Synthesis headroom tuning for Modular Machinery Reborn Mekanism 3.0.3
+# Defaults: small (size=400), reinforced (size=2000)
+[small]
+size = 1000
+
+[reinforced]
+size = 8000

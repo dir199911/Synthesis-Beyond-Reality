@@ -1,0 +1,974 @@
+{
+  id: "53B0012000000016"
+  filename: "synthesis_vill"
+  group: "53B0011000000002"
+  order_index: 7
+  icon: {
+    count: 1
+    id: "easy_villagers:trader"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_vill.png"
+      x: 0.109d
+      y: -0.37d
+      width: 30.375d
+      height: 16.3d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_vill.png"
+      x: 0.109d
+      y: -5.131d
+      width: 27.553d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000015001"
+      x: -9.462d
+      y: 0.283d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000015001"
+          type: "item"
+          item: {
+            count: 1
+            id: "easy_villagers:villager"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015001"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015001"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015002"
+      x: -7.712d
+      y: 0.283d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000015001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015002"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:glass_pane"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 10L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015002"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015002"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015003"
+      x: -5.962d
+      y: 0.283d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000015002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015003"
+          type: "item"
+          item: {
+            count: 1
+            id: "easy_villagers:trader"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015003"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015003"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015004"
+      x: -4.212d
+      y: 0.283d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000015003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015004"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:composter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015004"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015004"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015005"
+      x: -2.463d
+      y: 0.283d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000015004"
+      ]
+      icon: {
+        count: 1
+        id: "easy_villagers:trader"
+      }
+      tasks: [
+        {
+          id: "53B0014000015005"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "easy_villagers:trader"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015005"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015005"
+          type: "xp"
+          xp: 5
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015006"
+      x: -0.713d
+      y: 0.283d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000015005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015006"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:emerald"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015006"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015006"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015007"
+      x: 1.037d
+      y: 0.283d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000015006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015007"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:lectern"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015007"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015007"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015008"
+      x: 2.787d
+      y: 0.283d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000015007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015008"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:enchanted_book"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015008"
+          type: "random"
+          table_id: 6033102736416869227L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015008"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+        {
+          id: "53B0016000015008"
+          type: "random"
+          table_id: 6033002886943513656L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000015009"
+      x: -2.463d
+      y: -2.192d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000015004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015009"
+          type: "item"
+          item: {
+            count: 1
+            id: "easy_villagers:farmer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015009"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015009"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015010"
+      x: -0.713d
+      y: -2.192d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000015009"
+      ]
+      icon: {
+        count: 1
+        id: "easy_villagers:farmer"
+      }
+      tasks: [
+        {
+          id: "53B0014000015010"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "easy_villagers:farmer"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015010"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015010"
+          type: "xp"
+          xp: 5
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015011"
+      x: 1.037d
+      y: -2.192d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000015010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015011"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:carrot"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 12L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015011"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015011"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015012"
+      x: 2.787d
+      y: -2.192d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000015011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015012"
+          type: "item"
+          item: {
+            count: 1
+            id: "easy_villagers:breeder"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015012"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015012"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015013"
+      x: 4.538d
+      y: -2.192d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000015012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015013"
+          type: "item"
+          item: {
+            count: 1
+            id: "easy_villagers:incubator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015013"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015013"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015014"
+      x: 6.288d
+      y: -2.192d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000015013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015014"
+          type: "item"
+          item: {
+            count: 1
+            id: "easy_villagers:villager"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015014"
+          type: "random"
+          table_id: 6033102736416869227L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015014"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+        {
+          id: "53B0016000015014"
+          type: "random"
+          table_id: 6033002886943513656L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000015015"
+      x: -2.463d
+      y: 2.758d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000015004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015015"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:brewing_stand"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015015"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015015"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015016"
+      x: -0.713d
+      y: 2.758d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000015015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015016"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:fermented_spider_eye"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015016"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015016"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015017"
+      x: 1.037d
+      y: 2.758d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000015016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015017"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:golden_apple"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015017"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015017"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015018"
+      x: 2.787d
+      y: 2.758d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000015017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015018"
+          type: "item"
+          item: {
+            count: 1
+            id: "easy_villagers:converter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015018"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015018"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015019"
+      x: 4.538d
+      y: 2.758d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000015018"
+      ]
+      icon: {
+        count: 1
+        id: "easy_villagers:converter"
+      }
+      tasks: [
+        {
+          id: "53B0014000015019"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "easy_villagers:converter"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015019"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015019"
+          type: "xp"
+          xp: 5
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015020"
+      x: 6.288d
+      y: 2.758d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000015019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015020"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:emerald_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015020"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015020"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015021"
+      x: 4.538d
+      y: 4.408d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000015018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015021"
+          type: "item"
+          item: {
+            count: 1
+            id: "easy_villagers:iron_farm"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015021"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015021"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015022"
+      x: 6.288d
+      y: 4.408d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000015021"
+      ]
+      icon: {
+        count: 1
+        id: "easy_villagers:iron_farm"
+      }
+      tasks: [
+        {
+          id: "53B0014000015022"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "easy_villagers:iron_farm"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015022"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015022"
+          type: "xp"
+          xp: 5
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015023"
+      x: 8.038d
+      y: 4.408d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000015022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000015023"
+          type: "item"
+          item: {
+            count: 1
+            id: "easy_villagers:auto_trader"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015023"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015023"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000015024"
+      x: 9.788d
+      y: 4.408d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000015023"
+      ]
+      icon: {
+        count: 1
+        id: "easy_villagers:auto_trader"
+      }
+      tasks: [
+        {
+          id: "53B0014000015024"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "easy_villagers:auto_trader"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000015024"
+          type: "random"
+          table_id: 6032867627066858487L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000015024"
+          type: "xp"
+          xp: 5
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

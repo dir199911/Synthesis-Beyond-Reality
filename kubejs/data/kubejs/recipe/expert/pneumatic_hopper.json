@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IHI",
+    "ICI",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "tag": "c:ingots/compressed_iron"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "C": {
+      "tag": "c:chests/wooden"
+    }
+  },
+  "result": {
+    "id": "pneumaticcraft:omnidirectional_hopper",
+    "count": 1
+  }
+}

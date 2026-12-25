@@ -1,0 +1,42 @@
+{
+  "registryName": "kubejs:matter_replicator",
+  "localizedName": "Репликатор материи",
+  "color": "#ff67eea8",
+  "controller": {
+    "missing_structure": "kubejs:controller/matter_replicator_rest",
+    "idle": "kubejs:controller/matter_replicator_rest",
+    "running": "kubejs:controller/matter_replicator_lit",
+    "errored": "kubejs:controller/matter_replicator_fault",
+    "paused": "kubejs:controller/matter_replicator_rest"
+  },
+  "structure": {
+    "pattern": [
+      [
+        "ccc",
+        "ctc",
+        "ccc"
+      ],
+      [
+        "imo",
+        "a g",
+        "ewc"
+      ],
+      [
+        "cqc",
+        "qtq",
+        "cqc"
+      ]
+    ],
+    "keys": {
+      "c": "modular_machinery_reborn:casing_reinforced",
+      "q": "ae2:quartz_glass",
+      "i": "modular_machinery_reborn:inputbus_reinforced",
+      "o": "modular_machinery_reborn:outputbus_reinforced",
+      "a": "modular_machinery_reborn_ars:sourceinputhatch_reinforced",
+      "g": "modular_machinery_reborn_mekanism:chemicalinputhatch_reinforced",
+      "w": "modular_machinery_reborn:fluidinputhatch_reinforced",
+      "e": "modular_machinery_reborn:energyinputhatch_big",
+      "t": "ae2:fluix_block"
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  id: "53B9C2C0BE9851B3"
+  order_index: 112
+  icon: { count: 1, id: "ars_nouveau:source_gem" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 3
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA03119F9B82DC"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:source_gem" }
+      count: 10
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA0851221AE860"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:magebloom_fiber" }
+      count: 10
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA243CBE39F4FA"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_crystal" }
+      count: 8
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA8FC4CE66149B"
+      type: "item"
+      item: { count: 1, id: "ae2:certus_quartz_crystal" }
+      count: 10
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BAD052CE1D7D4A"
+      type: "item"
+      item: { count: 1, id: "ae2:logic_processor" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BA5A9B7F2E0BFE"
+      type: "item"
+      item: { count: 1, id: "ae2:calculation_processor" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BAF3FE444C7023"
+      type: "item"
+      item: { count: 1, id: "ae2:engineering_processor" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BA21E454542F1C"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:manipulation_essence" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BA3BED5932D4DF"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:abjuration_essence" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BA14BA04BF20D9"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:conjuration_essence" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+  ]
+}

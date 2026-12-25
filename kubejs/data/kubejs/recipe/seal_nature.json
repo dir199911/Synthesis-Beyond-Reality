@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "kubejs:coupling_loop"
+    },
+    {
+      "item": "ars_nouveau:source_gem"
+    },
+    {
+      "item": "naturesaura:infused_iron"
+    },
+    {
+      "item": "naturesaura:sky_ingot"
+    }
+  ],
+  "result": {
+    "id": "kubejs:seal_nature",
+    "count": 1
+  }
+}

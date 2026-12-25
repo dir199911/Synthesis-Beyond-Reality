@@ -1,0 +1,91 @@
+{
+  id: "53B9E2F959908B6B"
+  order_index: 35
+  icon: { count: 1, id: "minecraft:emerald" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA5BC0F665542A"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 2
+      random_bonus: 3
+      weight: 14.0f
+    }
+    {
+      id: "53BA03D964B63122"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 14.0f
+    }
+    {
+      id: "53BAF95848FE1EB4"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BAF488A45BF332"
+      type: "item"
+      item: { count: 1, id: "minecraft:book" }
+      count: 3
+      random_bonus: 3
+      weight: 12.0f
+    }
+    {
+      id: "53BA018E6A329D44"
+      type: "item"
+      item: { count: 1, id: "minecraft:paper" }
+      count: 8
+      random_bonus: 8
+      weight: 11.0f
+    }
+    {
+      id: "53BA6742F125D74C"
+      type: "item"
+      item: { count: 1, id: "minecraft:leather" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAE51735789F3E"
+      type: "item"
+      item: { count: 1, id: "minecraft:ink_sac" }
+      count: 4
+      random_bonus: 4
+      weight: 9.0f
+    }
+    {
+      id: "53BA3F79B7977B71"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 4
+      random_bonus: 4
+      weight: 7.0f
+    }
+    {
+      id: "53BA2F7885C2F2BE"
+      type: "item"
+      item: { count: 1, id: "minecraft:lapis_lazuli" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BA02DE171FA9E4"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 4.0f
+    }
+  ]
+}

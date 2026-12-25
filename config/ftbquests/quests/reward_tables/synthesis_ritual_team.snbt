@@ -1,0 +1,91 @@
+{
+  id: "53B9D34496F0943B"
+  order_index: 63
+  icon: { count: 1, id: "minecraft:ender_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BABD26E0E82EEF"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:source_gem" }
+      count: 12
+      random_bonus: 12
+      weight: 20.0f
+    }
+    {
+      id: "53BAE38D700FD751"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:magebloom_fiber" }
+      count: 12
+      random_bonus: 12
+      weight: 18.0f
+    }
+    {
+      id: "53BA8670D718B727"
+      type: "item"
+      item: { count: 1, id: "minecraft:lapis_lazuli" }
+      count: 16
+      random_bonus: 16
+      weight: 15.0f
+    }
+    {
+      id: "53BA13EF41016C1A"
+      type: "item"
+      item: { count: 1, id: "minecraft:amethyst_shard" }
+      count: 12
+      random_bonus: 12
+      weight: 13.0f
+    }
+    {
+      id: "53BA3F7B1DAAB6A7"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 16
+      random_bonus: 12
+      weight: 10.0f
+    }
+    {
+      id: "53BA5AB12BBB2235"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:bow_tome" }
+      count: 2
+      random_bonus: 0
+      weight: 8.0f
+    }
+    {
+      id: "53BAC9BBD879869C"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:helmet_tome" }
+      count: 2
+      random_bonus: 0
+      weight: 6.0f
+    }
+    {
+      id: "53BAA70979EB5A47"
+      type: "item"
+      item: { count: 1, id: "apotheosis:gem_dust" }
+      count: 8
+      random_bonus: 8
+      weight: 5.0f
+    }
+    {
+      id: "53BA067E8503090F"
+      type: "item"
+      item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+      count: 1
+      random_bonus: 0
+      weight: 3.0f
+    }
+    {
+      id: "53BA5B626F94582A"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:advanced_alchemy_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 2.0f
+    }
+  ]
+}

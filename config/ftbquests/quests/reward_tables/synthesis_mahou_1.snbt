@@ -1,0 +1,91 @@
+{
+  id: "53B94718CAD7B671"
+  order_index: 85
+  icon: { count: 1, id: "mahoutsukai:powdered_diamond" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA7FC60A7D48FC"
+      type: "item"
+      item: { count: 1, id: "mahoutsukai:powdered_iron" }
+      count: 6
+      random_bonus: 6
+      weight: 20.0f
+    }
+    {
+      id: "53BADEEFF8CA5E80"
+      type: "item"
+      item: { count: 1, id: "mahoutsukai:powdered_gold" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BA2E4DDEF5F851"
+      type: "item"
+      item: { count: 1, id: "mahoutsukai:powdered_quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BA7328137460D7"
+      type: "item"
+      item: { count: 1, id: "mahoutsukai:powdered_diamond" }
+      count: 2
+      random_bonus: 2
+      weight: 13.0f
+    }
+    {
+      id: "53BA4F37CC548245"
+      type: "item"
+      item: { count: 1, id: "mahoutsukai:powdered_emerald" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA526D1397CCA9"
+      type: "item"
+      item: { count: 1, id: "mahoutsukai:powdered_ender" }
+      count: 2
+      random_bonus: 2
+      weight: 8.0f
+    }
+    {
+      id: "53BACD9CB3FD7F2F"
+      type: "item"
+      item: { count: 1, id: "mahoutsukai:powdered_eye" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BA213A9281D369"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 2
+      random_bonus: 2
+      weight: 5.0f
+    }
+    {
+      id: "53BA3FE7BBC1FADA"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 2
+      random_bonus: 2
+      weight: 3.0f
+    }
+    {
+      id: "53BA3EA2BBE86DEC"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 2
+      random_bonus: 3
+      weight: 2.0f
+    }
+  ]
+}

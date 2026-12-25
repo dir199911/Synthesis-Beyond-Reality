@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "ALA",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "A": {
+      "item": "mekanism:alloy_infused"
+    },
+    "L": {
+      "item": "kubejs:coupling_loop"
+    }
+  },
+  "result": {
+    "id": "pipez:gas_pipe",
+    "count": 16
+  }
+}

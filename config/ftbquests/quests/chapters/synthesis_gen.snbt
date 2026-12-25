@@ -1,0 +1,1182 @@
+{
+  id: "53B0012000000060"
+  filename: "synthesis_gen"
+  group: "53B0011000000006"
+  order_index: 9
+  icon: {
+    count: 1
+    id: "geneticsresequenced:gene_checker"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_gen.png"
+      x: 0.138d
+      y: -1.08d
+      width: 37.264d
+      height: 21.95d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_gen.png"
+      x: 0.138d
+      y: -8.262d
+      width: 34.477d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000059001"
+      x: -12.112d
+      y: 1.17d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000059001"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:scraper"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059001"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059001"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059002"
+      x: -10.362d
+      y: 1.17d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000059001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059002"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:organic_matter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059002"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059003"
+      x: -8.612d
+      y: 1.17d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000059002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059003"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:coal_generator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059003"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059003"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059004"
+      x: -6.863d
+      y: 1.17d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000059003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059004"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:cell_analyzer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059004"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059005"
+      x: -5.113d
+      y: 1.17d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000059004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059005"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:cell"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059005"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059005"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059006"
+      x: -3.363d
+      y: 1.17d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000059005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059006"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:dna_extractor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059006"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059006"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059007"
+      x: -1.613d
+      y: 1.17d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000059006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059007"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:dna_helix"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059007"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059007"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059008"
+      x: 0.137d
+      y: 1.17d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000059007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059008"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:dna_decryptor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059008"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059008"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059009"
+      x: 1.887d
+      y: 1.17d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000059008"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000059009"
+          type: "advancement"
+          advancement: "geneticsresequenced:guide/decrypt_dna"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059009"
+          type: "random"
+          table_id: 6032876356802049893L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059009"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059010"
+      x: 3.637d
+      y: 1.17d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000059009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059010"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:gene_checker"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059010"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059010"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059011"
+      x: 5.387d
+      y: -0.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000059010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059011"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:plasmid"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059011"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059011"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059012"
+      x: 7.137d
+      y: -0.48d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000059011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059012"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:plasmid_infuser"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059012"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059012"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059013"
+      x: 5.387d
+      y: 2.82d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000059010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059013"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:syringe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059013"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059013"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059014"
+      x: 7.137d
+      y: 2.82d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000059013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059014"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:blood_purifier"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059014"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059014"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059015"
+      x: 8.888d
+      y: 1.17d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000059012"
+        "53B0013000059014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059015"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:plasmid_injector"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059015"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059015"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059016"
+      x: 10.638d
+      y: 1.17d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000059015"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000059016"
+          type: "advancement"
+          advancement: "geneticsresequenced:guide/get_gene"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059016"
+          type: "random"
+          table_id: 6032876356802049893L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059016"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+        {
+          id: "53B0016000059016"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000059017"
+      x: 12.388d
+      y: 1.17d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000059016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059017"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:anti_plasmid"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059017"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059017"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059018"
+      x: -6.863d
+      y: -0.48d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000059004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059018"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:overclocker"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059018"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059018"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059019"
+      x: -6.863d
+      y: -2.13d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000059018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059019"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:incubator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059019"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059019"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059020"
+      x: -6.863d
+      y: -3.78d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000059019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059020"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:gmo_cell"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059020"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059020"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059021"
+      x: -6.863d
+      y: -5.43d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000059020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059021"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:advanced_incubator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059021"
+          type: "random"
+          table_id: 6032876356802049893L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059021"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059022"
+      x: 1.887d
+      y: -0.48d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000059009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059022"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:anti_field_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059022"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059022"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059023"
+      x: 1.887d
+      y: -2.13d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000059022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059023"
+          type: "item"
+          item: {
+            count: 1
+            id: "geneticsresequenced:anti_field_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059023"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059023"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059024"
+      x: 1.887d
+      y: -3.78d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000059023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059024"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:lever"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059024"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059024"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059025"
+      x: 5.387d
+      y: 4.47d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000059013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000059025"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059025"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059025"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059026"
+      x: 5.387d
+      y: 6.12d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000059025"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000059026"
+          type: "advancement"
+          advancement: "geneticsresequenced:guide/get_milked"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059026"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059026"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059027"
+      x: 10.638d
+      y: -0.48d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000059016"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000059027"
+          type: "advancement"
+          advancement: "geneticsresequenced:guide/get_all_scare_genes"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059027"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059027"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059028"
+      x: 10.638d
+      y: -2.13d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000059027"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000059028"
+          type: "advancement"
+          advancement: "geneticsresequenced:guide/get_cringe"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059028"
+          type: "random"
+          table_id: 6032940329332927444L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059028"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000059029"
+      x: 12.388d
+      y: 2.82d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000059017"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000059029"
+          type: "advancement"
+          advancement: "geneticsresequenced:guide/get_flight"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059029"
+          type: "random"
+          table_id: 6032876356802049893L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000059029"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+        {
+          id: "53B0016000059029"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000059030"
+      x: 12.388d
+      y: 4.47d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000059029"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:map"
+      }
+      tasks: [
+        {
+          id: "53B0014000059030"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000059030"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

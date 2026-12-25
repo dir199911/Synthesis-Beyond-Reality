@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "kubejs:seed_occ_roots",
+    "kubejs:seed_mal_nature",
+    "kubejs:seed_the_spec",
+    "kubejs:seed_occ_nature",
+    "kubejs:seed_spec_roots",
+    "kubejs:seed_mal_the",
+    "kubejs:seed_occ_spec",
+    "kubejs:seed_the_nature",
+    "kubejs:seed_mal_roots",
+    "kubejs:seed_occ_the",
+    "kubejs:seed_mal_spec",
+    "kubejs:seed_nature_roots",
+    "kubejs:seed_occ_mal",
+    "kubejs:seed_the_roots",
+    "kubejs:seed_spec_nature"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CRC",
+    "PBP",
+    "CRC"
+  ],
+  "key": {
+    "C": {
+      "item": "modular_machinery_reborn:casing_reinforced"
+    },
+    "R": {
+      "item": "kubejs:resonant_crystal"
+    },
+    "B": {
+      "item": "modular_machinery_reborn:fluidinputhatch_small"
+    },
+    "P": {
+      "item": "mekanism:elite_fluid_tank"
+    }
+  },
+  "result": {
+    "id": "modular_machinery_reborn:fluidinputhatch_reinforced",
+    "count": 1
+  }
+}

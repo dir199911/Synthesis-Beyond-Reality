@@ -1,0 +1,91 @@
+{
+  id: "53BA04D3CE4550A0"
+  order_index: 236
+  icon: { count: 1, id: "mekanism:alloy_atomic" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 5
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BADC4DA1B523C6"
+      type: "item"
+      item: { count: 1, id: "mekanism:alloy_atomic" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA69740E20B295"
+      type: "item"
+      item: { count: 1, id: "mekanism:alloy_reinforced" }
+      count: 8
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA58066469212E"
+      type: "item"
+      item: { count: 1, id: "mekanism:enriched_refined_obsidian" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAB1B9960F8E85"
+      type: "item"
+      item: { count: 1, id: "mekanism:enriched_diamond" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAE56A9186738F"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_refined_obsidian" }
+      count: 8
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA53B932514E04"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_refined_glowstone" }
+      count: 8
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA2E60FEB2606C"
+      type: "item"
+      item: { count: 1, id: "mekanism:induction_casing" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA64B86557E2A3"
+      type: "item"
+      item: { count: 1, id: "mekanism:induction_port" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BA2E977217DB0F"
+      type: "item"
+      item: { count: 1, id: "mekanism:steel_casing" }
+      count: 3
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA3A199068B9FD"
+      type: "item"
+      item: { count: 1, id: "mekanism:energy_tablet" }
+      count: 3
+      random_bonus: 2
+      weight: 10.0f
+    }
+  ]
+}

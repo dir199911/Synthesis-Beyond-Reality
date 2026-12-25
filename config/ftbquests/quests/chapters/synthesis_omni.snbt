@@ -1,0 +1,2225 @@
+{
+  id: "53B0012000000080"
+  filename: "synthesis_omni"
+  group: "53B0011000000008"
+  order_index: 4
+  icon: {
+    count: 1
+    id: "molecularmanipulator:star_computation_engine_core"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_omni.png"
+      x: 0.016d
+      y: -0.785d
+      width: 43.252d
+      height: 30.998d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_omni.png"
+      x: 0.016d
+      y: -11.845d
+      width: 38.945d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_omni_1.png"
+      x: -13.7d
+      y: 5.14d
+      width: 2.596d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_omni_2.png"
+      x: -1.2d
+      y: -9.06d
+      width: 3.685d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_omni_3.png"
+      x: 6.76d
+      y: -7.42d
+      width: 5.345d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_omni_4.png"
+      x: -3.9d
+      y: 10.34d
+      width: 5.078d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_omni_5.png"
+      x: 3.6d
+      y: 8.02d
+      width: 4.238d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_omni_6.png"
+      x: 9.1d
+      y: 4.4d
+      width: 2.596d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000079001"
+      x: -16d
+      y: -1.5d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000079001"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:matter_fabrication_controller"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079001"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079001"
+          type: "xp"
+          xp: 80
+          team_reward: false
+        }
+        {
+          id: "53B0016000079001"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079002"
+      x: -13.7d
+      y: -2.74d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079002"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:matter_fabrication_item_input"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079002"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079002"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079003"
+      x: -13.7d
+      y: -0.26d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079003"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:matter_fabrication_item_output"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079003"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079003"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079004"
+      x: -11.4d
+      y: -1.5d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079002"
+        "53B0013000079003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079004"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:matter_fabrication_pattern_assembly"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079004"
+          type: "random"
+          table_id: 6033079902231269010L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079004"
+          type: "xp"
+          xp: 80
+          team_reward: false
+        }
+        {
+          id: "53B0016000079004"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079005"
+      x: -16d
+      y: -4.2d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000079001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079005"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:building_access_terminal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079005"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079005"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079006"
+      x: -16d
+      y: -6.6d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079006"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:sequence_wireless_hub"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079006"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079006"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079007"
+      x: -13.5d
+      y: -5.36d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000079001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079007"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:folding_assembler"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079007"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079007"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079008"
+      x: -11d
+      y: -6.6d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079008"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:star_chart_calibrator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079008"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079008"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079009"
+      x: -11.7d
+      y: -3.62d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000079004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079009"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:molecular_auto_crafter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079009"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079009"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079010"
+      x: -8.9d
+      y: -5.8d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079010"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:ghost_matter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079010"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079010"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079011"
+      x: -6.6d
+      y: -7.2d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079011"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:gravity_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079011"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079011"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079012"
+      x: -16d
+      y: 2.9d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000079012"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:primordial_crystal_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079012"
+          type: "random"
+          table_id: 6033022420130386100L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079012"
+          type: "xp"
+          xp: 80
+          team_reward: false
+        }
+        {
+          id: "53B0016000079012"
+          type: "random"
+          table_id: 6032936658239086273L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079013"
+      x: -13.64d
+      y: 2.9d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079013"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:star_marrow_seed"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079013"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079013"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079014"
+      x: -11.4d
+      y: 2.9d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079014"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:star_marrow_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079014"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079014"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079015"
+      x: -8.9d
+      y: 0.74d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079004"
+        "53B0013000079014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079015"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:star_chart_circuit_board"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079015"
+          type: "random"
+          table_id: 6033079902231269010L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079015"
+          type: "xp"
+          xp: 80
+          team_reward: false
+        }
+        {
+          id: "53B0016000079015"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079016"
+      x: -6.36d
+      y: 0.74d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079016"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:star_chart_processor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079016"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079016"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079017"
+      x: -8.9d
+      y: 3.46d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079017"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:star_marrow_crystal_dust"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 64L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079017"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079017"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079018"
+      x: -6.36d
+      y: 3.46d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079018"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:star_marrow_alloy_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079018"
+          type: "random"
+          table_id: 6033079902231269010L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079018"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000079018"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079019"
+      x: -6.36d
+      y: 5.8d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079019"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:simulation_lantern"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079019"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079019"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079020"
+      x: -6.36d
+      y: 8.2d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079020"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:flawless_star_marrow_parent_rock"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079020"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079020"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079021"
+      x: -3.9d
+      y: 5.4d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079021"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:star_signal_storage_cell"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079021"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079021"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079022"
+      x: -1.4d
+      y: 5.4d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079022"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:star_sea_calculation_mainframe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079022"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079022"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079023"
+      x: -1.4d
+      y: 8.2d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079022"
+      ]
+      icon: {
+        count: 1
+        id: "molecularmanipulator:star_sea_calculation_mainframe"
+      }
+      tasks: [
+        {
+          id: "53B0014000079023"
+          type: "dimension"
+          dimension: "molecularmanipulator:detached_signal_realm"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079023"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079024"
+      x: -3.9d
+      y: 8.2d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079020"
+        "53B0013000079022"
+      ]
+      icon: {
+        count: 1
+        id: "molecularmanipulator:star_marrow_crystal"
+      }
+      tasks: [
+        {
+          id: "53B0014000079024"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079024"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079025"
+      x: -3.9d
+      y: 2.1d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079016"
+        "53B0013000079018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079025"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:star_computation_engine_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079025"
+          type: "random"
+          table_id: 6033025299162160069L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079025"
+          type: "xp"
+          xp: 80
+          team_reward: false
+        }
+        {
+          id: "53B0016000079025"
+          type: "random"
+          table_id: 6032929816574465805L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000079025"
+          type: "item"
+          item: {
+            count: 1
+            id: "ae2:item_p2p_tunnel"
+          }
+          count: 32
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079026"
+      x: -1.4d
+      y: 2.1d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079026"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:reference_star_position_anchor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079026"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079026"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079027"
+      x: 1.1d
+      y: 2.1d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079026"
+      ]
+      icon: {
+        count: 1
+        id: "molecularmanipulator:star_computation_observation_port"
+      }
+      tasks: [
+        {
+          id: "53B0014000079027"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079027"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079028"
+      x: 1.1d
+      y: 4.66d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079028"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:quantum_star_position_anchor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079028"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079028"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079029"
+      x: 3.6d
+      y: 5.8d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000079028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079029"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:terminal_star_position_anchor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079029"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079029"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079030"
+      x: 6.1d
+      y: 4.66d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079029"
+      ]
+      icon: {
+        count: 1
+        id: "molecularmanipulator:terminal_star_position_anchor"
+      }
+      tasks: [
+        {
+          id: "53B0014000079030"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079030"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079031"
+      x: -8.7d
+      y: -2.8d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079031"
+          type: "item"
+          item: {
+            count: 1
+            id: "extendedae:concurrent_processor"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 128L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079031"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079031"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000079031"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079032"
+      x: -6.36d
+      y: -4.6d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079032"
+          type: "item"
+          item: {
+            count: 1
+            id: "advanced_ae:quantum_processor"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 128L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079032"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079032"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079033"
+      x: -6.36d
+      y: -1.5d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079031"
+        "53B0013000079015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079033"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:molecular_center_coil"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 64L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079033"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079033"
+          type: "xp"
+          xp: 80
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079034"
+      x: -3.9d
+      y: -1.5d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000079033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079034"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:molecular_center_controller"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079034"
+          type: "random"
+          table_id: 6032926659374113001L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079034"
+          type: "xp"
+          xp: 80
+          team_reward: false
+        }
+        {
+          id: "53B0016000079034"
+          type: "random"
+          table_id: 6032929816574465805L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000079034"
+          type: "item"
+          item: {
+            count: 1
+            id: "advanced_ae:auto_stock_card"
+          }
+          count: 12
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079035"
+      x: -1.4d
+      y: -1.5d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079035"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:infinite_crafting_storage"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 32L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079035"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079035"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079036"
+      x: 1.1d
+      y: -1.5d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079036"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:infinite_parallel_matrix"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 32L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079036"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079036"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079037"
+      x: -3.9d
+      y: -4.6d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079037"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:computation_crystal_pylon"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 64L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079037"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079037"
+          type: "xp"
+          xp: 80
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079038"
+      x: -1.4d
+      y: -4.6d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079038"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:universal_pattern_matrix"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 32L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079038"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079038"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079039"
+      x: 1.1d
+      y: -4.6d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000079038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079039"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:omni_computation_controller"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079039"
+          type: "random"
+          table_id: 6032926659374113001L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079039"
+          type: "xp"
+          xp: 80
+          team_reward: false
+        }
+        {
+          id: "53B0016000079039"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000079039"
+          type: "item"
+          item: {
+            count: 1
+            id: "advanced_ae:stock_export_bus_part"
+          }
+          count: 8
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079040"
+      x: -1.4d
+      y: -7.2d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079039"
+      ]
+      icon: {
+        count: 1
+        id: "molecularmanipulator:matter_fabrication_controller"
+      }
+      tasks: [
+        {
+          id: "53B0014000079040"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079040"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079041"
+      x: 3.6d
+      y: -3.06d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079036"
+        "53B0013000079039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079041"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:black_hole"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079041"
+          type: "random"
+          table_id: 6032946553200067512L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079041"
+          type: "xp"
+          xp: 80
+          team_reward: false
+        }
+        {
+          id: "53B0016000079041"
+          type: "random"
+          table_id: 6032929816574465805L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000079041"
+          type: "item"
+          item: {
+            count: 1
+            id: "advanced_ae:advanced_io_bus_part"
+          }
+          count: 8
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079042"
+      x: 6.1d
+      y: -4.6d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079042"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:white_hole"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079042"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079042"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079043"
+      x: 6.1d
+      y: -1.5d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079043"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:event_horizon_lens"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 32L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079043"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079043"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079044"
+      x: 8.6d
+      y: -1.5d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079044"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:spacetime_anchor_pillar"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 64L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079044"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079044"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079045"
+      x: 11.1d
+      y: -3.06d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079042"
+        "53B0013000079044"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079045"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:miniature_supernova"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079045"
+          type: "random"
+          table_id: 6032891344772162722L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079045"
+          type: "xp"
+          xp: 80
+          team_reward: false
+        }
+        {
+          id: "53B0016000079045"
+          type: "random"
+          table_id: 6032929816574465805L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000079045"
+          type: "item"
+          item: {
+            count: 1
+            id: "advanced_ae:import_export_bus_part"
+          }
+          count: 12
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079046"
+      x: 11.1d
+      y: -5.6d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079046"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:white_hole_resource_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079046"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079046"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079047"
+      x: 13.64d
+      y: -5.6d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079046"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079047"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:event_horizon_singularity_hub"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079047"
+          type: "random"
+          table_id: 6032946553200067512L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079047"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+        {
+          id: "53B0016000079047"
+          type: "random"
+          table_id: 6032929816574465805L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000079047"
+          type: "item"
+          item: {
+            count: 1
+            id: "advanced_ae:stock_export_bus_part"
+          }
+          count: 16
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079048"
+      x: 13.64d
+      y: -8.14d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079047"
+      ]
+      icon: {
+        count: 1
+        id: "molecularmanipulator:singularity_crystal_tower"
+      }
+      tasks: [
+        {
+          id: "53B0014000079048"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079048"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079049"
+      x: 16.14d
+      y: -5.6d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000079047"
+      ]
+      icon: {
+        count: 1
+        id: "molecularmanipulator:black_hole"
+      }
+      tasks: [
+        {
+          id: "53B0014000079049"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079049"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079050"
+      x: 3.6d
+      y: 2.1d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000079027"
+        "53B0013000079036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079050"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:molecular_manipulator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079050"
+          type: "random"
+          table_id: 6032891344772162722L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079050"
+          type: "xp"
+          xp: 80
+          team_reward: false
+        }
+        {
+          id: "53B0016000079050"
+          type: "random"
+          table_id: 6032929816574465805L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000079050"
+          type: "item"
+          item: {
+            count: 1
+            id: "sophisticatedstorage:stack_upgrade_omega_tier"
+          }
+          count: 3
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000079051"
+      x: 6.1d
+      y: 0.3d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000079050"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079051"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:assembler_matrix_molecular_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079051"
+          type: "random"
+          table_id: 6032937349142641405L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079051"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000079052"
+      x: 9.1d
+      y: 2.1d
+      shape: "octagon"
+      size: 1.5d
+      optional: false
+      dependencies: [
+        "53B0013000079045"
+        "53B0013000079050"
+      ]
+      tasks: [
+        {
+          id: "53B0014000079052"
+          type: "item"
+          item: {
+            count: 1
+            id: "molecularmanipulator:transfinite_compute_nexus"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000079052"
+          type: "random"
+          table_id: 6032957506227812328L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000079052"
+          type: "xp"
+          xp: 250
+          team_reward: false
+        }
+        {
+          id: "53B0016000079052"
+          type: "random"
+          table_id: 6032929816574465805L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000079052"
+          type: "item"
+          item: {
+            count: 1
+            id: "advanced_ae:quantum_storage_component"
+          }
+          count: 64
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

@@ -1,0 +1,124 @@
+{
+  "type": "modular_machinery_reborn:machine_recipe",
+  "machine": "kubejs:resonance_crystallizer",
+  "time": 400,
+  "voidFailure": false,
+  "width": 172,
+  "height": 94,
+  "requirements": [
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:seed_mal_roots"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 6,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "ae2:charged_certus_quartz_crystal"
+        },
+        "count": 4
+      },
+      "position": {
+        "x": 26,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "ars_nouveau:source_gem"
+        },
+        "count": 4
+      },
+      "position": {
+        "x": 46,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "ae2:fluix_crystal"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 6,
+        "y": 28
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "output",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:resonant_crystal"
+        },
+        "count": 4
+      },
+      "position": {
+        "x": 108,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "output",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "integrateddynamics:crystalized_menril_chunk"
+        },
+        "count": 12
+      },
+      "position": {
+        "x": 128,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:energy_per_tick",
+      "mode": "input",
+      "amount": 256,
+      "position": {
+        "x": 6,
+        "y": 54
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:source",
+      "mode": "input",
+      "source": 250,
+      "position": {
+        "x": 44,
+        "y": 54
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:chemical",
+      "mode": "input",
+      "chemical": {
+        "chemical": "mekanism:oxygen"
+      },
+      "amount": 250,
+      "position": {
+        "x": 82,
+        "y": 54
+      }
+    }
+  ]
+}

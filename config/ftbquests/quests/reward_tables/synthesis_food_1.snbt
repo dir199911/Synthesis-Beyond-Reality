@@ -1,0 +1,91 @@
+{
+  id: "53B9C1A2E6D68DA5"
+  order_index: 11
+  icon: { count: 1, id: "farmersdelight:beef_stew" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA03BBC2A31A17"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:rice" }
+      count: 6
+      random_bonus: 6
+      weight: 20.0f
+    }
+    {
+      id: "53BA83AD177DFC0E"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:tomato" }
+      count: 6
+      random_bonus: 6
+      weight: 18.0f
+    }
+    {
+      id: "53BAD49DC80D7E88"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:onion" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BA8C7973F62E5A"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:cabbage" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BA06246F8CA5CD"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:cooked_salmon_slice" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAB61343974DDC"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:beef_stew" }
+      count: 2
+      random_bonus: 2
+      weight: 8.0f
+    }
+    {
+      id: "53BA070BEB830EE9"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:steak_and_potatoes" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BAB3AB25A01D42"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:honey_cookie" }
+      count: 4
+      random_bonus: 4
+      weight: 5.0f
+    }
+    {
+      id: "53BA39176F95C7C7"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:apple_pie" }
+      count: 1
+      random_bonus: 1
+      weight: 3.0f
+    }
+    {
+      id: "53BACD4B462B469E"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:sweet_berry_cheesecake" }
+      count: 1
+      random_bonus: 1
+      weight: 2.0f
+    }
+  ]
+}

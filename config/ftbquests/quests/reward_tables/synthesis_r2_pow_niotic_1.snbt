@@ -1,0 +1,91 @@
+{
+  id: "53BAEACF0CCE7267"
+  order_index: 260
+  icon: { count: 1, id: "powah:crystal_niotic" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BABA9F54F20EF5"
+      type: "item"
+      item: { count: 1, id: "powah:crystal_niotic" }
+      count: 3
+      random_bonus: 3
+      weight: 20.0f
+    }
+    {
+      id: "53BAC2BABA6CAC33"
+      type: "item"
+      item: { count: 1, id: "powah:capacitor_niotic" }
+      count: 2
+      random_bonus: 1
+      weight: 18.0f
+    }
+    {
+      id: "53BA00306830F0DD"
+      type: "item"
+      item: { count: 1, id: "powah:crystal_blazing" }
+      count: 4
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BAE5A299E06EB8"
+      type: "item"
+      item: { count: 1, id: "powah:steel_energized" }
+      count: 8
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA5F186DD35F77"
+      type: "item"
+      item: { count: 1, id: "powah:dielectric_paste" }
+      count: 16
+      random_bonus: 12
+      weight: 10.0f
+    }
+    {
+      id: "53BA3CF6A6419B17"
+      type: "item"
+      item: { count: 1, id: "powah:dry_ice" }
+      count: 4
+      random_bonus: 4
+      weight: 8.0f
+    }
+    {
+      id: "53BAAEFF295E3787"
+      type: "item"
+      item: { count: 1, id: "powah:uraninite" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BAD975896334B1"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 3
+      random_bonus: 3
+      weight: 5.0f
+    }
+    {
+      id: "53BA4E69CFC757DE"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 12
+      random_bonus: 12
+      weight: 3.0f
+    }
+    {
+      id: "53BA229AF7EAB7A2"
+      type: "item"
+      item: { count: 1, id: "powah:dielectric_casing" }
+      count: 2
+      random_bonus: 2
+      weight: 2.0f
+    }
+  ]
+}

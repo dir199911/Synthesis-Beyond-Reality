@@ -1,0 +1,12 @@
+filename = "stateobserver-neoforge-1.21.1-1.6.4.jar"
+name = "StateObserver"
+side = "both"
+
+[download]
+hash = "97223bb9d8099e513b7bc8212b23cfdcce1b4059"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 7357057
+project-id = 701213

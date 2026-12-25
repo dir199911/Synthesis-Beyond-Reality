@@ -1,0 +1,91 @@
+{
+  id: "53B9D236C325C8BA"
+  order_index: 24
+  icon: { count: 1, id: "alltheores:bronze_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA0015A907F789"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BA97EB1EA23BFC"
+      type: "item"
+      item: { count: 1, id: "minecraft:copper_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BA2C5E03D894B9"
+      type: "item"
+      item: { count: 1, id: "alltheores:bronze_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 15.0f
+    }
+    {
+      id: "53BA78DD55D1972B"
+      type: "item"
+      item: { count: 1, id: "alltheores:tin_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 13.0f
+    }
+    {
+      id: "53BA69C2F037F113"
+      type: "item"
+      item: { count: 1, id: "alltheores:lead_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BAAB3D417A8D66"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 6
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BAE8711CAE88FF"
+      type: "item"
+      item: { count: 1, id: "minecraft:slime_ball" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BA0F10744B5F83"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 4
+      random_bonus: 4
+      weight: 5.0f
+    }
+    {
+      id: "53BA8A12ED007899"
+      type: "item"
+      item: { count: 1, id: "minecraft:obsidian" }
+      count: 2
+      random_bonus: 2
+      weight: 3.0f
+    }
+    {
+      id: "53BA52D9C17F4EA3"
+      type: "item"
+      item: { count: 1, id: "minecraft:flint" }
+      count: 6
+      random_bonus: 6
+      weight: 2.0f
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  id: "53B94DB02DC1CCAC"
+  order_index: 134
+  icon: { count: 1, id: "rftoolsbase:dimensionalshard" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA8904E610BB1A"
+      type: "item"
+      item: { count: 1, id: "rftoolsbase:dimensionalshard" }
+      count: 8
+      random_bonus: 8
+      weight: 20.0f
+    }
+    {
+      id: "53BAF71D012701DC"
+      type: "item"
+      item: { count: 1, id: "rftoolsbase:infused_enderpearl" }
+      count: 2
+      random_bonus: 2
+      weight: 18.0f
+    }
+    {
+      id: "53BA3BBF46EC0E59"
+      type: "item"
+      item: { count: 1, id: "rftoolsbase:infused_diamond" }
+      count: 1
+      random_bonus: 2
+      weight: 15.0f
+    }
+    {
+      id: "53BAB3C14F6B48B1"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 6
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA1CB26CD9D72E"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA5DED21E64025"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 6
+      random_bonus: 4
+      weight: 8.0f
+    }
+    {
+      id: "53BAF4C79AD9FB6D"
+      type: "item"
+      item: { count: 1, id: "minecraft:chorus_fruit" }
+      count: 8
+      random_bonus: 8
+      weight: 6.0f
+    }
+    {
+      id: "53BA8DBFFD7B8AE6"
+      type: "item"
+      item: { count: 1, id: "minecraft:end_stone" }
+      count: 12
+      random_bonus: 12
+      weight: 5.0f
+    }
+    {
+      id: "53BAD24DF5E8A3EB"
+      type: "item"
+      item: { count: 1, id: "minecraft:crying_obsidian" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BAECFE7385805F"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 12
+      random_bonus: 8
+      weight: 2.0f
+    }
+  ]
+}

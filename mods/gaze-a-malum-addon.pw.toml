@@ -1,0 +1,12 @@
+filename = "gaze-1.1.7.1.jar"
+name = "Gaze - A Malum Addon"
+side = "both"
+
+[download]
+hash = "a8cb3190bde157f78160ce65c202ce2d47fb2041"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 7261638
+project-id = 1273454

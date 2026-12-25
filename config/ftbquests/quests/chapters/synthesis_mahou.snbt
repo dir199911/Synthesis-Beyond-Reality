@@ -1,0 +1,1894 @@
+{
+  id: "53B0012000000039"
+  filename: "synthesis_mahou"
+  group: "53B0011000000004"
+  order_index: 11
+  icon: {
+    count: 1
+    id: "mahoutsukai:guidebook"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_mahou.png"
+      x: 0.109d
+      y: -0.358d
+      width: 33.3d
+      height: 24d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_mahou.png"
+      x: 0.109d
+      y: -8.419d
+      width: 29.989d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_mahou_1.png"
+      x: 9.35d
+      y: -4.655d
+      width: 2.596d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000038001"
+      x: -11.65d
+      y: 1.945d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000038001"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:guidebook"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038001"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038001"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038002"
+      x: -9.9d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038002"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:dagger"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038002"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038002"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038003"
+      x: -8.15d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038003"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:spell_cloth"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038003"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038003"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000038003"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000038004"
+      x: -9.025d
+      y: 1.945d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038004"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:hammer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038004"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038004"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038005"
+      x: -7.275d
+      y: 1.945d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038005"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:powdered_iron"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038005"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038005"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038006"
+      x: -5.525d
+      y: 1.945d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038006"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:mortar"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038006"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038006"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038007"
+      x: -3.775d
+      y: 1.945d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038007"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:pestle"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038007"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038007"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038008"
+      x: -1.15d
+      y: 1.945d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038008"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:mortar_and_pestle"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038008"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038008"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038009"
+      x: -1.15d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038009"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:powdered_diamond"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038009"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038009"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038010"
+      x: -1.15d
+      y: -2.18d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038010"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:powdered_emerald"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038010"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038010"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038011"
+      x: -1.15d
+      y: -3.83d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038011"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:mana_circuit_magitech"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038011"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038011"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038012"
+      x: -1.15d
+      y: -5.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038011"
+      ]
+      icon: {
+        count: 1
+        id: "mahoutsukai:mana_circuit_magitech"
+      }
+      tasks: [
+        {
+          id: "53B0014000038012"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "mahoutsukai:mana_circuit_magitech"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038012"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038012"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038013"
+      x: -2.9d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038013"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:attuner"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038013"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038013"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038014"
+      x: -4.65d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038014"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:attuned_diamond"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038014"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038014"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038015"
+      x: -6.4d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038015"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:attuned_emerald"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038015"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038015"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038016"
+      x: 1.475d
+      y: 1.945d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038016"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:powdered_gold"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038016"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038016"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038017"
+      x: 4.1d
+      y: 1.945d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038017"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:mystic_code"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038017"
+          type: "random"
+          table_id: 6033053955681395305L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038017"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000038017"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000038018"
+      x: 7.163d
+      y: 1.945d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038018"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_strengthening"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038018"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038018"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038019"
+      x: 8.913d
+      y: 1.945d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000038018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038019"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_ascension"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038019"
+          type: "random"
+          table_id: 6033053955681395305L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038019"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+        {
+          id: "53B0016000038019"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000038020"
+      x: -2.9d
+      y: 4.42d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038020"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:powdered_quartz"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038020"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038020"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038021"
+      x: -4.65d
+      y: 4.42d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038021"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:powdered_ender"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038021"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038021"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038022"
+      x: -6.4d
+      y: 4.42d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038022"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:powdered_eye"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038022"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038022"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038023"
+      x: 2.35d
+      y: -0.53d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038023"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_boundary_alarm"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038023"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038023"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038024"
+      x: 2.35d
+      y: -2.18d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038024"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_boundary_tangible"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038024"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038024"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038025"
+      x: 4.538d
+      y: -0.942d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038025"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_rho_aias"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038025"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038025"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038026"
+      x: 4.538d
+      y: -2.592d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038026"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_protective_displacement"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038026"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038026"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038027"
+      x: 6.288d
+      y: -2.592d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038027"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_projectile_displacement"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038027"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038027"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038028"
+      x: 8.038d
+      y: -2.592d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038028"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_selective_displacement"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038028"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038028"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038029"
+      x: 6.725d
+      y: 0.295d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038029"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_summon_familiar"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038029"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038029"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038030"
+      x: 8.475d
+      y: 0.295d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038030"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_recall_familiar"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038030"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038030"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038031"
+      x: 10.225d
+      y: 0.295d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038031"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_swap_familiar"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038031"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038031"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038032"
+      x: 11.975d
+      y: 0.295d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038032"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_familiars_garden"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038032"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038032"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038033"
+      x: 6.725d
+      y: 4.008d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038033"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_fay_sight"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038033"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038033"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038034"
+      x: 8.475d
+      y: 4.008d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038034"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:fae_essence"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038034"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038034"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038035"
+      x: 10.225d
+      y: 4.008d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038035"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:faecake"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038035"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038035"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038036"
+      x: 10.225d
+      y: 5.658d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038036"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:mana_circuit"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038036"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038036"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038037"
+      x: 11.975d
+      y: 5.658d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038037"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:mystic_code_first_sorcery"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038037"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038037"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038038"
+      x: 4.1d
+      y: 4.833d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038038"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_butterfly_effect"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038038"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038038"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038039"
+      x: 4.1d
+      y: 6.483d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038038"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000038039"
+          type: "advancement"
+          advancement: "mahoutsukai:butterfly_effect"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038039"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038039"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038040"
+      x: 1.912d
+      y: 4.42d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038040"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_projection"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038040"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038040"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038041"
+      x: 1.912d
+      y: 6.07d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038041"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_proximity_projection"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038041"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038041"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038042"
+      x: 0.162d
+      y: 7.72d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038042"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_treasury_projection"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038042"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038042"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038043"
+      x: -1.588d
+      y: 7.72d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038042"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038043"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:treasury_projection_gauntlet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038043"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038043"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038044"
+      x: 1.037d
+      y: 0.46d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038044"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_gandr"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038044"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038044"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038045"
+      x: 1.037d
+      y: -1.19d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038044"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038045"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_spatial_disorientation"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038045"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038045"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038046"
+      x: 1.037d
+      y: -2.84d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038046"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:spatial_disorientation_staff"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038046"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038046"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038047"
+      x: 5.85d
+      y: 5.245d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038047"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_insight"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038047"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038047"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000038048"
+      x: 5.85d
+      y: 6.895d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000038047"
+      ]
+      tasks: [
+        {
+          id: "53B0014000038048"
+          type: "item"
+          item: {
+            count: 1
+            id: "mahoutsukai:scroll_reversion_eyes"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000038048"
+          type: "random"
+          table_id: 6032931347647411825L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000038048"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

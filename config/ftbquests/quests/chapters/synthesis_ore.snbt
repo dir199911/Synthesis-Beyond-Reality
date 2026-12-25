@@ -1,0 +1,1416 @@
+{
+  id: "53B0012000000007"
+  filename: "synthesis_ore"
+  group: "53B0011000000001"
+  order_index: 6
+  icon: {
+    count: 1
+    id: "kubejs:bronze_manifold"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_ore.png"
+      x: 0.111d
+      y: -0.457d
+      width: 26.982d
+      height: 21.95d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_ore.png"
+      x: 0.111d
+      y: -7.639d
+      width: 24.192d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000006001"
+      x: -7.738d
+      y: 0.143d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000006001"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:raw_materials/copper)"
+            }
+          }
+          consume_items: false
+          count: 9L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006001"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006001"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006002"
+      x: -5.988d
+      y: 0.143d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000006001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006002"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/copper)"
+            }
+          }
+          consume_items: false
+          count: 18L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006002"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006002"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006003"
+      x: -4.238d
+      y: 0.143d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000006002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006003"
+          type: "item"
+          item: {
+            count: 1
+            id: "alltheores:copper_ore_hammer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006003"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006003"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006004"
+      x: -2.488d
+      y: -1.507d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000006003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006004"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:dusts/iron)"
+            }
+          }
+          consume_items: false
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006004"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006004"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006005"
+      x: -0.738d
+      y: -1.507d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000006004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006005"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:iron_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006005"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006005"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006006"
+      x: 1.012d
+      y: -1.507d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000006005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006006"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/iron)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006006"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006006"
+          type: "xp"
+          xp: 25
+          team_reward: false
+        }
+        {
+          id: "53B0016000006006"
+          type: "random"
+          table_id: 6033124932641608297L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000006007"
+      x: 2.762d
+      y: -1.507d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000006006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006007"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/copper)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006007"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006007"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006008"
+      x: 4.512d
+      y: -1.507d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000006007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006008"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:wires/copper)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006008"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006008"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006009"
+      x: 6.262d
+      y: 0.143d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000006008"
+        "53B0013000006014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006009"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:bronze_manifold"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006009"
+          type: "random"
+          table_id: 6033053282879636161L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006009"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+        {
+          id: "53B0016000006009"
+          type: "random"
+          table_id: 6033124932641608297L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000006010"
+      x: 8.012d
+      y: 0.143d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000006009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006010"
+          type: "item"
+          item: {
+            count: 1
+            id: "pipez:fluid_pipe"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 16L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006010"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006010"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006011"
+      x: -2.488d
+      y: 1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000006003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006011"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:raw_materials/tin)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006011"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006011"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006012"
+      x: -0.738d
+      y: 1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000006011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006012"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/tin)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006012"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006012"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006013"
+      x: 1.012d
+      y: 1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000006012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006013"
+          type: "item"
+          item: {
+            count: 1
+            id: "immersiveengineering:alloybrick"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006013"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006013"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006014"
+      x: 2.762d
+      y: 1.793d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000006013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006014"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/bronze)"
+            }
+          }
+          consume_items: false
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006014"
+          type: "random"
+          table_id: 6033053282879636161L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006014"
+          type: "xp"
+          xp: 25
+          team_reward: false
+        }
+        {
+          id: "53B0016000006014"
+          type: "random"
+          table_id: 6033124932641608297L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000006015"
+      x: 4.512d
+      y: 1.793d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006015"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/bronze)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006015"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006015"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006016"
+      x: 6.262d
+      y: 1.793d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006016"
+          type: "item"
+          item: {
+            count: 1
+            id: "alltheores:bronze_ore_hammer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006016"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006016"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006017"
+      x: -4.238d
+      y: 3.443d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006017"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:raw_materials/nickel)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006017"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006017"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006018"
+      x: -2.488d
+      y: 3.443d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006018"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/nickel)"
+            }
+          }
+          consume_items: false
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006018"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006018"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006019"
+      x: -0.738d
+      y: 3.443d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006019"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/constantan)"
+            }
+          }
+          consume_items: false
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006019"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006019"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006020"
+      x: 1.012d
+      y: 3.443d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006020"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/invar)"
+            }
+          }
+          consume_items: false
+          count: 3L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006020"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006020"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006021"
+      x: 2.762d
+      y: 3.443d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006021"
+          type: "item"
+          item: {
+            count: 1
+            id: "alltheores:invar_ore_hammer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006021"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006021"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006022"
+      x: -0.738d
+      y: 5.092d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006022"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:raw_materials/silver)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006022"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006022"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006023"
+      x: 1.012d
+      y: 5.092d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006023"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/silver)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006023"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006023"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006024"
+      x: 2.762d
+      y: 5.092d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006024"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/electrum)"
+            }
+          }
+          consume_items: false
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006024"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006024"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006025"
+      x: -5.988d
+      y: -1.507d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006025"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:raw_materials/aluminum)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006025"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006025"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006026"
+      x: -5.988d
+      y: -3.157d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006026"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/aluminum)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006026"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006026"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006027"
+      x: -4.238d
+      y: -4.807d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006027"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:raw_materials/lead)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006027"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006027"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006028"
+      x: -2.488d
+      y: -4.807d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006028"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/lead)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006028"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006028"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006029"
+      x: -0.738d
+      y: -4.807d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006029"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:raw_materials/osmium)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006029"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006029"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006030"
+      x: 1.012d
+      y: -4.807d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006030"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/osmium)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006030"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006030"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006031"
+      x: 2.762d
+      y: -4.807d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006031"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:raw_materials/uranium)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006031"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006031"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006032"
+      x: -5.988d
+      y: 3.443d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000006032"
+          type: "item"
+          item: {
+            count: 1
+            id: "immersiveengineering:blastbrick"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 27L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006032"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006032"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006033"
+      x: -5.988d
+      y: 5.092d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006033"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/steel)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006033"
+          type: "random"
+          table_id: 6033067254744878630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006033"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000006034"
+      x: -5.988d
+      y: 6.743d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000006033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000006034"
+          type: "item"
+          item: {
+            count: 1
+            id: "immersiveengineering:slag"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000006034"
+          type: "random"
+          table_id: 6033053282879636161L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000006034"
+          type: "xp"
+          xp: 25
+          team_reward: false
+        }
+        {
+          id: "53B0016000006034"
+          type: "random"
+          table_id: 6033124932641608297L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

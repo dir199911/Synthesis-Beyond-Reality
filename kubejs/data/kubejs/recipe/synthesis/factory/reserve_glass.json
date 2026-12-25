@@ -1,0 +1,108 @@
+{
+  "type": "modular_machinery_reborn:machine_recipe",
+  "machine": "kubejs:matter_replicator",
+  "time": 200,
+  "voidFailure": false,
+  "width": 172,
+  "height": 74,
+  "requirements": [
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:pillar_stone"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 6,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "minecraft:glass"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 26,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "output",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:pillar_stone"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 108,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "output",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "minecraft:glass"
+        },
+        "count": 64
+      },
+      "position": {
+        "x": 128,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:energy_per_tick",
+      "mode": "input",
+      "amount": 4096,
+      "position": {
+        "x": 6,
+        "y": 34
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:source",
+      "mode": "input",
+      "source": 500,
+      "position": {
+        "x": 44,
+        "y": 34
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:chemical",
+      "mode": "input",
+      "chemical": {
+        "chemical": "mekanism:oxygen"
+      },
+      "amount": 250,
+      "position": {
+        "x": 82,
+        "y": 34
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:fluid",
+      "mode": "input",
+      "fluid": {
+        "fluid": "minecraft:water",
+        "amount": 1000
+      },
+      "position": {
+        "x": 120,
+        "y": 34
+      }
+    }
+  ]
+}

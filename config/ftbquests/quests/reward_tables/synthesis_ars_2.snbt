@@ -1,0 +1,91 @@
+{
+  id: "53B9BAA590C41114"
+  order_index: 31
+  icon: { count: 1, id: "ars_nouveau:source_gem" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA5267BEE5B634"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:source_gem" }
+      count: 6
+      random_bonus: 6
+      weight: 14.0f
+    }
+    {
+      id: "53BAA13737019223"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:magebloom_fiber" }
+      count: 6
+      random_bonus: 6
+      weight: 14.0f
+    }
+    {
+      id: "53BAC2D11634C7A2"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:blue_archwood_log" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BAC896E99749F0"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:red_archwood_log" }
+      count: 6
+      random_bonus: 6
+      weight: 12.0f
+    }
+    {
+      id: "53BA4A79C35460DC"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:green_archwood_log" }
+      count: 6
+      random_bonus: 6
+      weight: 11.0f
+    }
+    {
+      id: "53BA98F1C7736291"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:purple_archwood_log" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BACC5421E2D5B2"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:abjuration_essence" }
+      count: 2
+      random_bonus: 2
+      weight: 9.0f
+    }
+    {
+      id: "53BAE40941612E2B"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:conjuration_essence" }
+      count: 2
+      random_bonus: 2
+      weight: 7.0f
+    }
+    {
+      id: "53BA4C35F8E52751"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:manipulation_essence" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BAC898433790A7"
+      type: "item"
+      item: { count: 1, id: "ars_nouveau:blank_parchment" }
+      count: 4
+      random_bonus: 4
+      weight: 4.0f
+    }
+  ]
+}

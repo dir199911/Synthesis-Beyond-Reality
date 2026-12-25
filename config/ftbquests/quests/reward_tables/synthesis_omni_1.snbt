@@ -1,0 +1,91 @@
+{
+  id: "53B94C8E1FD57AFD"
+  order_index: 221
+  icon: { count: 1, id: "extendedae:entro_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA97491E70C1DF"
+      type: "item"
+      item: { count: 1, id: "extendedae:entro_crystal" }
+      count: 8
+      random_bonus: 6
+      weight: 20.0f
+    }
+    {
+      id: "53BA8C1D2112ACBE"
+      type: "item"
+      item: { count: 1, id: "extendedae:entro_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BA614C565E6B21"
+      type: "item"
+      item: { count: 1, id: "advanced_ae:quantum_infused_dust" }
+      count: 8
+      random_bonus: 8
+      weight: 15.0f
+    }
+    {
+      id: "53BA30C36015E6B0"
+      type: "item"
+      item: { count: 1, id: "advanced_ae:quantum_alloy_plate" }
+      count: 2
+      random_bonus: 2
+      weight: 13.0f
+    }
+    {
+      id: "53BA85D082E37384"
+      type: "item"
+      item: { count: 1, id: "megacells:sky_steel_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BAFF2888FF9159"
+      type: "item"
+      item: { count: 1, id: "ae2:engineering_processor" }
+      count: 8
+      random_bonus: 8
+      weight: 8.0f
+    }
+    {
+      id: "53BA4BAA13276828"
+      type: "item"
+      item: { count: 1, id: "ae2:calculation_processor" }
+      count: 8
+      random_bonus: 8
+      weight: 6.0f
+    }
+    {
+      id: "53BADB160188DEBF"
+      type: "item"
+      item: { count: 1, id: "ae2:logic_processor" }
+      count: 8
+      random_bonus: 8
+      weight: 5.0f
+    }
+    {
+      id: "53BAB98ACD0229F1"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_smart_dense_cable" }
+      count: 8
+      random_bonus: 8
+      weight: 3.0f
+    }
+    {
+      id: "53BAE5554D55C9F5"
+      type: "item"
+      item: { count: 1, id: "ae2:blank_pattern" }
+      count: 12
+      random_bonus: 12
+      weight: 2.0f
+    }
+  ]
+}

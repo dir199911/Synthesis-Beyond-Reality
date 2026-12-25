@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CVC",
+    "ADA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:paper"
+    },
+    "B": {
+      "item": "eternal_starlight:blue_starlight_crystal_shard"
+    },
+    "D": {
+      "item": "eternal_starlight:red_starlight_crystal_shard"
+    },
+    "V": {
+      "item": "kubejs:route_beacon"
+    },
+    "C": {
+      "item": "kubejs:resonant_crystal"
+    }
+  },
+  "result": {
+    "id": "kubejs:star_chart",
+    "count": 1
+  }
+}

@@ -1,0 +1,3065 @@
+{
+  id: "53B0012000000034"
+  filename: "synthesis_iron"
+  group: "53B0011000000004"
+  order_index: 6
+  icon: {
+    count: 1
+    id: "irons_spellbooks:arcane_anvil"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_iron.png"
+      x: 0d
+      y: -0.313d
+      width: 40.838d
+      height: 25.925d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_iron.png"
+      x: 0d
+      y: -9.199d
+      width: 36.771d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_iron_1.png"
+      x: -11.594d
+      y: 8.603d
+      width: 2.596d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_iron_2.png"
+      x: 9.406d
+      y: 8.508d
+      width: 3.971d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000033001"
+      x: -1.094d
+      y: 0.753d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000033001"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:scroll"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033001"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033001"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033002"
+      x: -3.719d
+      y: 0.753d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033002"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:copper_spell_book"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033002"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033002"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000033002"
+          type: "random"
+          table_id: 6033002886943513656L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000033003"
+      x: -5.469d
+      y: 0.753d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033003"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:inscription_table"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033003"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033003"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033004"
+      x: -7.219d
+      y: 0.753d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033003"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000033004"
+          type: "advancement"
+          advancement: "irons_spellbooks:irons_spellbooks/spell_book_equip"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033004"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033004"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033005"
+      x: -1.094d
+      y: 3.64d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033005"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:arcane_essence"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033005"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033005"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+        {
+          id: "53B001A000033005"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:arcane_essence"
+          }
+          count: 12
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000033006"
+      x: -3.719d
+      y: 5.29d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033006"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:magic_cloth"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033006"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033006"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033007"
+      x: -5.469d
+      y: 5.29d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033007"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:arcane_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033007"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033007"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+        {
+          id: "53B001A000033007"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:arcane_ingot"
+          }
+          count: 4
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000033008"
+      x: -7.219d
+      y: 5.29d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033008"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:arcane_anvil"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033008"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033008"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033009"
+      x: 1.531d
+      y: 0.753d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033009"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:common_ink"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033009"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033009"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033010"
+      x: 4.156d
+      y: 0.753d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033010"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:crying_obsidian"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033010"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033010"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033011"
+      x: 8.094d
+      y: 0.753d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033011"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:scroll_forge"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033011"
+          type: "random"
+          table_id: 6033031336022726415L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033011"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000033011"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000033012"
+      x: 1.531d
+      y: -1.31d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033012"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:alchemist_cauldron"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033012"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033012"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033013"
+      x: 1.531d
+      y: -2.96d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033013"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:uncommon_ink"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033013"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033013"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033014"
+      x: 1.531d
+      y: -4.61d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033014"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:rare_ink"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033014"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033014"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033015"
+      x: 1.531d
+      y: -6.26d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033015"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:epic_ink"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033015"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033015"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033016"
+      x: 3.281d
+      y: -6.26d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000033015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033016"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:legendary_ink"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033016"
+          type: "random"
+          table_id: 6033031336022726415L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033016"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000033016"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000033017"
+      x: -9.844d
+      y: 0.753d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033017"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:iron_spell_book"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033017"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033017"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033018"
+      x: -11.594d
+      y: 0.753d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033018"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:gold_spell_book"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033018"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033018"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033019"
+      x: -13.344d
+      y: 0.753d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033019"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:diamond_spell_book"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033019"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033019"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033020"
+      x: -15.094d
+      y: 0.753d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033020"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:netherite_spell_book"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033020"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033020"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033021"
+      x: -5.469d
+      y: 6.94d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033021"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:hogskin"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033021"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033021"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033022"
+      x: -5.469d
+      y: 8.59d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033022"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:lesser_spell_slot_upgrade"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033022"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033022"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033023"
+      x: -9.844d
+      y: 5.29d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033023"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:blank_rune"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033023"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033023"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033024"
+      x: -11.594d
+      y: 5.29d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033024"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:arcane_rune"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033024"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033024"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033025"
+      x: -13.344d
+      y: 5.29d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033025"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:upgrade_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033025"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033025"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033026"
+      x: -15.094d
+      y: 5.29d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033026"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:mana_upgrade_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033026"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033026"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033027"
+      x: -11.594d
+      y: 3.64d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033027"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:cooldown_rune"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033027"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033027"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033028"
+      x: -13.344d
+      y: 3.64d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033028"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:cooldown_upgrade_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033028"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033028"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033029"
+      x: -11.594d
+      y: 6.94d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033029"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:protection_rune"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033029"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033029"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033030"
+      x: -13.344d
+      y: 6.94d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033030"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:protection_upgrade_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033030"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033030"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033031"
+      x: -3.719d
+      y: 7.353d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033031"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:wizard_helmet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033031"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033031"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033032"
+      x: 8.094d
+      y: -2.135d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033032"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:fire_rune"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033032"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033032"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033033"
+      x: 8.094d
+      y: -3.785d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033033"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:fire_upgrade_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033033"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033033"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033034"
+      x: 8.094d
+      y: -5.435d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033034"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:pyromancer_helmet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033034"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033034"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033035"
+      x: 10.719d
+      y: -1.722d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033035"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:ice_rune"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033035"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033035"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033036"
+      x: 12.469d
+      y: -3.372d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033036"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:ice_upgrade_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033036"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033036"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033037"
+      x: 14.219d
+      y: -3.372d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033037"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:cryomancer_helmet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033037"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033037"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033038"
+      x: 11.594d
+      y: 0.34d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033038"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:lightning_rune"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033038"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033038"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033039"
+      x: 13.344d
+      y: 0.34d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033039"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:lightning_upgrade_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033039"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033039"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033040"
+      x: 15.094d
+      y: 0.34d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033040"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:electromancer_helmet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033040"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033040"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033041"
+      x: 11.156d
+      y: 2.403d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033041"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:holy_rune"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033041"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033041"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033042"
+      x: 12.906d
+      y: 2.403d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033042"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:holy_upgrade_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033042"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033042"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033043"
+      x: 9.844d
+      y: 3.64d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033043"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:nature_rune"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033043"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033043"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033044"
+      x: 9.844d
+      y: 5.29d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033044"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:nature_upgrade_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033044"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033044"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033045"
+      x: 7.656d
+      y: 3.64d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033045"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:ender_rune"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033045"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033045"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033046"
+      x: 7.656d
+      y: 5.29d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033046"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:ender_upgrade_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033046"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033046"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033047"
+      x: 5.031d
+      y: 2.98d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033047"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:blood_rune"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033047"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033047"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033048"
+      x: 5.031d
+      y: 4.63d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033047"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033048"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:blood_upgrade_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033048"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033048"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033049"
+      x: 5.031d
+      y: -0.98d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033049"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:evocation_rune"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033049"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033049"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033050"
+      x: 5.031d
+      y: -2.63d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033049"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033050"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:evocation_upgrade_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033050"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033050"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033051"
+      x: 1.531d
+      y: 4.053d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033051"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:mithril_scrap"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033051"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033051"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033052"
+      x: 1.531d
+      y: 5.703d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033051"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033052"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:mana_ring"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033052"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033052"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033053"
+      x: 3.281d
+      y: 4.053d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033051"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033053"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:cooldown_ring"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033053"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033053"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033054"
+      x: 1.531d
+      y: 2.403d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033051"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033054"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:cast_time_ring"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033054"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033054"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033055"
+      x: -1.094d
+      y: 5.703d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033055"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:wayward_compass"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033055"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033055"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033056"
+      x: -1.094d
+      y: 7.353d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033055"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000033056"
+          type: "advancement"
+          advancement: "irons_spellbooks:irons_spellbooks/enter_catacombs"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033056"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033056"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033057"
+      x: 0.656d
+      y: 7.353d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033056"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033057"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:decrepit_key"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033057"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033057"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033058"
+      x: 2.406d
+      y: 7.353d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033057"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033058"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:dead_king_phylactery_shard"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033058"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033058"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033059"
+      x: 4.156d
+      y: 7.353d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033058"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033059"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:dead_king_phylactery"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033059"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033059"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033060"
+      x: -8.969d
+      y: -0.897d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033004"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000033060"
+          type: "advancement"
+          advancement: "irons_spellbooks:irons_spellbooks/spell_book_rotten"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033060"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033060"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033061"
+      x: -7.219d
+      y: -1.722d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033004"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000033061"
+          type: "advancement"
+          advancement: "irons_spellbooks:irons_spellbooks/spell_book_villager"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033061"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033061"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033062"
+      x: -5.469d
+      y: -0.897d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033004"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000033062"
+          type: "advancement"
+          advancement: "irons_spellbooks:irons_spellbooks/spell_book_evoker"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033062"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033062"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033063"
+      x: 6.344d
+      y: -4.115d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033032"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000033063"
+          type: "advancement"
+          advancement: "irons_spellbooks:irons_spellbooks/spell_book_blaze"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033063"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033063"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033064"
+      x: 10.719d
+      y: -3.785d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033035"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000033064"
+          type: "advancement"
+          advancement: "irons_spellbooks:irons_spellbooks/spell_book_frostbranded"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033064"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033064"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033065"
+      x: 11.594d
+      y: 5.29d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033043"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000033065"
+          type: "advancement"
+          advancement: "irons_spellbooks:irons_spellbooks/spell_book_druidic"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033065"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033065"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033066"
+      x: 3.281d
+      y: 5.703d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033047"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000033066"
+          type: "advancement"
+          advancement: "irons_spellbooks:irons_spellbooks/spell_book_blood"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033066"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033066"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033067"
+      x: -8.969d
+      y: 2.403d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033004"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000033067"
+          type: "advancement"
+          advancement: "irons_spellbooks:irons_spellbooks/spell_book_dragon"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033067"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033067"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033068"
+      x: -7.219d
+      y: 3.228d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033007"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000033068"
+          type: "advancement"
+          advancement: "irons_spellbooks:irons_spellbooks/staff_artificer"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033068"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033068"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033069"
+      x: 12.469d
+      y: -1.722d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033069"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:ice_staff"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033069"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033069"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033070"
+      x: 13.781d
+      y: -0.897d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033070"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:lightning_rod"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033070"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033070"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033071"
+      x: 9.844d
+      y: -5.435d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033071"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:pyrium_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033071"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033071"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033072"
+      x: 11.594d
+      y: -5.435d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033071"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033072"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:pyrium_staff"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033072"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033072"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033073"
+      x: 3.369d
+      y: 2.403d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033047"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033073"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:blood_staff"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033073"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033073"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033074"
+      x: -0.219d
+      y: -2.96d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033074"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:invisibility_elixir"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033074"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033074"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033075"
+      x: -1.969d
+      y: -2.96d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033074"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033075"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:oakskin_elixir"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033075"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033075"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033076"
+      x: -3.719d
+      y: -2.96d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033075"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033076"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:evasion_elixir"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033076"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033076"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033077"
+      x: -3.281d
+      y: 3.228d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033077"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:ancient_knowledge_fragment"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033077"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033077"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000033078"
+      x: -5.031d
+      y: 3.228d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000033077"
+      ]
+      tasks: [
+        {
+          id: "53B0014000033078"
+          type: "item"
+          item: {
+            count: 1
+            id: "irons_spellbooks:eldritch_manuscript"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000033078"
+          type: "random"
+          table_id: 6032857670325978835L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000033078"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

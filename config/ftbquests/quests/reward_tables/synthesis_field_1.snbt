@@ -1,0 +1,91 @@
+{
+  id: "53B982906AC5D0BD"
+  order_index: 106
+  icon: { count: 1, id: "minecraft:ender_pearl" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAAB7B384272BC"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 20.0f
+    }
+    {
+      id: "53BAC3AA82AE9C97"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 18.0f
+    }
+    {
+      id: "53BAA1472A3BC579"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BA6D6B7C841A05"
+      type: "item"
+      item: { count: 1, id: "minecraft:glowstone_dust" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA0712879FE601"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA1EB1DFE90B85"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 1
+      random_bonus: 2
+      weight: 8.0f
+    }
+    {
+      id: "53BA4825B5BFDF2F"
+      type: "item"
+      item: { count: 1, id: "minecraft:slime_ball" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BAA5ED92B69E77"
+      type: "item"
+      item: { count: 1, id: "minecraft:obsidian" }
+      count: 2
+      random_bonus: 2
+      weight: 5.0f
+    }
+    {
+      id: "53BA820A3D8A3246"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 3
+      random_bonus: 3
+      weight: 3.0f
+    }
+    {
+      id: "53BA973CC1E909B6"
+      type: "item"
+      item: { count: 1, id: "minecraft:book" }
+      count: 2
+      random_bonus: 2
+      weight: 2.0f
+    }
+  ]
+}

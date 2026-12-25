@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "QDQ",
+    "ERE"
+  ],
+  "key": {
+    "A": {
+      "item": "allthemodium:allthemodium_ingot"
+    },
+    "B": {
+      "item": "allthemodium:vibranium_ingot"
+    },
+    "C": {
+      "item": "allthemodium:unobtainium_ingot"
+    },
+    "Q": {
+      "item": "ae2:quartz_glass"
+    },
+    "D": {
+      "item": "ae2:cell_component_64k"
+    },
+    "E": {
+      "item": "mekanism_extras:alloy_radiance"
+    },
+    "R": {
+      "item": "kubejs:quantum_frame"
+    }
+  },
+  "result": {
+    "id": "kubejs:sample_library",
+    "count": 1
+  }
+}

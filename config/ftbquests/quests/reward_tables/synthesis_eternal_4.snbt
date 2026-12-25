@@ -1,0 +1,91 @@
+{
+  id: "53B9D198CA9C4CA5"
+  order_index: 192
+  icon: { count: 1, id: "minecraft:ender_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 4
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAC9F4BBE1FCFC"
+      type: "item"
+      item: { count: 1, id: "avaritia:star_fuel" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA6465E4E0FA8D"
+      type: "item"
+      item: { count: 1, id: "avaritia:compressed_chest" }
+      count: 3
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA50914E2BAFE7"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA6F15A541D667"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA8E9E7BCF12F0"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_tank" }
+      count: 3
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA54ABC965169D"
+      type: "item"
+      item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+      count: 5
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BAF6C3F4078CA1"
+      type: "item"
+      item: { count: 1, id: "avaritia:star_fuel_block" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BAF804FF40DF19"
+      type: "item"
+      item: { count: 1, id: "avaritia:crystal_sword" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BAAF362B1BD794"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_omega_tier" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BA1AEA74D0EFBE"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_omega_tier" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+  ]
+}

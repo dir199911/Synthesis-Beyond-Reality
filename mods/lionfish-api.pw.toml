@@ -1,0 +1,12 @@
+filename = "lionfishapi-3.1.jar"
+name = "Lionfish API"
+side = "both"
+
+[download]
+hash = "353ca00ed118eb67cf11085abbbd699884722326"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8345326
+project-id = 1001614

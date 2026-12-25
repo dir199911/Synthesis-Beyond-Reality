@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "PCP",
+    " T "
+  ],
+  "key": {
+    "T": {
+      "item": "mekanism:alloy_infused"
+    },
+    "P": {
+      "item": "mekanism:basic_pressurized_tube"
+    },
+    "C": {
+      "item": "modular_machinery_reborn:casing_plain"
+    }
+  },
+  "result": {
+    "id": "modular_machinery_reborn_mekanism:chemicalinputhatch_small",
+    "count": 1
+  }
+}

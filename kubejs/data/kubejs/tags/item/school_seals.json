@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "kubejs:seal_occ",
+    "kubejs:seal_mal",
+    "kubejs:seal_the",
+    "kubejs:seal_spec",
+    "kubejs:seal_nature",
+    "kubejs:seal_roots"
+  ]
+}

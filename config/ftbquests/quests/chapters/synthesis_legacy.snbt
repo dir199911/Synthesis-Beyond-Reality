@@ -1,0 +1,1358 @@
+{
+  id: "53B0012000000053"
+  filename: "synthesis_legacy"
+  group: "53B0011000000006"
+  order_index: 2
+  icon: {
+    count: 1
+    id: "enigmaticlegacyplus:the_acknowledgment"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_legacy.png"
+      x: 0.137d
+      y: -0.398d
+      width: 22.041d
+      height: 23.899d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_legacy.png"
+      x: 0.137d
+      y: -8.416d
+      width: 19.261d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000052001"
+      x: -5.113d
+      y: -0.613d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000052001"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:the_acknowledgment"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052001"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052001"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052002"
+      x: -3.363d
+      y: -0.613d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000052001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052002"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:iron_ring"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052002"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052003"
+      x: -1.613d
+      y: -0.613d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000052002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052003"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:magnet_ring"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052003"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052003"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052004"
+      x: 0.137d
+      y: -0.613d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000052003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052004"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:blank_scroll"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052004"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052005"
+      x: 1.887d
+      y: -0.613d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000052004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052005"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:xp_scroll"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052005"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052005"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052006"
+      x: 3.637d
+      y: -0.613d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000052005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052006"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(curios:spellstone)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052006"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052006"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052007"
+      x: 5.387d
+      y: -0.613d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000052006"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:map"
+      }
+      tasks: [
+        {
+          id: "53B0014000052007"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052007"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000052008"
+      x: -5.113d
+      y: 1.037d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052008"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:cursed_ring"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052008"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052008"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052009"
+      x: -5.113d
+      y: 2.687d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052008"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:map"
+      }
+      tasks: [
+        {
+          id: "53B0014000052009"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052009"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000052010"
+      x: -3.363d
+      y: -2.262d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052010"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:golden_ring"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052010"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052010"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052011"
+      x: -3.363d
+      y: -3.912d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052011"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:quartz_ring"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052011"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052011"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052012"
+      x: -3.363d
+      y: -5.562d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000052011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052012"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:miner_ring"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052012"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052012"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052013"
+      x: -1.613d
+      y: 1.037d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052013"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:dislocation_ring"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052013"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052013"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052014"
+      x: -1.613d
+      y: 2.687d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052014"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:void_stone"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052014"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052014"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052015"
+      x: -1.613d
+      y: 4.337d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052015"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:antique_bag"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052015"
+          type: "random"
+          table_id: 6033114054164326708L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052015"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052016"
+      x: 0.137d
+      y: -2.262d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052016"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:explorer_scroll"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052016"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052016"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052017"
+      x: 0.137d
+      y: -3.912d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052017"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:night_scroll"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052017"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052017"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052018"
+      x: 0.137d
+      y: -5.562d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052018"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:void_tome"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052018"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052018"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052019"
+      x: 1.887d
+      y: 1.037d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052019"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:recall_potion"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052019"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052019"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052020"
+      x: 1.887d
+      y: 2.687d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052020"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:wormhole_potion"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052020"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052020"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052021"
+      x: 1.887d
+      y: 4.337d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052021"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:ichor_droplet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052021"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052021"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052022"
+      x: 1.887d
+      y: 5.987d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052022"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:ichor_bottle"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052022"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052022"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052023"
+      x: 3.637d
+      y: -2.262d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052023"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:ocean_stone"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052023"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052023"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052024"
+      x: 3.637d
+      y: -3.912d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052024"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:blazing_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052024"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052024"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052025"
+      x: 3.637d
+      y: -5.562d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052025"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:golem_heart"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052025"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052025"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052026"
+      x: 3.637d
+      y: 1.037d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052026"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:spellstone_debris"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052026"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052026"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052027"
+      x: 3.637d
+      y: 2.687d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052027"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:spellstone_table"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052027"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052027"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052028"
+      x: 3.637d
+      y: 4.337d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052028"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:spelltuner"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052028"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052028"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052029"
+      x: 3.637d
+      y: 5.987d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052029"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:spellcore"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052029"
+          type: "random"
+          table_id: 6033114054164326708L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052029"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052030"
+      x: 3.637d
+      y: 7.637d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052030"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:spellstone_sword"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052030"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052030"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052031"
+      x: 5.387d
+      y: -2.262d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052031"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:raw_etherium"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052031"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052031"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052032"
+      x: 5.387d
+      y: -3.912d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052032"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:etherium_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052032"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052032"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052033"
+      x: 5.387d
+      y: -5.562d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052033"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:etherium_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052033"
+          type: "random"
+          table_id: 6033114054164326708L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052033"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+        {
+          id: "53B0016000052033"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000052034"
+      x: 5.387d
+      y: 1.037d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000052007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052034"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:lore_fragment"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052034"
+          type: "random"
+          table_id: 6033133605468869159L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052034"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000052035"
+      x: 5.387d
+      y: 2.687d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000052034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000052035"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:lore_inscriber"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000052035"
+          type: "random"
+          table_id: 6033114054164326708L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000052035"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

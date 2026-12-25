@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "BGC",
+    " G "
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:seed_occ_the"
+    },
+    "B": {
+      "item": "kubejs:seed_mal_spec"
+    },
+    "C": {
+      "item": "kubejs:seed_nature_roots"
+    },
+    "G": {
+      "item": "ae2:quartz_glass"
+    }
+  },
+  "result": {
+    "id": "kubejs:facet_shift",
+    "count": 1
+  }
+}

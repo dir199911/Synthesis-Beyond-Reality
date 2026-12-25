@@ -1,0 +1,91 @@
+{
+  id: "53B932654762511C"
+  order_index: 73
+  icon: { count: 1, id: "roots:runestone" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAF63618E3C4E9"
+      type: "item"
+      item: { count: 1, id: "roots:runestone" }
+      count: 6
+      random_bonus: 6
+      weight: 20.0f
+    }
+    {
+      id: "53BA2608C142ECFC"
+      type: "item"
+      item: { count: 1, id: "roots:wildroot" }
+      count: 6
+      random_bonus: 6
+      weight: 18.0f
+    }
+    {
+      id: "53BAC63CC9D9EF1C"
+      type: "item"
+      item: { count: 1, id: "roots:moonglow" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BA09ACA586B422"
+      type: "item"
+      item: { count: 1, id: "roots:pereskia" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BAE32CB3C0177A"
+      type: "item"
+      item: { count: 1, id: "roots:dewgonia" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA142DB5C941D3"
+      type: "item"
+      item: { count: 1, id: "roots:stalicripe" }
+      count: 4
+      random_bonus: 4
+      weight: 8.0f
+    }
+    {
+      id: "53BA7EE8642FCA1C"
+      type: "item"
+      item: { count: 1, id: "roots:bafflecap" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BAE7A16BAF05F2"
+      type: "item"
+      item: { count: 1, id: "roots:cloud_berry" }
+      count: 4
+      random_bonus: 4
+      weight: 5.0f
+    }
+    {
+      id: "53BA52D01759F25C"
+      type: "item"
+      item: { count: 1, id: "roots:grove_moss" }
+      count: 6
+      random_bonus: 6
+      weight: 3.0f
+    }
+    {
+      id: "53BA0801B1F6FB0D"
+      type: "item"
+      item: { count: 1, id: "minecraft:amethyst_shard" }
+      count: 4
+      random_bonus: 4
+      weight: 2.0f
+    }
+  ]
+}

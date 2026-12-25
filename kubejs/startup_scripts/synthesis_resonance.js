@@ -1,0 +1,13 @@
+StartupEvents.registry('item', event => {
+  event.create('kubejs:rotor_insert').displayName('Вставка ротора')
+  event.create('kubejs:resonance_bed').displayName('Литая станина')
+  event.create('kubejs:dispatch_board').displayName('Плата диспетчера')
+  event.create('kubejs:resonant_crystal').displayName('Резонансный кристалл')
+  event.create('kubejs:facet_bond').displayName('Грань сцепления')
+  event.create('kubejs:facet_pulse').displayName('Грань импульса')
+  event.create('kubejs:facet_trace').displayName('Грань следа')
+  event.create('kubejs:facet_shift').displayName('Грань сдвига')
+  event.create('kubejs:facet_light').displayName('Грань света')
+  event.create('kubejs:spectrum_prism').displayName('Призма шести школ')
+  event.create('kubejs:route_beacon').displayName('Звёздный визир')
+})

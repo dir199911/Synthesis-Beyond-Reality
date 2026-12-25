@@ -1,0 +1,91 @@
+{
+  id: "53B9F176BF1D7E40"
+  order_index: 32
+  icon: { count: 1, id: "minecraft:slime_ball" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAB44D79B3982F"
+      type: "item"
+      item: { count: 1, id: "minecraft:bone_meal" }
+      count: 6
+      random_bonus: 6
+      weight: 20.0f
+    }
+    {
+      id: "53BA2C2329BAD731"
+      type: "item"
+      item: { count: 1, id: "minecraft:slime_ball" }
+      count: 2
+      random_bonus: 2
+      weight: 18.0f
+    }
+    {
+      id: "53BACBBC9D813CB7"
+      type: "item"
+      item: { count: 1, id: "minecraft:string" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BAE44C97F27C52"
+      type: "item"
+      item: { count: 1, id: "minecraft:leather" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BAD8C902091062"
+      type: "item"
+      item: { count: 1, id: "minecraft:honeycomb" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAF9FD5EC539C8"
+      type: "item"
+      item: { count: 1, id: "minecraft:paper" }
+      count: 6
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BADDE9D882B557"
+      type: "item"
+      item: { count: 1, id: "minecraft:sugar" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BA5E91DE0DD3F4"
+      type: "item"
+      item: { count: 1, id: "minecraft:apple" }
+      count: 4
+      random_bonus: 4
+      weight: 5.0f
+    }
+    {
+      id: "53BA46CC14D40B94"
+      type: "item"
+      item: { count: 1, id: "minecraft:pumpkin" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BAB434FD8B737A"
+      type: "item"
+      item: { count: 1, id: "minecraft:bamboo" }
+      count: 8
+      random_bonus: 8
+      weight: 2.0f
+    }
+  ]
+}

@@ -1,0 +1,1911 @@
+{
+  id: "53B0012000000052"
+  filename: "synthesis_apo"
+  group: "53B0011000000006"
+  order_index: 1
+  icon: {
+    count: 1
+    id: "apotheosis:gem_cutting_table"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_apo.png"
+      x: 0.137d
+      y: -0.33d
+      width: 29.344d
+      height: 33.5d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_apo.png"
+      x: 0.137d
+      y: -12.462d
+      width: 26.426d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000051001"
+      x: -9.925d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000051001"
+          type: "advancement"
+          advancement: "apotheosis:progression/haven"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051001"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051001"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051002"
+      x: -7.3d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051002"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:salvaging_table"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051002"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051003"
+      x: -5.55d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051003"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:mysterious_scrap_metal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051003"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051003"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051004"
+      x: -3.8d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051004"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:simple_reforging_table"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051004"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051005"
+      x: -2.05d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051004"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000051005"
+          type: "advancement"
+          advancement: "apotheosis:progression/frontier"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051005"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051005"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051006"
+      x: -0.3d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051006"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:gem"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051006"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051006"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051007"
+      x: 1.45d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051007"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:gem_case"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051007"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051007"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051008"
+      x: 3.2d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051008"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:gem_dust"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051008"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051008"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051009"
+      x: 4.95d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051009"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:gem_cutting_table"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051009"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051009"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051010"
+      x: -0.3d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051010"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:smithing_table"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051010"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051010"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051011"
+      x: 1.45d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051011"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:sigil_of_socketing"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051011"
+          type: "random"
+          table_id: 6033030787436374889L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051011"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051012"
+      x: 3.2d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051012"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:sigil_of_withdrawal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051012"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051012"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051013"
+      x: 6.7d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051009"
+        "53B0013000051012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051013"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:reforging_table"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051013"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051013"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051014"
+      x: 8.45d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051014"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:augmenting_table"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051014"
+          type: "random"
+          table_id: 6033030787436374889L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051014"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000051014"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000051015"
+      x: 10.2d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000051014"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:map"
+      }
+      tasks: [
+        {
+          id: "53B0014000051015"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051015"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000051016"
+      x: -7.3d
+      y: 0.27d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051016"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:enchanting_table"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051016"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051016"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051017"
+      x: -7.3d
+      y: -1.38d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051016"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000051017"
+          type: "advancement"
+          advancement: "apothic_enchanting:30ench"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051017"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051017"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051018"
+      x: -7.3d
+      y: -3.03d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051018"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:hellshelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051018"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051018"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051019"
+      x: -7.3d
+      y: -4.68d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051019"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:infused_hellshelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051019"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051019"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051020"
+      x: -7.3d
+      y: -6.33d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051020"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:blazing_hellshelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051020"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051020"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051021"
+      x: -7.3d
+      y: -7.98d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051021"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:glowing_hellshelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051021"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051021"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051022"
+      x: -7.3d
+      y: 3.57d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051022"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:seashelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051022"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051022"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051023"
+      x: -7.3d
+      y: 5.22d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051023"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:infused_seashelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051023"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051023"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051024"
+      x: -7.3d
+      y: 6.87d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051024"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:crystal_seashelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051024"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051024"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051025"
+      x: -7.3d
+      y: 8.52d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051025"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:heart_seashelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051025"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051025"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051026"
+      x: -3.8d
+      y: 0.27d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051026"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:dormant_deepshelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051026"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051026"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051027"
+      x: -3.8d
+      y: -1.38d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051027"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:deepshelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051027"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051027"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051028"
+      x: -3.8d
+      y: -3.03d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051028"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:echoing_deepshelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051028"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051028"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051029"
+      x: -3.8d
+      y: -4.68d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051029"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:infused_breath"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051029"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051029"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051030"
+      x: -3.8d
+      y: -6.33d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051030"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:endshelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051030"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051030"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051031"
+      x: -3.8d
+      y: -7.98d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051031"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:draconic_endshelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051031"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051031"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051032"
+      x: -3.8d
+      y: -9.63d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051031"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000051032"
+          type: "advancement"
+          advancement: "apothic_enchanting:100ench"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051032"
+          type: "random"
+          table_id: 6033030787436374889L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051032"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051033"
+      x: -3.8d
+      y: 3.57d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051033"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:weapon_tome"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051033"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051033"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051034"
+      x: -3.8d
+      y: 5.22d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051034"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:pickaxe_tome"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051034"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051034"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051035"
+      x: -3.8d
+      y: 6.87d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051035"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:library"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051035"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051035"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051036"
+      x: -3.8d
+      y: 8.52d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051036"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:ender_library"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051036"
+          type: "random"
+          table_id: 6033030787436374889L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051036"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+        {
+          id: "53B0016000051036"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000051037"
+      x: -3.8d
+      y: 10.17d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051037"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:filtering_shelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051037"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051037"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051038"
+      x: -3.8d
+      y: 11.82d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051038"
+          type: "item"
+          item: {
+            count: 1
+            id: "apothic_enchanting:geode_shelf"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051038"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051038"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051039"
+      x: -0.3d
+      y: 5.22d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051010"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000051039"
+          type: "advancement"
+          advancement: "apotheosis:progression/ascent"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051039"
+          type: "random"
+          table_id: 6033030787436374889L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051039"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051040"
+      x: -0.3d
+      y: 6.87d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051039"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000051040"
+          type: "advancement"
+          advancement: "apotheosis:progression/summit"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051040"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051040"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051041"
+      x: -0.3d
+      y: 8.52d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051040"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000051041"
+          type: "advancement"
+          advancement: "apotheosis:progression/pinnacle"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051041"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051041"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051042"
+      x: 4.95d
+      y: -1.38d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051042"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:ender_gem_case"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051042"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051042"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051043"
+      x: 4.95d
+      y: -3.03d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051042"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051043"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:sigil_of_rebirth"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051043"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051043"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051044"
+      x: 4.95d
+      y: -4.68d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051044"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:sigil_of_enhancement"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051044"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051044"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051045"
+      x: 4.95d
+      y: -6.33d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051044"
+      ]
+      tasks: [
+        {
+          id: "53B0014000051045"
+          type: "item"
+          item: {
+            count: 1
+            id: "apotheosis:sigil_of_unnaming"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051045"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051045"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051046"
+      x: 10.2d
+      y: 3.57d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051015"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000051046"
+          type: "advancement"
+          advancement: "apothic_spawners:redstone"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051046"
+          type: "random"
+          table_id: 6033030787436374889L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051046"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051047"
+      x: 10.2d
+      y: 5.22d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051046"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000051047"
+          type: "advancement"
+          advancement: "apothic_spawners:mindelay"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051047"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051047"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051048"
+      x: 10.2d
+      y: 6.87d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051047"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000051048"
+          type: "advancement"
+          advancement: "apothic_spawners:maxdelay"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051048"
+          type: "random"
+          table_id: 6033113923109204366L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051048"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000051049"
+      x: 10.2d
+      y: 8.52d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000051048"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000051049"
+          type: "advancement"
+          advancement: "apothic_spawners:spawncount"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000051049"
+          type: "random"
+          table_id: 6033030787436374889L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000051049"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+        {
+          id: "53B0016000051049"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

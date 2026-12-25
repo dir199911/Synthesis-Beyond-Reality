@@ -1,0 +1,12 @@
+filename = "crafting_on_a_stick-1.21.0.6.jar"
+name = "Crafting on a stick"
+side = "both"
+
+[download]
+hash = "1ba14315b4d13e3720d6317b399426343f9b05cd"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8382581
+project-id = 577850

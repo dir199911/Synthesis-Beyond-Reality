@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CRC",
+    "PBP",
+    "CRC"
+  ],
+  "key": {
+    "C": {
+      "item": "modular_machinery_reborn:casing_reinforced"
+    },
+    "R": {
+      "item": "kubejs:resonant_crystal"
+    },
+    "B": {
+      "item": "modular_machinery_reborn:energyinputhatch_small"
+    },
+    "P": {
+      "item": "powah:steel_energized"
+    }
+  },
+  "result": {
+    "id": "modular_machinery_reborn:energyinputhatch_big",
+    "count": 1
+  }
+}

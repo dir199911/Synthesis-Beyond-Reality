@@ -1,0 +1,42 @@
+{
+  "type": "avaritia:shaped_table",
+  "tier": 4,
+  "pattern": [
+    "ABBBBBBBA",
+    "BCDDDDDCB",
+    "BDRCCCRDB",
+    "BDCEAECDB",
+    "BDCEMECDB",
+    "BDCEAECDB",
+    "BDRCCCRDB",
+    "BCDDDDDCB",
+    "ABBBBBBBA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:quantum_frame"
+    },
+    "B": {
+      "item": "ae2:quartz_glass"
+    },
+    "C": {
+      "item": "avaritia:crystal_matrix_ingot"
+    },
+    "D": {
+      "item": "kubejs:resonant_crystal"
+    },
+    "R": {
+      "item": "kubejs:matter_lattice"
+    },
+    "E": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "M": {
+      "item": "draconicevolution:awakened_core"
+    }
+  },
+  "result": {
+    "id": "kubejs:matrix_nine",
+    "count": 1
+  }
+}

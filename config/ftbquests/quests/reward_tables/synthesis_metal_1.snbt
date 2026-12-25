@@ -1,0 +1,91 @@
+{
+  id: "53B9F2AE74B2D0C4"
+  order_index: 56
+  icon: { count: 1, id: "alltheores:steel_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAE77FF563FC2A"
+      type: "item"
+      item: { count: 1, id: "alltheores:steel_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BADD1FEEA1B1E0"
+      type: "item"
+      item: { count: 1, id: "alltheores:bronze_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BAF59FDC4658EE"
+      type: "item"
+      item: { count: 1, id: "alltheores:invar_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BA038C0F644DD8"
+      type: "item"
+      item: { count: 1, id: "alltheores:electrum_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BAC896414B5E34"
+      type: "item"
+      item: { count: 1, id: "alltheores:constantan_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA96C27AB418B5"
+      type: "item"
+      item: { count: 1, id: "alltheores:aluminum_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 8.0f
+    }
+    {
+      id: "53BA900F0EABFF68"
+      type: "item"
+      item: { count: 1, id: "alltheores:brass_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BA58140BFE7CAB"
+      type: "item"
+      item: { count: 1, id: "alltheores:platinum_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 5.0f
+    }
+    {
+      id: "53BAE46BC62325CE"
+      type: "item"
+      item: { count: 1, id: "alltheores:silver_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BA988765B8332F"
+      type: "item"
+      item: { count: 1, id: "alltheores:nickel_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 2.0f
+    }
+  ]
+}

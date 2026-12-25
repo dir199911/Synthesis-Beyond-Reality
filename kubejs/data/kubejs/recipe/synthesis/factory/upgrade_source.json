@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CRC",
+    "PBP",
+    "CRC"
+  ],
+  "key": {
+    "C": {
+      "item": "modular_machinery_reborn:casing_reinforced"
+    },
+    "R": {
+      "item": "kubejs:resonant_crystal"
+    },
+    "B": {
+      "item": "modular_machinery_reborn_ars:sourceinputhatch_small"
+    },
+    "P": {
+      "item": "ars_nouveau:source_gem_block"
+    }
+  },
+  "result": {
+    "id": "modular_machinery_reborn_ars:sourceinputhatch_reinforced",
+    "count": 1
+  }
+}

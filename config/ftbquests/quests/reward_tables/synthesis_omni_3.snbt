@@ -1,0 +1,91 @@
+{
+  id: "53B99C8B95815BC5"
+  order_index: 223
+  icon: { count: 1, id: "extendedae:entro_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 3
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAAE4C8FB3F237"
+      type: "item"
+      item: { count: 1, id: "extendedae:entro_crystal" }
+      count: 8
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA217274148A66"
+      type: "item"
+      item: { count: 1, id: "extendedae:entro_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA098C3223ADCE"
+      type: "item"
+      item: { count: 1, id: "advanced_ae:quantum_infused_dust" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA4D06F5FE8C40"
+      type: "item"
+      item: { count: 1, id: "advanced_ae:quantum_alloy_plate" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA2ABA95AF8287"
+      type: "item"
+      item: { count: 1, id: "megacells:sky_steel_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA32A815F85C30"
+      type: "item"
+      item: { count: 1, id: "ae2:engineering_processor" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA765D24635804"
+      type: "item"
+      item: { count: 1, id: "ae2:calculation_processor" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA89A7A1257BA9"
+      type: "item"
+      item: { count: 1, id: "ae2:logic_processor" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA47078287E683"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_smart_dense_cable" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BAB3D09935675B"
+      type: "item"
+      item: { count: 1, id: "ae2:blank_pattern" }
+      count: 12
+      random_bonus: 12
+      weight: 10.0f
+    }
+  ]
+}

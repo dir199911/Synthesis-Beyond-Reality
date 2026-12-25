@@ -1,0 +1,12 @@
+filename = "enchanted-neoforge-1.21.1-4.2.7.jar"
+name = "Enchanted: Witchcraft"
+side = "both"
+
+[download]
+hash = "2380cb5a49c7eb86afa6f790a920d1872d5cb85e"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8055168
+project-id = 560363

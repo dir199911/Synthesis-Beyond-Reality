@@ -1,0 +1,91 @@
+{
+  id: "53B97C2CDAAB5046"
+  order_index: 7
+  icon: { count: 1, id: "silentgear:crimson_iron_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAFC0F0CFFA740"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BA4F602C390F43"
+      type: "item"
+      item: { count: 1, id: "minecraft:copper_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BA5FC3625BE5E9"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 15.0f
+    }
+    {
+      id: "53BA9BFB45DAD0DE"
+      type: "item"
+      item: { count: 1, id: "minecraft:flint" }
+      count: 6
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA66AFD68A9693"
+      type: "item"
+      item: { count: 1, id: "minecraft:leather" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA6DFB707F464B"
+      type: "item"
+      item: { count: 1, id: "minecraft:string" }
+      count: 6
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BA4F15D7CE5430"
+      type: "item"
+      item: { count: 1, id: "silentgear:template_board" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BA0246B48C341A"
+      type: "item"
+      item: { count: 1, id: "silentgear:fine_silk" }
+      count: 2
+      random_bonus: 2
+      weight: 5.0f
+    }
+    {
+      id: "53BA23C55955BFF8"
+      type: "item"
+      item: { count: 1, id: "silentgear:crimson_iron_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 3.0f
+    }
+    {
+      id: "53BA749C1CEB4376"
+      type: "item"
+      item: { count: 1, id: "silentgear:bort" }
+      count: 2
+      random_bonus: 2
+      weight: 2.0f
+    }
+  ]
+}

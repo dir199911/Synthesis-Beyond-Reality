@@ -1,0 +1,91 @@
+{
+  id: "53B9A442333232B8"
+  order_index: 100
+  icon: { count: 1, id: "justdirethings:blazegold_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAE0E92E140541"
+      type: "item"
+      item: { count: 1, id: "justdirethings:ferricore_ingot" }
+      count: 6
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BA0600921EA6EE"
+      type: "item"
+      item: { count: 1, id: "justdirethings:blazegold_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BA313B5FAA0DA9"
+      type: "item"
+      item: { count: 1, id: "justdirethings:raw_blazegold" }
+      count: 4
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BA994011E954BD"
+      type: "item"
+      item: { count: 1, id: "justdirethings:coal_t2" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BABA6517425F8E"
+      type: "item"
+      item: { count: 1, id: "justdirethings:coal_t3" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA5DDE0147434A"
+      type: "item"
+      item: { count: 1, id: "minecraft:blaze_rod" }
+      count: 4
+      random_bonus: 4
+      weight: 8.0f
+    }
+    {
+      id: "53BAB1305ED7F80D"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 6
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BA3E353F56050B"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 3
+      random_bonus: 3
+      weight: 5.0f
+    }
+    {
+      id: "53BA4CC5187482C5"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 3
+      random_bonus: 3
+      weight: 3.0f
+    }
+    {
+      id: "53BA8733C6127FA5"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 10
+      random_bonus: 8
+      weight: 2.0f
+    }
+  ]
+}

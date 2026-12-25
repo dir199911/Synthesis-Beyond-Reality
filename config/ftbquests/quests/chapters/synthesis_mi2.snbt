@@ -1,0 +1,2878 @@
+{
+  id: "53B0012000000061"
+  filename: "synthesis_mi2"
+  group: "53B0011000000007"
+  order_index: 0
+  icon: {
+    count: 1
+    id: "modern_industrialization:quantum_circuit"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_mi2.png"
+      x: 0.092d
+      y: -0.358d
+      width: 63.136d
+      height: 27.85d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_mi2.png"
+      x: 0.092d
+      y: -10.069d
+      width: 41.219d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000060001"
+      x: -24.462d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000060001"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:copper_wire"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060001"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060001"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060002"
+      x: -22.712d
+      y: -3.83d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060002"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:copper_fine_wire"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060002"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060003"
+      x: -20.962d
+      y: -3.83d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060003"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:resistor"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060003"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060003"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060004"
+      x: -19.212d
+      y: -3.83d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060004"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:inductor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060004"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060005"
+      x: -22.712d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060005"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:rubber_sheet"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060005"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060005"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060006"
+      x: -20.962d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060006"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:capacitor"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060006"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060006"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060007"
+      x: -19.212d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060007"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:analog_circuit_board"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060007"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060007"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060008"
+      x: -17.462d
+      y: -2.18d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060004"
+        "53B0013000060007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060008"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:analog_circuit"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060008"
+          type: "random"
+          table_id: 6032914804496218251L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060008"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000060008"
+          type: "random"
+          table_id: 6032936658239086273L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000060009"
+      x: -22.712d
+      y: 2.77d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060009"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:steel_rod_magnetic"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060009"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060009"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060010"
+      x: -20.962d
+      y: 2.77d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000060009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060010"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:tin_cable"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060010"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060010"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060011"
+      x: -19.212d
+      y: 2.77d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060011"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:motor"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060011"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060011"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060012"
+      x: -17.462d
+      y: 2.77d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060012"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:redstone_battery"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060012"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060012"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060013"
+      x: -15.712d
+      y: 1.12d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060008"
+        "53B0013000060012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060013"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:basic_machine_hull"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060013"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060013"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060014"
+      x: -13.962d
+      y: 1.12d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060014"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:tin_rotor"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060014"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060014"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060015"
+      x: -12.212d
+      y: 1.12d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000060014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060015"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:lv_steam_turbine"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060015"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060015"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060016"
+      x: -10.462d
+      y: -2.18d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060016"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:conveyor"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060016"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060016"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060017"
+      x: -8.712d
+      y: -2.18d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060017"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:robot_arm"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060017"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060017"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060018"
+      x: -6.962d
+      y: -2.18d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000060017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060018"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:assembler"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060018"
+          type: "random"
+          table_id: 6032914804496218251L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060018"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060019"
+      x: -5.212d
+      y: -5.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060019"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/aluminum)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060019"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060019"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060020"
+      x: -3.462d
+      y: -5.48d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000060019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060020"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:electrum_cable"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060020"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060020"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060021"
+      x: -1.712d
+      y: -5.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060021"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:electronic_circuit_board"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060021"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060021"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060022"
+      x: -5.212d
+      y: -2.18d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060022"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:diode"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060022"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060022"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060023"
+      x: -3.462d
+      y: -2.18d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060023"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:transistor"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060023"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060023"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060024"
+      x: 0.038d
+      y: -3.83d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060021"
+        "53B0013000060023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060024"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:electronic_circuit"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060024"
+          type: "random"
+          table_id: 6032914804496218251L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060024"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000060024"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000060025"
+      x: 1.788d
+      y: -3.83d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000060024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060025"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:chemical_reactor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060025"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060025"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060026"
+      x: 3.538d
+      y: -7.13d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060026"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:ethylene_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060026"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060026"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060027"
+      x: 5.288d
+      y: -7.13d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060027"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:polyethylene_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060027"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060027"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060028"
+      x: 3.538d
+      y: -3.83d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060028"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/stainless_steel)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060028"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060028"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060029"
+      x: 5.288d
+      y: -3.83d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060029"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:silicon_battery"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060029"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060029"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060030"
+      x: 7.038d
+      y: -5.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060027"
+        "53B0013000060029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060030"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:digital_circuit_board"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060030"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060030"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060031"
+      x: 3.538d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060031"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:and_gate"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060031"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060031"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060032"
+      x: 5.288d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060032"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:or_gate"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060032"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060032"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060033"
+      x: 7.038d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060033"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:not_gate"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060033"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060033"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060034"
+      x: 8.788d
+      y: -2.18d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060030"
+        "53B0013000060033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060034"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:digital_circuit"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060034"
+          type: "random"
+          table_id: 6032914804496218251L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060034"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060035"
+      x: 10.538d
+      y: -5.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060035"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:vinyl_chloride_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060035"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060035"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060036"
+      x: 12.288d
+      y: -5.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060036"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:polyvinyl_chloride_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060036"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060036"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060037"
+      x: 14.038d
+      y: -5.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060037"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:processing_unit_board"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060037"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060037"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060038"
+      x: 10.538d
+      y: -2.18d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060038"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:arithmetic_logic_unit"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060038"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060038"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060039"
+      x: 12.288d
+      y: -2.18d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060039"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:memory_management_unit"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060039"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060039"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060040"
+      x: 14.038d
+      y: -2.18d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060040"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:random_access_memory"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060040"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060040"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060041"
+      x: 15.788d
+      y: -3.83d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060037"
+        "53B0013000060040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060041"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:processing_unit"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060041"
+          type: "random"
+          table_id: 6032996517557308472L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060041"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000060041"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000060041"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:advanced_motor"
+          }
+          count: 10
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000060042"
+      x: 17.538d
+      y: -7.13d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060042"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:cooling_cell"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060042"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060042"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060043"
+      x: 19.288d
+      y: -7.13d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060042"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060043"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:superconductor_wire"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 6L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060043"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060043"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060044"
+      x: 21.038d
+      y: -7.13d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000060043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060044"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:superconductor_cable"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 12L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060044"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060044"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060045"
+      x: 17.538d
+      y: -3.83d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060045"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:plutonium_battery"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060045"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060045"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060046"
+      x: 19.288d
+      y: -3.83d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060046"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/iridium)"
+            }
+          }
+          consume_items: false
+          count: 6L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060046"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060046"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060047"
+      x: 22.788d
+      y: -5.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060044"
+        "53B0013000060046"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060047"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:quantum_circuit_board"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060047"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060047"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060048"
+      x: 17.538d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060048"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/carbon)"
+            }
+          }
+          consume_items: false
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060048"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060048"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060049"
+      x: 19.288d
+      y: -0.53d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060048"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060049"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:qubit"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060049"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060049"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060050"
+      x: 21.038d
+      y: -2.18d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000060049"
+      ]
+      icon: {
+        count: 1
+        id: "modern_industrialization:assembler"
+      }
+      tasks: [
+        {
+          id: "53B0014000060050"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "modern_industrialization:assembler"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060050"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060050"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060051"
+      x: 24.538d
+      y: -2.18d
+      shape: "octagon"
+      size: 1.45d
+      optional: false
+      dependencies: [
+        "53B0013000060047"
+        "53B0013000060050"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060051"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:quantum_circuit"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060051"
+          type: "random"
+          table_id: 6033025390292212666L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060051"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000060051"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000060051"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:quantum_tank"
+          }
+          count: 1
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000060052"
+      x: -12.212d
+      y: 2.77d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060052"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:electric_wiremill"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060052"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060052"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060053"
+      x: -12.212d
+      y: 4.42d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060052"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060053"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:polarizer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060053"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060053"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060054"
+      x: -12.212d
+      y: 6.07d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000060053"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060054"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:electric_blast_furnace"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060054"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060054"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060055"
+      x: -12.212d
+      y: 7.72d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060054"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060055"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:kanthal_coil"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060055"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060055"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060056"
+      x: -12.212d
+      y: 9.37d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060055"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060056"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:vacuum_freezer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060056"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060056"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060057"
+      x: -6.962d
+      y: -0.53d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060057"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:basic_upgrade"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060057"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060057"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060058"
+      x: -6.962d
+      y: 1.12d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000060057"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060058"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:mv_steam_turbine"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060058"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060058"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060059"
+      x: -6.962d
+      y: 2.77d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060058"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060059"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:mv_lv_transformer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060059"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060059"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060060"
+      x: -6.962d
+      y: 4.42d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060059"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060060"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:advanced_upgrade"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060060"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060060"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060061"
+      x: 3.538d
+      y: 1.12d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060061"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:centrifuge"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060061"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060061"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060062"
+      x: 3.538d
+      y: 2.77d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060061"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060062"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:air_intake"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060062"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060062"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060063"
+      x: 3.538d
+      y: 4.42d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060062"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060063"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:liquid_air_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060063"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060063"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060064"
+      x: 3.538d
+      y: 6.07d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060063"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060064"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:argon_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060064"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060064"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060065"
+      x: 3.538d
+      y: 7.72d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060064"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060065"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:helium_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060065"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060065"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060066"
+      x: 3.538d
+      y: 9.37d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060065"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060066"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:cryofluid_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060066"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060066"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060067"
+      x: 8.788d
+      y: -0.53d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060067"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/titanium)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060067"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060067"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060068"
+      x: 8.788d
+      y: 1.12d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000060067"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060068"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:pressurizer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060068"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060068"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060069"
+      x: 8.788d
+      y: 2.77d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060068"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060069"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:heat_exchanger"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060069"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060069"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060070"
+      x: 17.538d
+      y: 1.12d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000060048"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060070"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:nuclear_reactor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060070"
+          type: "random"
+          table_id: 6032996517557308472L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060070"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+        {
+          id: "53B0019000060070"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:advanced_pump"
+          }
+          count: 12
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000060071"
+      x: 17.538d
+      y: 2.77d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060070"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060071"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:he_uranium_fuel_rod_depleted"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060071"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060071"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000060072"
+      x: 17.538d
+      y: 4.42d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000060071"
+      ]
+      tasks: [
+        {
+          id: "53B0014000060072"
+          type: "item"
+          item: {
+            count: 1
+            id: "modern_industrialization:plutonium_dust"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000060072"
+          type: "random"
+          table_id: 6033132364734630006L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000060072"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

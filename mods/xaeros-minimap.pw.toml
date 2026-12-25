@@ -1,0 +1,12 @@
+filename = "xaerominimap-neoforge-1.21.1-26.6.0.jar"
+name = "Xaero's Minimap"
+side = "client"
+
+[download]
+hash = "551e8e2aa3498b506cc949a74606cdc0380e5e00"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9067173
+project-id = 263420

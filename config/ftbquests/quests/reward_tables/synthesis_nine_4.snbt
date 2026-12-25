@@ -1,0 +1,91 @@
+{
+  id: "53B91DCAD1FDF142"
+  order_index: 185
+  icon: { count: 1, id: "avaritia:diamond_lattice" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 4
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAD4DAA2AAE770"
+      type: "item"
+      item: { count: 1, id: "avaritia:diamond_lattice" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BADF8CA13C0A5F"
+      type: "item"
+      item: { count: 1, id: "avaritia:crystal_matrix_ingot" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BA73369FB5A8E1"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 12
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA04C82640D7E2"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 10
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA53D08BF4480D"
+      type: "item"
+      item: { count: 1, id: "minecraft:nether_star" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA943AAE1813B5"
+      type: "item"
+      item: { count: 1, id: "mekanism:alloy_atomic" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BAAEE8E312F5A9"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_4" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BA3B29B7BB5DF0"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_chest" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BAFD1DC8870E58"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_tank" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BA4461166D0F75"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:everlasting_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+  ]
+}

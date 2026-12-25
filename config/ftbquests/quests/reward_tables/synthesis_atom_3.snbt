@@ -1,0 +1,91 @@
+{
+  id: "53B9C253A161B666"
+  order_index: 149
+  icon: { count: 1, id: "mekanism:alloy_atomic" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 3
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA44EBD7502DA4"
+      type: "item"
+      item: { count: 1, id: "mekanism:alloy_atomic" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BA659FB806AFE2"
+      type: "item"
+      item: { count: 1, id: "mekanism:enriched_refined_obsidian" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAED5B57A49080"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_uranium" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA5348E59C3B76"
+      type: "item"
+      item: { count: 1, id: "mekanism:dust_uranium" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA465A4ED94DEC"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_refined_obsidian" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAA4BEE5334C21"
+      type: "item"
+      item: { count: 1, id: "mekanism:induction_casing" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA8E3DECF64584"
+      type: "item"
+      item: { count: 1, id: "mekanism:induction_port" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAF90BD4AC045D"
+      type: "item"
+      item: { count: 1, id: "mekanism:steel_casing" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA2F5AC233F522"
+      type: "item"
+      item: { count: 1, id: "mekanism:hdpe_sheet" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA14EA7A64ED60"
+      type: "item"
+      item: { count: 1, id: "mekanism:energy_tablet" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+  ]
+}

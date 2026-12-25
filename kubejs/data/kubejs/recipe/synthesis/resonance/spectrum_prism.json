@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDE",
+    "AFA"
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:resonant_crystal"
+    },
+    "B": {
+      "item": "kubejs:facet_bond"
+    },
+    "C": {
+      "item": "kubejs:facet_pulse"
+    },
+    "D": {
+      "item": "kubejs:facet_trace"
+    },
+    "E": {
+      "item": "kubejs:facet_shift"
+    },
+    "F": {
+      "item": "kubejs:facet_light"
+    }
+  },
+  "result": {
+    "id": "kubejs:spectrum_prism",
+    "count": 1
+  }
+}

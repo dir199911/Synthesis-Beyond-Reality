@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GPG",
+    "RBR",
+    "CSC"
+  ],
+  "key": {
+    "G": {
+      "item": "ae2:quartz_glass"
+    },
+    "P": {
+      "item": "ae2:pattern_provider"
+    },
+    "R": {
+      "item": "modular_machinery_reborn:modularium"
+    },
+    "B": {
+      "item": "kubejs:dispatch_board"
+    },
+    "C": {
+      "item": "modular_machinery_reborn:casing_reinforced"
+    },
+    "S": {
+      "item": "kubejs:resonance_bed"
+    }
+  },
+  "result": {
+    "id": "modular_machinery_reborn:controller",
+    "count": 1,
+    "components": {
+      "modular_machinery_reborn:machine": "kubejs:resonance_crystallizer"
+    }
+  }
+}

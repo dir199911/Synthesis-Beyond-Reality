@@ -1,0 +1,12 @@
+filename = "AdvancedCoreInfo-neoforge-1.21.1-1.6.0.jar"
+name = "Advanced Core Info (ACI)"
+side = "both"
+
+[download]
+hash = "cef33f3d62e5c8a7b0522b3f5ed0b93164c3f905"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9817262
+project-id = 1661923

@@ -1,0 +1,2028 @@
+{
+  id: "53B0012000000037"
+  filename: "synthesis_forbid"
+  group: "53B0011000000004"
+  order_index: 9
+  icon: {
+    count: 1
+    id: "forbidden_arcanus:arcane_crystal"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_forbid.png"
+      x: 0.138d
+      y: -0.34d
+      width: 36.767d
+      height: 22.25d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_forbid.png"
+      x: 0.138d
+      y: -7.651d
+      width: 33.954d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000036001"
+      x: -11.894d
+      y: -0.587d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000036001"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:arcane_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036001"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036001"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+        {
+          id: "53B001A000036001"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:arcane_crystal"
+          }
+          count: 8
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000036002"
+      x: -10.144d
+      y: -3.062d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036002"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:arcane_crystal_dust"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036002"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036002"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036003"
+      x: -8.394d
+      y: -3.062d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036003"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:phantom_membrane"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036003"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036003"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036004"
+      x: -6.644d
+      y: -3.062d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036004"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:mundabitur_dust"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036004"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036004"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000036004"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000036005"
+      x: -4.894d
+      y: -3.062d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036005"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:deorum_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036005"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036005"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+        {
+          id: "53B001A000036005"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:deorum_ingot"
+          }
+          count: 6
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000036006"
+      x: -9.269d
+      y: -0.587d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036006"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:darkstone"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036006"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036006"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036007"
+      x: -7.519d
+      y: -0.587d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036007"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:polished_darkstone"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 48L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036007"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036007"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036008"
+      x: -5.769d
+      y: -0.587d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036008"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:chiseled_polished_darkstone"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 9L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036008"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036008"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036009"
+      x: -4.019d
+      y: -0.587d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036009"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:gilded_chiseled_polished_darkstone"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 9L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036009"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036009"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036010"
+      x: -2.269d
+      y: -0.587d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036010"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:arcane_polished_darkstone"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036010"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036010"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036011"
+      x: -0.519d
+      y: -0.587d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036011"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:chiseled_arcane_polished_darkstone"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036011"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036011"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036012"
+      x: 1.231d
+      y: -0.587d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036012"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:smithing_table"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036012"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036012"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036013"
+      x: 2.981d
+      y: -0.587d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000036012"
+      ]
+      icon: {
+        count: 1
+        id: "forbidden_arcanus:hephaestus_forge_tier_1"
+      }
+      tasks: [
+        {
+          id: "53B0014000036013"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "forbidden_arcanus:hephaestus_forge_tier_1"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036013"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036013"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036014"
+      x: 2.981d
+      y: 1.887d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036014"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:darkstone_pedestal"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036014"
+          type: "random"
+          table_id: 6033076222217395817L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036014"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036015"
+      x: 5.606d
+      y: 1.887d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036015"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:blacksmith_gavel_head"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036015"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036015"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036016"
+      x: 7.356d
+      y: 1.887d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036016"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:iron_blacksmith_gavel"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036016"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036016"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036017"
+      x: -11.894d
+      y: 1.887d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036017"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:rune"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036017"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036017"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036018"
+      x: -11.894d
+      y: 3.538d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036018"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:test_tube"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036018"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036018"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036019"
+      x: -11.894d
+      y: 5.188d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036019"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:blood_test_tube"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036019"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036019"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036020"
+      x: -7.519d
+      y: 1.475d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036020"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:edelwood_log"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036020"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036020"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036021"
+      x: -5.769d
+      y: 1.475d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036021"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:edelwood_planks"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036021"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036021"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036022"
+      x: -4.019d
+      y: 1.475d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036022"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:utrem_jar"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036022"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036022"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036023"
+      x: -2.269d
+      y: 1.475d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000036022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036023"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:soul_extractor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036023"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036023"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036024"
+      x: -0.519d
+      y: 1.475d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036024"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:soul"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 10L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036024"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036024"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036025"
+      x: -8.394d
+      y: -4.712d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036025"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:aureal_bottle"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036025"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036025"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036026"
+      x: 2.981d
+      y: 4.775d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036026"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:spawner_scrap"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036026"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036026"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036027"
+      x: 0.794d
+      y: 4.775d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000036026"
+      ]
+      icon: {
+        count: 1
+        id: "forbidden_arcanus:hephaestus_forge_tier_2"
+      }
+      tasks: [
+        {
+          id: "53B0014000036027"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "forbidden_arcanus:hephaestus_forge_tier_2"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036027"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036027"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036028"
+      x: 2.981d
+      y: 6.838d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000036026"
+      ]
+      icon: {
+        count: 1
+        id: "forbidden_arcanus:hephaestus_forge_tier_3"
+      }
+      tasks: [
+        {
+          id: "53B0014000036028"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "forbidden_arcanus:hephaestus_forge_tier_3"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036028"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036028"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036029"
+      x: 6.044d
+      y: 4.775d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036029"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:stellarite_piece"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036029"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036029"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036030"
+      x: 8.669d
+      y: 4.775d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036030"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:xpetrified_orb"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 3L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036030"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036030"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036031"
+      x: 10.419d
+      y: 4.775d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036031"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:eternal_stella"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036031"
+          type: "random"
+          table_id: 6033076222217395817L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036031"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000036031"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000036032"
+      x: 12.169d
+      y: 4.775d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000036031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036032"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:apply_modifier_smithing_template"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036032"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036032"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036033"
+      x: 6.044d
+      y: 3.125d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000036029"
+      ]
+      icon: {
+        count: 1
+        id: "forbidden_arcanus:hephaestus_forge_tier_4"
+      }
+      tasks: [
+        {
+          id: "53B0014000036033"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "forbidden_arcanus:hephaestus_forge_tier_4"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036033"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036033"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036034"
+      x: 8.231d
+      y: 6.838d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036034"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:dark_nether_star"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036034"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036034"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036035"
+      x: 9.981d
+      y: 6.838d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036035"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:stellarite_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036035"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036035"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036036"
+      x: 11.731d
+      y: 6.838d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000036035"
+      ]
+      icon: {
+        count: 1
+        id: "forbidden_arcanus:hephaestus_forge_tier_5"
+      }
+      tasks: [
+        {
+          id: "53B0014000036036"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "forbidden_arcanus:hephaestus_forge_tier_5"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036036"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036036"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036037"
+      x: 1.231d
+      y: 3.538d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036037"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:quantum_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036037"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036037"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036038"
+      x: -0.519d
+      y: 3.538d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036038"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:quantum_catcher"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036038"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036038"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036039"
+      x: -2.269d
+      y: 3.538d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036039"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:boss_catcher"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036039"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036039"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036040"
+      x: 4.731d
+      y: 0.238d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036040"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:ferrognetic_mixture"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036040"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036040"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036041"
+      x: 6.481d
+      y: 0.238d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036041"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:magnetized_darkstone_pedestal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036041"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036041"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036042"
+      x: 0.794d
+      y: 1.475d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000036014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036042"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:smelter_prism"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036042"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036042"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036043"
+      x: 4.294d
+      y: 6.425d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036043"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:terrastomp_prism"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036043"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036043"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036044"
+      x: 8.231d
+      y: 3.125d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036044"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:sea_prism"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036044"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036044"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036045"
+      x: 9.981d
+      y: 3.125d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036044"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036045"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:whirlwind_prism"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036045"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036045"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036046"
+      x: 6.044d
+      y: 6.838d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036046"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:soul_binding_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036046"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036046"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036047"
+      x: 1.231d
+      y: 6.838d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036047"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:dragon_scale"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036047"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036047"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036048"
+      x: -0.519d
+      y: 6.838d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036047"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036048"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:draco_arcanus_boots"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036048"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036048"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036049"
+      x: -2.269d
+      y: 6.838d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036048"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036049"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:draco_arcanus_helmet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036049"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036049"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036050"
+      x: -5.769d
+      y: 3.538d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036050"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:edelwood_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036050"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036050"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000036051"
+      x: 9.106d
+      y: 1.887d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000036016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000036051"
+          type: "item"
+          item: {
+            count: 1
+            id: "forbidden_arcanus:diamond_blacksmith_gavel"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000036051"
+          type: "random"
+          table_id: 6032950011217559268L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000036051"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

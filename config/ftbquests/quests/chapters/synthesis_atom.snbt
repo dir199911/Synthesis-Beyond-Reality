@@ -1,0 +1,4060 @@
+{
+  id: "53B0012000000064"
+  filename: "synthesis_atom"
+  group: "53B0011000000007"
+  order_index: 2
+  icon: {
+    count: 1
+    id: "mekanismgenerators:fusion_reactor_controller"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_atom_s1.png"
+      x: 0.138d
+      y: -0.369d
+      width: 54.89d
+      height: 33.7d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_atom_s1.png"
+      x: 0.138d
+      y: -12.587d
+      width: 41.219d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_atom_s2.png"
+      x: -1.209d
+      y: 38.638d
+      width: 37.8d
+      height: 53d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_atom_s2.png"
+      x: -1.209d
+      y: 18.149d
+      width: 35.02d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/mek_fission.png"
+      x: -10.499d
+      y: 50.181d
+      width: 9.772d
+      height: 6d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/mek_fusion.png"
+      x: 6.201d
+      y: 50.181d
+      width: 14.158d
+      height: 6d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/mek_matrix.png"
+      x: -10.499d
+      y: 56.981d
+      width: 9.772d
+      height: 6d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/mek_turbine.png"
+      x: 6.201d
+      y: 56.981d
+      width: 14.158d
+      height: 6d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000063001"
+      x: -20.862d
+      y: -6.305d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000063001"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:geiger_counter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063001"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063001"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063002"
+      x: -19.112d
+      y: -6.305d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063002"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:dosimeter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063002"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063003"
+      x: -17.362d
+      y: -6.305d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063003"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:hazmat_mask"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063003"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063003"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063004"
+      x: -15.612d
+      y: -6.305d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063004"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:hazmat_gown"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063004"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063005"
+      x: -13.862d
+      y: -6.305d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063005"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:hazmat_pants"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063005"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063005"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063006"
+      x: -12.112d
+      y: -6.305d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063006"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:hazmat_boots"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063006"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063006"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063007"
+      x: -10.362d
+      y: -9.605d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000063006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063007"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:fission_reactor_casing"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063007"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063007"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063008"
+      x: -8.612d
+      y: -9.605d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000063007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063008"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:fission_fuel_assembly"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063008"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063008"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063009"
+      x: -6.862d
+      y: -9.605d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000063008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063009"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:control_rod_assembly"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063009"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063009"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063010"
+      x: -5.112d
+      y: -9.605d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000063009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063010"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:fission_reactor_port"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063010"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063010"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063011"
+      x: -3.362d
+      y: -9.605d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000063010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063011"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:fission_reactor_logic_adapter"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063011"
+          type: "random"
+          table_id: 6033394194731077291L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063011"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063012"
+      x: -10.362d
+      y: -6.305d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063012"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:radioactive_waste_barrel"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063012"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063012"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063013"
+      x: -8.612d
+      y: -6.305d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000063012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063013"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:ultimate_pressurized_tube"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063013"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063013"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063014"
+      x: -6.862d
+      y: -6.305d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000063013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063014"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:electric_pump"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063014"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063014"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063015"
+      x: -5.112d
+      y: -6.305d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000063014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063015"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:ultimate_mechanical_pipe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063015"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063015"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063016"
+      x: -10.362d
+      y: -3.005d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063016"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:yellow_cake_uranium"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063016"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063016"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063017"
+      x: -8.612d
+      y: -3.005d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000063016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063017"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:chemical_oxidizer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063017"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063017"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063018"
+      x: -6.862d
+      y: -3.005d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063018"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:gems/fluorite)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063018"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063018"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063019"
+      x: -5.112d
+      y: -3.005d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000063018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063019"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:chemical_dissolution_chamber"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063019"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063019"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063020"
+      x: -3.362d
+      y: -3.005d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000063019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063020"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:chemical_infuser"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063020"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063020"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063021"
+      x: -1.612d
+      y: -3.005d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063021"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:isotopic_centrifuge"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063021"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063021"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063022"
+      x: -1.612d
+      y: -9.605d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000063011"
+      ]
+      icon: {
+        count: 1
+        id: "mekanismgenerators:fission_reactor_logic_adapter"
+      }
+      tasks: [
+        {
+          id: "53B0014000063022"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "mekanismgenerators:fission_reactor_logic_adapter"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063022"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063022"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063023"
+      x: -3.362d
+      y: -6.305d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000063015"
+      ]
+      icon: {
+        count: 1
+        id: "mekanismgenerators:fission_reactor_port"
+      }
+      tasks: [
+        {
+          id: "53B0014000063023"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "mekanismgenerators:fission_reactor_port"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063023"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063023"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063024"
+      x: 0.138d
+      y: -3.005d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063021"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:map"
+      }
+      tasks: [
+        {
+          id: "53B0014000063024"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063024"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000063025"
+      x: 0.138d
+      y: -7.955d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000063022"
+        "53B0013000063023"
+      ]
+      icon: {
+        count: 1
+        id: "mekanismgenerators:fission_reactor_casing"
+      }
+      tasks: [
+        {
+          id: "53B0014000063025"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "mekanismgenerators:fission_reactor_casing"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063025"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063025"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063026"
+      x: 1.888d
+      y: -6.305d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063024"
+        "53B0013000063025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063026"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:solar_neutron_activator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063026"
+          type: "random"
+          table_id: 6033394194731077291L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063026"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063027"
+      x: 3.638d
+      y: -7.955d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063027"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:dusts/fluorite)"
+            }
+          }
+          consume_items: false
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063027"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063027"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063028"
+      x: 5.388d
+      y: -7.955d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063028"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:pellet_polonium"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063028"
+          type: "random"
+          table_id: 6033066840285099622L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063028"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000063028"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000063028"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:elite_induction_cell"
+          }
+          count: 1
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000063029"
+      x: 3.638d
+      y: -4.655d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063029"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:isotopic_centrifuge"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063029"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063029"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063030"
+      x: 5.388d
+      y: -4.655d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063030"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:pellet_plutonium"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063030"
+          type: "random"
+          table_id: 6033168589493039630L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063030"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0019000063030"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:elite_induction_provider"
+          }
+          count: 1
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000063031"
+      x: 7.138d
+      y: -6.305d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063028"
+        "53B0013000063030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063031"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:sps_casing"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063031"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063031"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063032"
+      x: 8.888d
+      y: -6.305d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063032"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:sps_port"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 3L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063032"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063032"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063033"
+      x: 10.638d
+      y: -6.305d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063033"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:supercharged_coil"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063033"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063033"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063034"
+      x: 12.388d
+      y: -6.305d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063034"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:pellet_antimatter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063034"
+          type: "random"
+          table_id: 6032857867510717564L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063034"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000063034"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000063034"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:ultimate_induction_provider"
+          }
+          count: 1
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000063035"
+      x: 7.138d
+      y: -9.605d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063035"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:upgrade_filter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063035"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063035"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063036"
+      x: 8.888d
+      y: -9.605d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063036"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:heavy_water_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063036"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063036"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063037"
+      x: 10.638d
+      y: -9.605d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000063036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063037"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:deuterium_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063037"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063037"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063038"
+      x: 7.138d
+      y: -3.005d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063038"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:lithium_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063038"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063038"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063039"
+      x: 8.888d
+      y: -3.005d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000063038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063039"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:tritium_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063039"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063039"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063040"
+      x: 12.388d
+      y: -3.005d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000063039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063040"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:fusion_fuel_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063040"
+          type: "random"
+          table_id: 6033078286786784605L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063040"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063041"
+      x: 14.138d
+      y: -9.605d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000063037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063041"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:hohlraum"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063041"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063041"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063042"
+      x: 15.888d
+      y: -9.605d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000063041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063042"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:fusion_reactor_frame"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063042"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063042"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063043"
+      x: 17.638d
+      y: -9.605d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000063042"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063043"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:fusion_reactor_port"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 3L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063043"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063043"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063044"
+      x: 14.138d
+      y: -4.655d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063044"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:laser"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063044"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063044"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063045"
+      x: 15.888d
+      y: -4.655d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063044"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063045"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:laser_amplifier"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063045"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063045"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063046"
+      x: 17.638d
+      y: -4.655d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000063045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063046"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:laser_focus_matrix"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063046"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063046"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063047"
+      x: 19.388d
+      y: -6.305d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000063043"
+        "53B0013000063046"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063047"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:fusion_reactor_controller"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063047"
+          type: "random"
+          table_id: 6032956766822768374L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063047"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000063047"
+          type: "random"
+          table_id: 6032853536463443523L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000063047"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:ultimate_induction_cell"
+          }
+          count: 2
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000063048"
+      x: 21.138d
+      y: -6.305d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000063047"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:map"
+      }
+      tasks: [
+        {
+          id: "53B0014000063048"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063048"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000063049"
+      x: -8.612d
+      y: -1.355d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000063017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063049"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:turbine_casing"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063049"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063049"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063050"
+      x: -8.612d
+      y: 0.295d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000063049"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063050"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:turbine_rotor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063050"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063050"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063051"
+      x: -8.612d
+      y: 1.945d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000063050"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063051"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:turbine_blade"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063051"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063051"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063052"
+      x: -8.612d
+      y: 3.595d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000063051"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063052"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:rotational_complex"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063052"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063052"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063053"
+      x: -8.612d
+      y: 5.245d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000063052"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063053"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:pressure_disperser"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063053"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063053"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063054"
+      x: -8.612d
+      y: 6.895d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000063053"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063054"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:electromagnetic_coil"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063054"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063054"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063055"
+      x: -8.612d
+      y: 8.545d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000063054"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063055"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:saturating_condenser"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063055"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063055"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063056"
+      x: -8.612d
+      y: 10.195d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000063055"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063056"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:turbine_vent"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063056"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063056"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063057"
+      x: -8.612d
+      y: 11.845d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000063056"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063057"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:turbine_valve"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063057"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063057"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063058"
+      x: -5.112d
+      y: -1.355d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000063019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063058"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:reactor_glass"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063058"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063058"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063059"
+      x: -5.112d
+      y: 0.295d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000063058"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063059"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:ultimate_energy_cube"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063059"
+          type: "random"
+          table_id: 6033385608464631628L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063059"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063060"
+      x: 19.388d
+      y: -4.655d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000063047"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063060"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanismgenerators:fusion_reactor_logic_adapter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063060"
+          type: "random"
+          table_id: 6032957136160815975L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063060"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000063061"
+      x: 19.388d
+      y: -3.005d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000063060"
+      ]
+      tasks: [
+        {
+          id: "53B0014000063061"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:quantum_entangloporter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000063061"
+          type: "random"
+          table_id: 6033078286786784605L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000063061"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070001"
+      x: -10.362d
+      y: 35.831d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000070001"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:ultimate_enriching_factory"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070001"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070001"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070002"
+      x: -8.612d
+      y: 34.181d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070002"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:yellow_cake_uranium"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070002"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070003"
+      x: -6.863d
+      y: 34.181d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000070002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070003"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:chemical_oxidizer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070003"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070003"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070004"
+      x: -5.113d
+      y: 34.181d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000070003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070004"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:osmium_compressor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070004"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070005"
+      x: -3.363d
+      y: 34.181d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070005"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:glowstone_dust"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070005"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070005"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070006"
+      x: -1.613d
+      y: 34.181d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070006"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:dust_radiance"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070006"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070006"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070007"
+      x: 0.137d
+      y: 34.181d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070007"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:enriched_radiance"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 5L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070007"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070007"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070008"
+      x: 1.887d
+      y: 34.181d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070008"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:alloy_atomic"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 10L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070008"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070008"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070009"
+      x: 3.637d
+      y: 34.181d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070009"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:alloy_radiance"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 10L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070009"
+          type: "random"
+          table_id: 6033062003000511237L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070009"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B001A000070009"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:alloy_radiance"
+          }
+          count: 4
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000070010"
+      x: -8.612d
+      y: 37.481d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070010"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:raw_naquadah"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070010"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070010"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070011"
+      x: -6.863d
+      y: 37.481d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070011"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:dust_naquadah"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070011"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070011"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070012"
+      x: -5.113d
+      y: 37.481d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070012"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:ingot_naquadah"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070012"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070012"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070013"
+      x: -3.363d
+      y: 37.481d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000070012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070013"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:ultimate_universal_cable"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070013"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070013"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070014"
+      x: -1.613d
+      y: 37.481d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070014"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:ultimate_control_circuit"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070014"
+          type: "random"
+          table_id: 6032927876979573844L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070014"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070015"
+      x: 0.137d
+      y: 37.481d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070015"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:alloy_atomic"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070015"
+          type: "random"
+          table_id: 6032927876979573844L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070015"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070016"
+      x: 1.887d
+      y: 37.481d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070016"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:enriched_radiance"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070016"
+          type: "random"
+          table_id: 6032927876979573844L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070016"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070017"
+      x: 3.637d
+      y: 37.481d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070017"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:emerald"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070017"
+          type: "random"
+          table_id: 6032927876979573844L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070017"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070018"
+      x: 5.387d
+      y: 35.831d
+      shape: "octagon"
+      size: 1.5d
+      optional: false
+      dependencies: [
+        "53B0013000070009"
+        "53B0013000070017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070018"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:absolute_control_circuit"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070018"
+          type: "random"
+          table_id: 6032930164680415727L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070018"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000070018"
+          type: "random"
+          table_id: 6032929816574465805L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000070018"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:ultimate_induction_provider"
+          }
+          count: 2
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000070019"
+      x: 7.137d
+      y: 35.831d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070019"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:absolute_enriching_factory"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070019"
+          type: "random"
+          table_id: 6032927876979573844L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070019"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070020"
+      x: 8.888d
+      y: 35.831d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000070019"
+      ]
+      icon: {
+        count: 1
+        id: "mekanism_extras:absolute_enriching_factory"
+      }
+      tasks: [
+        {
+          id: "53B0014000070020"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "mekanism_extras:absolute_enriching_factory"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070020"
+          type: "random"
+          table_id: 6032927876979573844L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070020"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070021"
+      x: 10.638d
+      y: 35.831d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000070020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070021"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:absolute_universal_cable"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070021"
+          type: "random"
+          table_id: 6033062003000511237L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070021"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070022"
+      x: -8.612d
+      y: 39.131d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070022"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:shard_naquadah"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070022"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070022"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070023"
+      x: -8.612d
+      y: 40.781d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070023"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:clump_naquadah"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070023"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070023"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070024"
+      x: -8.612d
+      y: 42.431d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070024"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:dirty_dust_naquadah"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070024"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070024"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070025"
+      x: -8.612d
+      y: 44.081d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070025"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:crystal_naquadah"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070025"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070025"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070026"
+      x: 1.887d
+      y: 32.531d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000070008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070026"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:pressurized_reaction_chamber"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070026"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070026"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070027"
+      x: 1.887d
+      y: 30.881d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070027"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:netherite_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070027"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070027"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070028"
+      x: 1.887d
+      y: 29.231d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070028"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:enriched_thermonuclear"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070028"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070028"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070029"
+      x: 1.887d
+      y: 27.581d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070029"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:alloy_thermonuclear"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070029"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070029"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+        {
+          id: "53B001A000070029"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:alloy_thermonuclear"
+          }
+          count: 2
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000070030"
+      x: 1.887d
+      y: 25.931d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070030"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:enriched_shining"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070030"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070030"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070031"
+      x: 1.887d
+      y: 24.281d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070031"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:alloy_shining"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070031"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070031"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+        {
+          id: "53B001A000070031"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:alloy_shining"
+          }
+          count: 2
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000070032"
+      x: 1.887d
+      y: 22.631d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070032"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:enriched_spectrum"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070032"
+          type: "random"
+          table_id: 6033183684508017190L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070032"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070033"
+      x: 1.887d
+      y: 20.981d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070033"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:alloy_spectrum"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070033"
+          type: "random"
+          table_id: 6033139958561460384L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070033"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+        {
+          id: "53B0019000070033"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:absolute_induction_cell"
+          }
+          count: 2
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000070034"
+      x: 7.137d
+      y: 37.481d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070034"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:absolute_tier_installer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070034"
+          type: "random"
+          table_id: 6032927876979573844L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070034"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070035"
+      x: 7.137d
+      y: 39.131d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070035"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:absolute_logistical_transporter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070035"
+          type: "random"
+          table_id: 6032927876979573844L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070035"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070036"
+      x: 7.137d
+      y: 40.781d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070036"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:absolute_bin"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070036"
+          type: "random"
+          table_id: 6032927876979573844L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070036"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070037"
+      x: 10.638d
+      y: 34.181d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000070021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070037"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:absolute_energy_cube"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070037"
+          type: "random"
+          table_id: 6032930164680415727L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070037"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+        {
+          id: "53B0019000070037"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:absolute_induction_provider"
+          }
+          count: 2
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000070038"
+      x: 10.638d
+      y: 32.531d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000070037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070038"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:absolute_chemical_tank"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070038"
+          type: "random"
+          table_id: 6032927876979573844L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070038"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000070039"
+      x: 10.638d
+      y: 30.881d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000070038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000070039"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism_extras:absolute_pressurized_tube"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000070039"
+          type: "random"
+          table_id: 6032927876979573844L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000070039"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

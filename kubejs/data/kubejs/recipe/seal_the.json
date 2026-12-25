@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "kubejs:coupling_loop"
+    },
+    {
+      "item": "ars_nouveau:source_gem"
+    },
+    {
+      "item": "theurgy:alchemical_sulfur_gold"
+    },
+    {
+      "item": "theurgy:mercury_crystal"
+    }
+  ],
+  "result": {
+    "id": "kubejs:seal_the",
+    "count": 1
+  }
+}

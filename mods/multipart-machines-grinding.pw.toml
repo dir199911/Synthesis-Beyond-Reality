@@ -1,0 +1,12 @@
+filename = "mm_grinding-2.1-neoforge-1.21.1.jar"
+name = "Multipart Machines: Grinding"
+side = "both"
+
+[download]
+hash = "30d97b6d72a741c7e55ba570e904e32f2a8ec5f5"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 5686944
+project-id = 859298

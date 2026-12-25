@@ -1,0 +1,91 @@
+{
+  id: "53BAC761CBCF6A7A"
+  order_index: 240
+  icon: { count: 1, id: "avaritia:neutron_pile" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAF939D338B172"
+      type: "item"
+      item: { count: 1, id: "avaritia:neutron_pile" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BA19002406BE29"
+      type: "item"
+      item: { count: 1, id: "avaritia:neutron_nugget" }
+      count: 2
+      random_bonus: 2
+      weight: 18.0f
+    }
+    {
+      id: "53BAEA7577C7AC73"
+      type: "item"
+      item: { count: 1, id: "avaritia:diamond_lattice" }
+      count: 3
+      random_bonus: 3
+      weight: 15.0f
+    }
+    {
+      id: "53BAFF3B2C2AEFA5"
+      type: "item"
+      item: { count: 1, id: "avaritia:crystal_matrix_ingot" }
+      count: 2
+      random_bonus: 1
+      weight: 13.0f
+    }
+    {
+      id: "53BA37B1F02DB2EC"
+      type: "item"
+      item: { count: 1, id: "avaritia:refined_coal" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA4F5622182F3F"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_barrel" }
+      count: 1
+      random_bonus: 0
+      weight: 8.0f
+    }
+    {
+      id: "53BA5BFE721FEE97"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_tank" }
+      count: 1
+      random_bonus: 0
+      weight: 6.0f
+    }
+    {
+      id: "53BAC4830B946FBB"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_4" }
+      count: 1
+      random_bonus: 0
+      weight: 5.0f
+    }
+    {
+      id: "53BA745DDC58E67D"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
+      count: 1
+      random_bonus: 0
+      weight: 3.0f
+    }
+    {
+      id: "53BA62E657F3EC23"
+      type: "item"
+      item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+      count: 2
+      random_bonus: 2
+      weight: 2.0f
+    }
+  ]
+}

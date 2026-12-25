@@ -1,0 +1,122 @@
+{
+  "type": "modular_machinery_reborn:machine_recipe",
+  "machine": "kubejs:quantum_forge",
+  "time": 800,
+  "voidFailure": false,
+  "width": 172,
+  "height": 74,
+  "requirements": [
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:pillar_breath"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 6,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "avaritia:infinity_catalyst"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 26,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:resonant_crystal"
+        },
+        "count": 8
+      },
+      "position": {
+        "x": 46,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "output",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:pillar_breath"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 108,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "output",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "mekanism:creative_chemical_tank"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 128,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:energy_per_tick",
+      "mode": "input",
+      "amount": 6144,
+      "position": {
+        "x": 6,
+        "y": 34
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:source",
+      "mode": "input",
+      "source": 1000,
+      "position": {
+        "x": 44,
+        "y": 34
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:chemical",
+      "mode": "input",
+      "chemical": {
+        "chemical": "mekanismgenerators:fusion_fuel"
+      },
+      "amount": 1000,
+      "position": {
+        "x": 82,
+        "y": 34
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:fluid",
+      "mode": "input",
+      "fluid": {
+        "fluid": "minecraft:water",
+        "amount": 1000
+      },
+      "position": {
+        "x": 120,
+        "y": 34
+      }
+    }
+  ]
+}

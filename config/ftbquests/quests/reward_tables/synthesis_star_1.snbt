@@ -1,0 +1,91 @@
+{
+  id: "53B99BD055E4DC23"
+  order_index: 123
+  icon: { count: 1, id: "minecraft:nether_star" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA5E2B6DA76A52"
+      type: "item"
+      item: { count: 1, id: "minecraft:nether_star" }
+      count: 1
+      random_bonus: 1
+      weight: 20.0f
+    }
+    {
+      id: "53BA65402B793DB0"
+      type: "item"
+      item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+      count: 1
+      random_bonus: 1
+      weight: 18.0f
+    }
+    {
+      id: "53BAA1A06321E3D0"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 6
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BA1D6311856186"
+      type: "item"
+      item: { count: 1, id: "minecraft:blaze_rod" }
+      count: 6
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA8A1337961C60"
+      type: "item"
+      item: { count: 1, id: "minecraft:shulker_shell" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAB5E0206E4DB4"
+      type: "item"
+      item: { count: 1, id: "minecraft:netherite_scrap" }
+      count: 2
+      random_bonus: 2
+      weight: 8.0f
+    }
+    {
+      id: "53BA58CA40CA6477"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BA7E7B87C31AC6"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 6
+      random_bonus: 4
+      weight: 5.0f
+    }
+    {
+      id: "53BA919BB07101EE"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 12
+      random_bonus: 8
+      weight: 3.0f
+    }
+    {
+      id: "53BA5076818FF1F2"
+      type: "item"
+      item: { count: 1, id: "minecraft:crying_obsidian" }
+      count: 4
+      random_bonus: 4
+      weight: 2.0f
+    }
+  ]
+}

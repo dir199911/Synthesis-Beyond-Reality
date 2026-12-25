@@ -1,0 +1,91 @@
+{
+  id: "53B97306CE547BB2"
+  order_index: 212
+  icon: { count: 1, id: "mekanism:ultimate_induction_cell" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA16A9D0FB092A"
+      type: "item"
+      item: { count: 1, id: "avaritia:star_fuel_block" }
+      count: 2
+      random_bonus: 2
+      weight: 20.0f
+    }
+    {
+      id: "53BA926796747715"
+      type: "item"
+      item: { count: 1, id: "avaritia:compressed_chest" }
+      count: 4
+      random_bonus: 2
+      weight: 18.0f
+    }
+    {
+      id: "53BA865361F1CECC"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
+      count: 3
+      random_bonus: 2
+      weight: 15.0f
+    }
+    {
+      id: "53BA40596B399200"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
+      count: 2
+      random_bonus: 1
+      weight: 13.0f
+    }
+    {
+      id: "53BAC95F4665E161"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_tank" }
+      count: 4
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAA23EEAB90297"
+      type: "item"
+      item: { count: 1, id: "mekanism:elite_induction_cell" }
+      count: 4
+      random_bonus: 2
+      weight: 8.0f
+    }
+    {
+      id: "53BAA59D10A3B46F"
+      type: "item"
+      item: { count: 1, id: "mekanism:elite_induction_provider" }
+      count: 4
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BA818B23F02A74"
+      type: "item"
+      item: { count: 1, id: "mekanism:ultimate_induction_provider" }
+      count: 1
+      random_bonus: 0
+      weight: 5.0f
+    }
+    {
+      id: "53BA57A10C00E44F"
+      type: "item"
+      item: { count: 1, id: "mekanism:ultimate_induction_cell" }
+      count: 1
+      random_bonus: 0
+      weight: 3.0f
+    }
+    {
+      id: "53BAD23C81DD41E9"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_omega_tier" }
+      count: 1
+      random_bonus: 0
+      weight: 2.0f
+    }
+  ]
+}

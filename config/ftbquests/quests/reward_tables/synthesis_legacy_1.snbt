@@ -1,0 +1,91 @@
+{
+  id: "53B9FF0C9C719227"
+  order_index: 119
+  icon: { count: 1, id: "enigmaticlegacyplus:astral_dust" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAEB7362254E07"
+      type: "item"
+      item: { count: 1, id: "enigmaticlegacyplus:astral_dust" }
+      count: 2
+      random_bonus: 2
+      weight: 20.0f
+    }
+    {
+      id: "53BA7931F84EE5BB"
+      type: "item"
+      item: { count: 1, id: "enigmaticlegacyplus:evil_essence" }
+      count: 2
+      random_bonus: 2
+      weight: 18.0f
+    }
+    {
+      id: "53BA77A44B0540BD"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 10
+      random_bonus: 8
+      weight: 15.0f
+    }
+    {
+      id: "53BA634FF82BF7F5"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 3
+      random_bonus: 3
+      weight: 13.0f
+    }
+    {
+      id: "53BA5E473B784F2F"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA49C6065A7A42"
+      type: "item"
+      item: { count: 1, id: "minecraft:netherite_scrap" }
+      count: 1
+      random_bonus: 2
+      weight: 8.0f
+    }
+    {
+      id: "53BA1E83503A952E"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BA96B5385638E1"
+      type: "item"
+      item: { count: 1, id: "minecraft:ghast_tear" }
+      count: 2
+      random_bonus: 2
+      weight: 5.0f
+    }
+    {
+      id: "53BA62002F5F00C1"
+      type: "item"
+      item: { count: 1, id: "minecraft:blaze_rod" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BA001E0C057D7C"
+      type: "item"
+      item: { count: 1, id: "minecraft:obsidian" }
+      count: 6
+      random_bonus: 6
+      weight: 2.0f
+    }
+  ]
+}

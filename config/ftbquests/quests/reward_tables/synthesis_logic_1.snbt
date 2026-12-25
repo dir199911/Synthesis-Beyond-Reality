@@ -1,0 +1,91 @@
+{
+  id: "53B9CB4F712B01F6"
+  order_index: 104
+  icon: { count: 1, id: "integrateddynamics:crystalized_menril_chunk" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA104573594432"
+      type: "item"
+      item: { count: 1, id: "integrateddynamics:crystalized_menril_chunk" }
+      count: 8
+      random_bonus: 8
+      weight: 20.0f
+    }
+    {
+      id: "53BAB33CE0B09DE2"
+      type: "item"
+      item: { count: 1, id: "integrateddynamics:crystalized_chorus_chunk" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BA04BFF9AEACC6"
+      type: "item"
+      item: { count: 1, id: "integrateddynamics:cable" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BA94BBB6166F31"
+      type: "item"
+      item: { count: 1, id: "integrateddynamics:variable" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA2E51F07F74FC"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA051176737381"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BAF7A3B0ABF67B"
+      type: "item"
+      item: { count: 1, id: "minecraft:glowstone_dust" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BA2EA2E5A9831C"
+      type: "item"
+      item: { count: 1, id: "minecraft:chorus_fruit" }
+      count: 4
+      random_bonus: 4
+      weight: 5.0f
+    }
+    {
+      id: "53BA47C461DA177F"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BA218CC0D664AB"
+      type: "item"
+      item: { count: 1, id: "minecraft:lapis_lazuli" }
+      count: 6
+      random_bonus: 6
+      weight: 2.0f
+    }
+  ]
+}

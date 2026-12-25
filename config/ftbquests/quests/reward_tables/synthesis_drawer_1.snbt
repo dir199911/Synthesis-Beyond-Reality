@@ -1,0 +1,91 @@
+{
+  id: "53B9E50B1F052784"
+  order_index: 22
+  icon: { count: 1, id: "functionalstorage:copper_upgrade" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA12C0E3D67B96"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BA7B03D081D47E"
+      type: "item"
+      item: { count: 1, id: "minecraft:copper_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BADC1B3CD9755D"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 15.0f
+    }
+    {
+      id: "53BA8E673404F32F"
+      type: "item"
+      item: { count: 1, id: "minecraft:obsidian" }
+      count: 2
+      random_bonus: 2
+      weight: 13.0f
+    }
+    {
+      id: "53BABBA8C512F779"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA46E0B75DB9A1"
+      type: "item"
+      item: { count: 1, id: "functionalstorage:copper_upgrade" }
+      count: 1
+      random_bonus: 1
+      weight: 8.0f
+    }
+    {
+      id: "53BA07E8DC685868"
+      type: "item"
+      item: { count: 1, id: "functionalstorage:void_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 6.0f
+    }
+    {
+      id: "53BA3AB1565C097B"
+      type: "item"
+      item: { count: 1, id: "functionalstorage:puller_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 5.0f
+    }
+    {
+      id: "53BA6CEAC85586B5"
+      type: "item"
+      item: { count: 1, id: "functionalstorage:pusher_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 3.0f
+    }
+    {
+      id: "53BA70C5C58C0192"
+      type: "item"
+      item: { count: 1, id: "functionalstorage:redstone_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 2.0f
+    }
+  ]
+}

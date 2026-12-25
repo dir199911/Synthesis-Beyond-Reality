@@ -1,0 +1,91 @@
+{
+  id: "53B980DEA4A71FBA"
+  order_index: 71
+  icon: { count: 1, id: "naturesaura:infused_iron" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA40C989A17347"
+      type: "item"
+      item: { count: 1, id: "naturesaura:infused_iron" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BAF1CF176DE785"
+      type: "item"
+      item: { count: 1, id: "naturesaura:tainted_gold" }
+      count: 3
+      random_bonus: 3
+      weight: 18.0f
+    }
+    {
+      id: "53BAFA85497C1058"
+      type: "item"
+      item: { count: 1, id: "naturesaura:gold_leaf" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BA77ED62C9C37D"
+      type: "item"
+      item: { count: 1, id: "naturesaura:gold_fiber" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BA63B2101D82F5"
+      type: "item"
+      item: { count: 1, id: "naturesaura:infused_stone" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA33CC9FD6B4B4"
+      type: "item"
+      item: { count: 1, id: "naturesaura:ancient_log" }
+      count: 6
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BAB849D2FA8E47"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BA67FCACA586B9"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 5.0f
+    }
+    {
+      id: "53BAFA807FB8102F"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 2
+      random_bonus: 2
+      weight: 3.0f
+    }
+    {
+      id: "53BAD80AB6EB6678"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 2.0f
+    }
+  ]
+}

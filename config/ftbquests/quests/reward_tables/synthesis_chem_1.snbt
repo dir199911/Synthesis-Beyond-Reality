@@ -1,0 +1,91 @@
+{
+  id: "53B96BF7234A5111"
+  order_index: 143
+  icon: { count: 1, id: "mekanism:hdpe_pellet" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAA36453097134"
+      type: "item"
+      item: { count: 1, id: "mekanism:fluorite_gem" }
+      count: 8
+      random_bonus: 8
+      weight: 20.0f
+    }
+    {
+      id: "53BA72C2CFD8ADDD"
+      type: "item"
+      item: { count: 1, id: "mekanism:dust_sulfur" }
+      count: 8
+      random_bonus: 8
+      weight: 18.0f
+    }
+    {
+      id: "53BAA0C8672C74F8"
+      type: "item"
+      item: { count: 1, id: "mekanism:dust_lithium" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BA60CF432BCFBB"
+      type: "item"
+      item: { count: 1, id: "mekanism:salt" }
+      count: 10
+      random_bonus: 10
+      weight: 13.0f
+    }
+    {
+      id: "53BAEBB174CA428E"
+      type: "item"
+      item: { count: 1, id: "mekanism:substrate" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA3AA87A24952B"
+      type: "item"
+      item: { count: 1, id: "mekanism:hdpe_pellet" }
+      count: 8
+      random_bonus: 8
+      weight: 8.0f
+    }
+    {
+      id: "53BAFC7EB6078755"
+      type: "item"
+      item: { count: 1, id: "mekanism:hdpe_sheet" }
+      count: 3
+      random_bonus: 3
+      weight: 6.0f
+    }
+    {
+      id: "53BAB4EF1B5E9B42"
+      type: "item"
+      item: { count: 1, id: "mekanism:hdpe_rod" }
+      count: 4
+      random_bonus: 4
+      weight: 5.0f
+    }
+    {
+      id: "53BA42C688BFA5D2"
+      type: "item"
+      item: { count: 1, id: "mekanism:alloy_reinforced" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BA816519757527"
+      type: "item"
+      item: { count: 1, id: "mekanism:enriched_diamond" }
+      count: 4
+      random_bonus: 4
+      weight: 2.0f
+    }
+  ]
+}

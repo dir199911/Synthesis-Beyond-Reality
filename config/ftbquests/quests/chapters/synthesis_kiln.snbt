@@ -1,0 +1,931 @@
+{
+  id: "53B0012000000008"
+  filename: "synthesis_kiln"
+  group: "53B0011000000001"
+  order_index: 7
+  icon: {
+    count: 1
+    id: "ironfurnaces:iron_furnace"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_kiln.png"
+      x: 0.118d
+      y: -0.387d
+      width: 24.966d
+      height: 18.151d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_kiln.png"
+      x: 0.118d
+      y: -5.941d
+      width: 22.16d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000007001"
+      x: -6.908d
+      y: 1.038d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000007001"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:copper_furnace"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007001"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007001"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007002"
+      x: -5.158d
+      y: 1.038d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000007001"
+      ]
+      icon: {
+        count: 1
+        id: "ironfurnaces:copper_furnace"
+      }
+      tasks: [
+        {
+          id: "53B0014000007002"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "ironfurnaces:copper_furnace"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007002"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007002"
+          type: "xp"
+          xp: 5
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007003"
+      x: -3.408d
+      y: 1.038d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000007002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007003"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:hopper"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 3L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007003"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007003"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007004"
+      x: -1.658d
+      y: 1.038d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000007003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007004"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:smooth_stone"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007004"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007004"
+          type: "xp"
+          xp: 25
+          team_reward: false
+        }
+        {
+          id: "53B0016000007004"
+          type: "random"
+          table_id: 6033124932641608297L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000007005"
+      x: 0.092d
+      y: 1.038d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000007004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007005"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:iron_furnace"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007005"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007005"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007006"
+      x: 1.842d
+      y: 1.038d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000007005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007006"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:item_copy"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007006"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007006"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007007"
+      x: 3.592d
+      y: 1.038d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000007006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007007"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:augment_fuel"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007007"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007007"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007008"
+      x: 5.342d
+      y: 1.038d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000007007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007008"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:augment_speed"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007008"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007008"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007009"
+      x: 7.092d
+      y: 1.038d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000007008"
+      ]
+      icon: {
+        count: 1
+        id: "ironfurnaces:iron_furnace"
+      }
+      tasks: [
+        {
+          id: "53B0014000007009"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "ironfurnaces:iron_furnace"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007009"
+          type: "random"
+          table_id: 6033061142069906105L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007009"
+          type: "xp"
+          xp: 25
+          team_reward: false
+        }
+        {
+          id: "53B0016000007009"
+          type: "random"
+          table_id: 6033124932641608297L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000007010"
+      x: -5.158d
+      y: -1.437d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007010"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:upgrade_copper"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007010"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007010"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007011"
+      x: -3.408d
+      y: -1.437d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007011"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:upgrade_iron2"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007011"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007011"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007012"
+      x: -1.658d
+      y: -1.437d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007012"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:silver_furnace"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007012"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007012"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007013"
+      x: 0.092d
+      y: -1.437d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007013"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:gold_furnace"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007013"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007013"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007014"
+      x: 1.842d
+      y: -1.437d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007014"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:diamond_furnace"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007014"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007014"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007015"
+      x: 3.592d
+      y: -3.087d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007015"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:crystal_furnace"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007015"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007015"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007016"
+      x: 3.592d
+      y: -1.437d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007016"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:emerald_furnace"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007016"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007016"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007017"
+      x: 5.342d
+      y: -2.262d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007015"
+        "53B0013000007016"
+      ]
+      dependency_requirement: "one_completed"
+      tasks: [
+        {
+          id: "53B0014000007017"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:obsidian_furnace"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007017"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007017"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007018"
+      x: 0.092d
+      y: 3.512d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007018"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:augment_blasting"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007018"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007018"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007019"
+      x: 1.842d
+      y: 3.512d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007019"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:augment_smoking"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007019"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007019"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007020"
+      x: 3.592d
+      y: 3.512d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007020"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:augment_generator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007020"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007020"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007021"
+      x: 5.342d
+      y: 3.512d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007021"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:augment_factory"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007021"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007021"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007022"
+      x: 1.842d
+      y: 5.163d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007022"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:heater"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007022"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007022"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000007023"
+      x: 3.592d
+      y: 5.163d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000007022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000007023"
+          type: "item"
+          item: {
+            count: 1
+            id: "ironfurnaces:item_heater"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000007023"
+          type: "random"
+          table_id: 6033058644169432810L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000007023"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

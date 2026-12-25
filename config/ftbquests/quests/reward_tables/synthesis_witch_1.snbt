@@ -1,0 +1,91 @@
+{
+  id: "53B9820193380FD0"
+  order_index: 79
+  icon: { count: 1, id: "enchanted:attuned_stone" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA03FAC70029B7"
+      type: "item"
+      item: { count: 1, id: "enchanted:attuned_stone" }
+      count: 1
+      random_bonus: 1
+      weight: 20.0f
+    }
+    {
+      id: "53BA0C87D01D8889"
+      type: "item"
+      item: { count: 1, id: "enchanted:mutandis" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BA2425439484CE"
+      type: "item"
+      item: { count: 1, id: "enchanted:wood_ash" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BAEE33DEBE778E"
+      type: "item"
+      item: { count: 1, id: "enchanted:foul_fume" }
+      count: 2
+      random_bonus: 2
+      weight: 13.0f
+    }
+    {
+      id: "53BA5A0265ECE02F"
+      type: "item"
+      item: { count: 1, id: "enchanted:oil_of_vitriol" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA1C53C5A9EC5F"
+      type: "item"
+      item: { count: 1, id: "enchanted:happenstance_oil" }
+      count: 1
+      random_bonus: 1
+      weight: 8.0f
+    }
+    {
+      id: "53BA3DD89B6EAEB0"
+      type: "item"
+      item: { count: 1, id: "minecraft:glowstone_dust" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BA649EAC2ADF65"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 6
+      weight: 5.0f
+    }
+    {
+      id: "53BA15FBECBA114F"
+      type: "item"
+      item: { count: 1, id: "minecraft:blaze_rod" }
+      count: 2
+      random_bonus: 2
+      weight: 3.0f
+    }
+    {
+      id: "53BA638CB2710B09"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 2
+      random_bonus: 2
+      weight: 2.0f
+    }
+  ]
+}

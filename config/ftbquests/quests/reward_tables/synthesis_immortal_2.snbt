@@ -1,0 +1,91 @@
+{
+  id: "53B915F112BB6759"
+  order_index: 210
+  icon: { count: 1, id: "minecraft:totem_of_undying" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA133E30001DFC"
+      type: "item"
+      item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+      count: 5
+      random_bonus: 3
+      weight: 14.0f
+    }
+    {
+      id: "53BAD701EADFB8ED"
+      type: "item"
+      item: { count: 1, id: "minecraft:totem_of_undying" }
+      count: 1
+      random_bonus: 0
+      weight: 14.0f
+    }
+    {
+      id: "53BA77720EFA8E45"
+      type: "item"
+      item: { count: 1, id: "avaritia:compressed_chest" }
+      count: 3
+      random_bonus: 2
+      weight: 13.0f
+    }
+    {
+      id: "53BA1C4C02FE43BC"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_chest" }
+      count: 2
+      random_bonus: 2
+      weight: 12.0f
+    }
+    {
+      id: "53BA75BE079EAD72"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_tank" }
+      count: 4
+      random_bonus: 2
+      weight: 11.0f
+    }
+    {
+      id: "53BA6D54B7EFF03C"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:everlasting_upgrade" }
+      count: 2
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BAD5D4BFD47ABE"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:inception_upgrade" }
+      count: 2
+      random_bonus: 1
+      weight: 9.0f
+    }
+    {
+      id: "53BAE8A34BF7B270"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
+      count: 2
+      random_bonus: 2
+      weight: 7.0f
+    }
+    {
+      id: "53BA8F39BABA53A3"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
+      count: 2
+      random_bonus: 1
+      weight: 6.0f
+    }
+    {
+      id: "53BA610C063EDA57"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_omega_tier" }
+      count: 1
+      random_bonus: 0
+      weight: 4.0f
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DAD",
+    "MPM",
+    "DCD"
+  ],
+  "key": {
+    "D": {
+      "item": "forbidden_arcanus:deorum_ingot"
+    },
+    "A": {
+      "item": "forbidden_arcanus:aureal_bottle"
+    },
+    "M": {
+      "item": "forbidden_arcanus:mundabitur_dust"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "C": {
+      "item": "forbidden_arcanus:arcane_crystal_dust"
+    }
+  },
+  "result": {
+    "id": "forbidden_arcanus:divine_pact",
+    "count": 1
+  }
+}

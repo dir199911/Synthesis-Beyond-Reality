@@ -1,0 +1,91 @@
+{
+  id: "53B9A58B24D4DF02"
+  order_index: 91
+  icon: { count: 1, id: "ae2:blank_pattern" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA252E674DB764"
+      type: "item"
+      item: { count: 1, id: "ae2:logic_processor" }
+      count: 3
+      random_bonus: 3
+      weight: 14.0f
+    }
+    {
+      id: "53BA68C38003B3DA"
+      type: "item"
+      item: { count: 1, id: "ae2:calculation_processor" }
+      count: 3
+      random_bonus: 3
+      weight: 14.0f
+    }
+    {
+      id: "53BA49F97C6931C1"
+      type: "item"
+      item: { count: 1, id: "ae2:engineering_processor" }
+      count: 3
+      random_bonus: 3
+      weight: 13.0f
+    }
+    {
+      id: "53BAEBC75A0FB4F2"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_covered_cable" }
+      count: 6
+      random_bonus: 6
+      weight: 12.0f
+    }
+    {
+      id: "53BA333C778BE2EB"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_smart_cable" }
+      count: 6
+      random_bonus: 6
+      weight: 11.0f
+    }
+    {
+      id: "53BAA081AFC4CA0C"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_covered_dense_cable" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BAE2C0A6D1CDDF"
+      type: "item"
+      item: { count: 1, id: "ae2:blank_pattern" }
+      count: 6
+      random_bonus: 6
+      weight: 9.0f
+    }
+    {
+      id: "53BA33194C28283A"
+      type: "item"
+      item: { count: 1, id: "ae2:annihilation_core" }
+      count: 2
+      random_bonus: 2
+      weight: 7.0f
+    }
+    {
+      id: "53BA1677F8011EBA"
+      type: "item"
+      item: { count: 1, id: "ae2:formation_core" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BA93B5B789E674"
+      type: "item"
+      item: { count: 1, id: "ae2:cable_anchor" }
+      count: 12
+      random_bonus: 12
+      weight: 4.0f
+    }
+  ]
+}

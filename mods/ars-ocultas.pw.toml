@@ -1,0 +1,12 @@
+filename = "ars_ocultas-1.21.1-2.6.2.jar"
+name = "Ars Ocultas"
+side = "both"
+
+[download]
+hash = "de39ec2ee0503e3f938bb167565414d16314d26c"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9305372
+project-id = 907843

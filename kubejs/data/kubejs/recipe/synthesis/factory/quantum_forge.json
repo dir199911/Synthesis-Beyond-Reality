@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDE",
+    "FGF"
+  ],
+  "key": {
+    "A": {
+      "item": "modern_industrialization:quantum_circuit"
+    },
+    "B": {
+      "item": "kubejs:star_chart"
+    },
+    "C": {
+      "item": "kubejs:pressure_bridge"
+    },
+    "D": {
+      "item": "kubejs:guardian_plate"
+    },
+    "E": {
+      "item": "kubejs:flux_stator"
+    },
+    "F": {
+      "item": "mekanism:pellet_polonium"
+    },
+    "G": {
+      "item": "mekanismgenerators:fusion_reactor_controller"
+    }
+  },
+  "result": {
+    "id": "modular_machinery_reborn:controller",
+    "count": 1,
+    "components": {
+      "modular_machinery_reborn:machine": "kubejs:quantum_forge"
+    }
+  }
+}

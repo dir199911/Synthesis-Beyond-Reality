@@ -1,0 +1,42 @@
+{
+  "registryName": "kubejs:quantum_forge",
+  "localizedName": "Квантовая кузница",
+  "color": "#ffbb84ff",
+  "controller": {
+    "missing_structure": "kubejs:controller/quantum_forge_rest",
+    "idle": "kubejs:controller/quantum_forge_rest",
+    "running": "kubejs:controller/quantum_forge_lit",
+    "errored": "kubejs:controller/quantum_forge_fault",
+    "paused": "kubejs:controller/quantum_forge_rest"
+  },
+  "structure": {
+    "pattern": [
+      [
+        "ccccc",
+        "cctcc",
+        "ccccc"
+      ],
+      [
+        "cimoc",
+        "a   g",
+        "ceqwc"
+      ],
+      [
+        "cqqqc",
+        "qtqtq",
+        "cqqqc"
+      ]
+    ],
+    "keys": {
+      "c": "modular_machinery_reborn:casing_reinforced",
+      "q": "ae2:quartz_glass",
+      "i": "modular_machinery_reborn:inputbus_reinforced",
+      "o": "modular_machinery_reborn:outputbus_reinforced",
+      "a": "modular_machinery_reborn_ars:sourceinputhatch_reinforced",
+      "g": "modular_machinery_reborn_mekanism:chemicalinputhatch_reinforced",
+      "w": "modular_machinery_reborn:fluidinputhatch_reinforced",
+      "e": "modular_machinery_reborn:energyinputhatch_big",
+      "t": "mekanism:steel_casing"
+    }
+  }
+}

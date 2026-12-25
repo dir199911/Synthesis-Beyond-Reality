@@ -1,0 +1,91 @@
+{
+  id: "53BA0B67641E3B8A"
+  order_index: 246
+  icon: { count: 1, id: "draconicevolution:draconium_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA8EAF8F0BAD59"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:draconium_dust" }
+      count: 8
+      random_bonus: 8
+      weight: 20.0f
+    }
+    {
+      id: "53BA542106A418C7"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:draconium_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 18.0f
+    }
+    {
+      id: "53BACC3C5BDC6355"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:draconium_core" }
+      count: 2
+      random_bonus: 2
+      weight: 15.0f
+    }
+    {
+      id: "53BA3CE513561D2F"
+      type: "item"
+      item: { count: 1, id: "minecraft:nether_star" }
+      count: 1
+      random_bonus: 1
+      weight: 13.0f
+    }
+    {
+      id: "53BACFF6808B7462"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 8
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA85E53272C1DE"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 8
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BA7F4C4BF28A4B"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 8
+      random_bonus: 8
+      weight: 6.0f
+    }
+    {
+      id: "53BAAB8781B040C2"
+      type: "item"
+      item: { count: 1, id: "minecraft:obsidian" }
+      count: 12
+      random_bonus: 8
+      weight: 5.0f
+    }
+    {
+      id: "53BA28097D95A7B9"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 16
+      random_bonus: 16
+      weight: 3.0f
+    }
+    {
+      id: "53BA32F434E6CD7F"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 16
+      random_bonus: 8
+      weight: 2.0f
+    }
+  ]
+}

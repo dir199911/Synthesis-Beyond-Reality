@@ -1,0 +1,12 @@
+filename = "entityculling-neoforge-1.12.3-mc1.21.1.jar"
+name = "Entity Culling Fabric/Forge"
+side = "client"
+
+[download]
+hash = "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10144400
+project-id = 448233

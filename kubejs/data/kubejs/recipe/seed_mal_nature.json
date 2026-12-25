@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "kubejs:seal_mal"
+    },
+    {
+      "item": "kubejs:seal_nature"
+    },
+    {
+      "item": "kubejs:resonant_lens"
+    }
+  ],
+  "result": {
+    "id": "kubejs:seed_mal_nature",
+    "count": 1
+  }
+}

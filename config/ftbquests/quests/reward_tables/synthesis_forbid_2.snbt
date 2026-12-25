@@ -1,0 +1,91 @@
+{
+  id: "53B9CADC081F9E69"
+  order_index: 82
+  icon: { count: 1, id: "forbidden_arcanus:arcane_crystal" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA4932FBC6BF01"
+      type: "item"
+      item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }
+      count: 4
+      random_bonus: 4
+      weight: 14.0f
+    }
+    {
+      id: "53BAF4FC7A514CA6"
+      type: "item"
+      item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }
+      count: 6
+      random_bonus: 6
+      weight: 14.0f
+    }
+    {
+      id: "53BA60E34B332A9E"
+      type: "item"
+      item: { count: 1, id: "forbidden_arcanus:mundabitur_dust" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BAA14CEBD04732"
+      type: "item"
+      item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 12.0f
+    }
+    {
+      id: "53BAD432A5AFE89F"
+      type: "item"
+      item: { count: 1, id: "forbidden_arcanus:corrupti_dust" }
+      count: 3
+      random_bonus: 3
+      weight: 11.0f
+    }
+    {
+      id: "53BAE8FB358EB1E3"
+      type: "item"
+      item: { count: 1, id: "forbidden_arcanus:rune" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA97F9B0731B3C"
+      type: "item"
+      item: { count: 1, id: "forbidden_arcanus:xpetrified_orb" }
+      count: 4
+      random_bonus: 4
+      weight: 9.0f
+    }
+    {
+      id: "53BA2CB86A2AC143"
+      type: "item"
+      item: { count: 1, id: "forbidden_arcanus:soul" }
+      count: 2
+      random_bonus: 2
+      weight: 7.0f
+    }
+    {
+      id: "53BAED077E4E44A2"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BA5D436DCA508D"
+      type: "item"
+      item: { count: 1, id: "minecraft:obsidian" }
+      count: 4
+      random_bonus: 4
+      weight: 4.0f
+    }
+  ]
+}

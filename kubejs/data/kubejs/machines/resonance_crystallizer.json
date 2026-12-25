@@ -1,0 +1,41 @@
+{
+  "registryName": "kubejs:resonance_crystallizer",
+  "localizedName": "Резонансный кристаллизатор",
+  "color": "#ff57cce4",
+  "controller": {
+    "missing_structure": "kubejs:controller/resonance_crystallizer_rest",
+    "idle": "kubejs:controller/resonance_crystallizer_rest",
+    "running": "kubejs:controller/resonance_crystallizer_lit",
+    "errored": "kubejs:controller/resonance_crystallizer_fault",
+    "paused": "kubejs:controller/resonance_crystallizer_rest"
+  },
+  "structure": {
+    "pattern": [
+      [
+        "ccc",
+        "ccc",
+        "ccc"
+      ],
+      [
+        "imo",
+        "s g",
+        "cec"
+      ],
+      [
+        "rqr",
+        "qcq",
+        "rqr"
+      ]
+    ],
+    "keys": {
+      "c": "modular_machinery_reborn:casing_plain",
+      "r": "modular_machinery_reborn:casing_reinforced",
+      "q": "ae2:quartz_glass",
+      "i": "modular_machinery_reborn:inputbus_small",
+      "o": "modular_machinery_reborn:outputbus_small",
+      "s": "modular_machinery_reborn_ars:sourceinputhatch_small",
+      "g": "modular_machinery_reborn_mekanism:chemicalinputhatch_small",
+      "e": "modular_machinery_reborn:energyinputhatch_small"
+    }
+  }
+}

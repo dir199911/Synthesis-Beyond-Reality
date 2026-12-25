@@ -1,0 +1,91 @@
+{
+  id: "53B96DF4406FCB3D"
+  order_index: 203
+  icon: { count: 1, id: "avaritia:compressed_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA9B382BDED6D6"
+      type: "item"
+      item: { count: 1, id: "avaritia:compressed_chest" }
+      count: 2
+      random_bonus: 2
+      weight: 20.0f
+    }
+    {
+      id: "53BA4AF7EE5D7048"
+      type: "item"
+      item: { count: 1, id: "avaritia:star_fuel" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BAA65A1F79231A"
+      type: "item"
+      item: { count: 1, id: "avaritia:refined_coal" }
+      count: 16
+      random_bonus: 16
+      weight: 15.0f
+    }
+    {
+      id: "53BAC29C8085116E"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_tank" }
+      count: 2
+      random_bonus: 2
+      weight: 13.0f
+    }
+    {
+      id: "53BA2F7241D16FB3"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_barrel" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAFFB46815DD90"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_chest" }
+      count: 2
+      random_bonus: 2
+      weight: 8.0f
+    }
+    {
+      id: "53BA958462508794"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
+      count: 2
+      random_bonus: 1
+      weight: 6.0f
+    }
+    {
+      id: "53BA8E68AA1407DB"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
+      count: 1
+      random_bonus: 1
+      weight: 5.0f
+    }
+    {
+      id: "53BA2EB6CD899D50"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:inception_upgrade" }
+      count: 1
+      random_bonus: 1
+      weight: 3.0f
+    }
+    {
+      id: "53BA5BE3D332B1B7"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_omega_tier" }
+      count: 1
+      random_bonus: 0
+      weight: 2.0f
+    }
+  ]
+}

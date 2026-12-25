@@ -1,0 +1,91 @@
+{
+  id: "53B9AE17F5F210F5"
+  order_index: 171
+  icon: { count: 1, id: "draconicevolution:awakened_draconium_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 4
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA7731F691BC42"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:draconium_ingot" }
+      count: 10
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA754A56F0100D"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:draconium_dust" }
+      count: 12
+      random_bonus: 12
+      weight: 10.0f
+    }
+    {
+      id: "53BA81A20085C072"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:draconium_core" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BA0EFC83394182"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:wyvern_core" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BA2ECA503352E0"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:awakened_draconium_dust" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA3B4254C681C3"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:awakened_draconium_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA54C3625FFBD1"
+      type: "item"
+      item: { count: 1, id: "minecraft:nether_star" }
+      count: 2
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BA592093504E33"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA8933B2A4C55F"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_4" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BA6AD27F18BA41"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_tank" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+  ]
+}

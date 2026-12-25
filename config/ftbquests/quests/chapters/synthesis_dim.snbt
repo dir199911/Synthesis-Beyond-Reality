@@ -1,0 +1,1481 @@
+{
+  id: "53B0012000000059"
+  filename: "synthesis_dim"
+  group: "53B0011000000006"
+  order_index: 8
+  icon: {
+    count: 1
+    id: "rftoolsdim:dimension_builder"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_dim.png"
+      x: 0.138d
+      y: -1.08d
+      width: 31.145d
+      height: 29.65d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_dim.png"
+      x: 0.138d
+      y: -11.562d
+      width: 28.338d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000058001"
+      x: -9.487d
+      y: -0.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000058001"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsbase:dimensionalshard"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058001"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058001"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058002"
+      x: -7.738d
+      y: -0.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000058001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058002"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsbase:machine_frame"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058002"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058003"
+      x: -5.988d
+      y: -0.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000058002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058003"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:enscriber"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058003"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058003"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058004"
+      x: -4.238d
+      y: -0.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000058003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058004"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:empty_dimension_tab"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058004"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058005"
+      x: -2.488d
+      y: -0.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000058004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058005"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:realized_dimension_tab"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058005"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058005"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058006"
+      x: -0.738d
+      y: -2.13d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000058005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058006"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:dimension_builder"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058006"
+          type: "random"
+          table_id: 6032876554134255450L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058006"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058007"
+      x: 1.012d
+      y: -2.13d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000058006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058007"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:dimension_monitor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058007"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058007"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058008"
+      x: 2.762d
+      y: -2.13d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000058007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058008"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:phased_field_generator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058008"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058008"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058009"
+      x: -0.738d
+      y: 1.17d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000058005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058009"
+          type: "item"
+          item: {
+            count: 1
+            id: "enigmaticlegacyplus:recall_potion"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058009"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058009"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058010"
+      x: 1.012d
+      y: 1.17d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000058009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058010"
+          type: "item"
+          item: {
+            count: 1
+            id: "ae2:quartz_glass"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058010"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058010"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058011"
+      x: 4.512d
+      y: -0.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000058008"
+        "53B0013000058010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058011"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:survey_key"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058011"
+          type: "random"
+          table_id: 6032876554134255450L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058011"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000058011"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000058012"
+      x: 6.262d
+      y: -0.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000058011"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:map"
+      }
+      tasks: [
+        {
+          id: "53B0014000058012"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058012"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000058013"
+      x: 8.012d
+      y: -0.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000058012"
+      ]
+      icon: {
+        count: 1
+        id: "rftoolsdim:dimension_builder"
+      }
+      tasks: [
+        {
+          id: "53B0014000058013"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "rftoolsdim:dimension_builder"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058013"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058013"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058014"
+      x: 9.763d
+      y: -0.48d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000058013"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:map"
+      }
+      tasks: [
+        {
+          id: "53B0014000058014"
+          type: "checkmark"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058014"
+          type: "random"
+          table_id: 6032996732617740477L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000058015"
+      x: -5.988d
+      y: -2.13d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058015"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:common_lost_knowledge"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058015"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058015"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058016"
+      x: -5.988d
+      y: -3.78d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058016"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:researcher"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058016"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058016"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058017"
+      x: -5.988d
+      y: -5.43d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058017"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:knowledge_holder"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058017"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058017"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058018"
+      x: -5.988d
+      y: -7.08d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058018"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:dimlet_workbench"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058018"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058018"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058019"
+      x: -5.988d
+      y: -8.73d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058019"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:empty_dimlet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058019"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058019"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058020"
+      x: -4.238d
+      y: 1.17d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058020"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:part_memory_0"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058020"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058020"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058021"
+      x: -4.238d
+      y: 2.82d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058021"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:part_energy_0"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058021"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058021"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058022"
+      x: -4.238d
+      y: 4.47d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058022"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:common_essence"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058022"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058022"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058023"
+      x: -4.238d
+      y: 6.12d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058023"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:rare_essence"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058023"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058023"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058024"
+      x: -4.238d
+      y: 7.77d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058024"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:part_memory_2"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058024"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058024"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058025"
+      x: -4.238d
+      y: 9.42d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058025"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:part_energy_2"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058025"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058025"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058026"
+      x: 1.012d
+      y: -3.78d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058026"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:block_absorber"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058026"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058026"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058027"
+      x: 1.012d
+      y: -5.43d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058027"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:empty_block_dimlet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058027"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058027"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058028"
+      x: 1.012d
+      y: -7.08d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058028"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:block_dimlet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058028"
+          type: "random"
+          table_id: 6032876554134255450L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058028"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058029"
+      x: 4.512d
+      y: -2.13d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058029"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:biome_absorber"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058029"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058029"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058030"
+      x: 4.512d
+      y: -3.78d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058030"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:empty_biome_dimlet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058030"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058030"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058031"
+      x: 4.512d
+      y: -5.43d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058031"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:biome_dimlet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058031"
+          type: "random"
+          table_id: 6032876554134255450L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058031"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058032"
+      x: 4.512d
+      y: 1.17d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058032"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:fluid_absorber"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058032"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058032"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058033"
+      x: 4.512d
+      y: 2.82d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058033"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:empty_fluid_dimlet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058033"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058033"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058034"
+      x: 4.512d
+      y: 4.47d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058034"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:fluid_dimlet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058034"
+          type: "random"
+          table_id: 6032876554134255450L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058034"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058035"
+      x: 8.012d
+      y: -2.13d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058035"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:structure_absorber"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058035"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058035"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058036"
+      x: 8.012d
+      y: -3.78d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058036"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:structure_dimlet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058036"
+          type: "random"
+          table_id: 6032876554134255450L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058036"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058037"
+      x: 9.763d
+      y: 1.17d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058037"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:activity_probe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058037"
+          type: "random"
+          table_id: 6032938594916748460L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058037"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000058038"
+      x: 9.763d
+      y: 2.82d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000058037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000058038"
+          type: "item"
+          item: {
+            count: 1
+            id: "rftoolsdim:dimension_editor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000058038"
+          type: "random"
+          table_id: 6032876554134255450L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000058038"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+        {
+          id: "53B0016000058038"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

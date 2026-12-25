@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CGC",
+    "FTF",
+    "FRF"
+  ],
+  "key": {
+    "C": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "G": {
+      "tag": "c:glass_panes"
+    },
+    "F": {
+      "item": "mekanismgenerators:fusion_reactor_frame"
+    },
+    "T": {
+      "item": "mekanism:basic_chemical_tank"
+    },
+    "R": {
+      "item": "kubejs:resonant_crystal"
+    }
+  },
+  "result": {
+    "id": "mekanismgenerators:fusion_reactor_controller",
+    "count": 1
+  }
+}

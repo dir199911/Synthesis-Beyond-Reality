@@ -1,0 +1,12 @@
+filename = "sodium-neoforge-0.8.15-mc1.21.1.jar"
+name = "Sodium"
+side = "client"
+
+[download]
+hash = "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10139633
+project-id = 394468

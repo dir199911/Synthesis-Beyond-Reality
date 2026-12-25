@@ -1,0 +1,91 @@
+{
+  id: "53B95E3727C29EF6"
+  order_index: 151
+  icon: { count: 1, id: "minecraft:ender_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 6
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA0545FFA7176E"
+      type: "item"
+      item: { count: 1, id: "mekanism:alloy_atomic" }
+      count: 12
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA9CBD3DD48089"
+      type: "item"
+      item: { count: 1, id: "mekanism:elite_thermodynamic_conductor" }
+      count: 24
+      random_bonus: 12
+      weight: 10.0f
+    }
+    {
+      id: "53BA5D7C9B23BB5D"
+      type: "item"
+      item: { count: 1, id: "mekanism:elite_logistical_transporter" }
+      count: 24
+      random_bonus: 12
+      weight: 10.0f
+    }
+    {
+      id: "53BA09D3A3FEAC0A"
+      type: "item"
+      item: { count: 1, id: "mekanism:induction_casing" }
+      count: 24
+      random_bonus: 16
+      weight: 10.0f
+    }
+    {
+      id: "53BAD5FB42F5A968"
+      type: "item"
+      item: { count: 1, id: "mekanism:induction_port" }
+      count: 8
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA50188DF0788D"
+      type: "item"
+      item: { count: 1, id: "mekanism:ultimate_thermodynamic_conductor" }
+      count: 16
+      random_bonus: 12
+      weight: 10.0f
+    }
+    {
+      id: "53BABEE192C7745F"
+      type: "item"
+      item: { count: 1, id: "mekanism:elite_induction_cell" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BA242BD9CE2247"
+      type: "item"
+      item: { count: 1, id: "mekanism:elite_induction_provider" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BABA60FD9E00ED"
+      type: "item"
+      item: { count: 1, id: "mekanism:ultimate_induction_provider" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BA5E8E4C181C04"
+      type: "item"
+      item: { count: 1, id: "mekanism:ultimate_induction_cell" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+  ]
+}

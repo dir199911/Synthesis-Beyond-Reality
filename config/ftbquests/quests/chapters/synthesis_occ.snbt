@@ -1,0 +1,2942 @@
+{
+  id: "53B0012000000028"
+  filename: "synthesis_occ"
+  group: "53B0011000000004"
+  order_index: 0
+  icon: {
+    count: 1
+    id: "occultism:dictionary_of_spirits"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_occ.png"
+      x: 0.109d
+      y: -1.08d
+      width: 37.361d
+      height: 26.281d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_occ.png"
+      x: 0.109d
+      y: -10.118d
+      width: 33.672d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_occ_1.png"
+      x: 5.7d
+      y: 7.989d
+      width: 2.596d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000027001"
+      x: -13.4d
+      y: -1.511d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000027001"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:datura_seeds"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027001"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027001"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000027001"
+          type: "random"
+          table_id: 6033002886943513656L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000027002"
+      x: -11.65d
+      y: -1.511d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027002"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:dictionary_of_spirits"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027002"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027002"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027003"
+      x: -9.9d
+      y: -1.511d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027003"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:datura"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027003"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027003"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027004"
+      x: -8.15d
+      y: -1.511d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027004"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:flint_and_steel"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027004"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027004"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027005"
+      x: -6.4d
+      y: -1.511d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027005"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:otherstone"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 5L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027005"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027005"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000027005"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000027006"
+      x: -4.65d
+      y: -1.511d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027006"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:sacrificial_bowl"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027006"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027006"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027007"
+      x: -2.9d
+      y: -1.511d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027007"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:golden_sacrificial_bowl"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027007"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027007"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027008"
+      x: -9.9d
+      y: -3.986d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027008"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:otherworld_log"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027008"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027008"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027009"
+      x: -8.15d
+      y: -3.986d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027009"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:otherworld_ashes"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027009"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027009"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027010"
+      x: -6.4d
+      y: -3.986d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027010"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:chalk_white_impure"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027010"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027010"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027011"
+      x: -4.65d
+      y: -3.986d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027011"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:chalk_white"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027011"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027011"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027012"
+      x: -8.15d
+      y: 0.964d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027012"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:taboo_book"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027012"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027012"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027013"
+      x: -6.4d
+      y: 0.964d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027013"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:awakened_feather"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027013"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027013"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027014"
+      x: -4.65d
+      y: 0.964d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027014"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:purified_ink"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027014"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027014"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027015"
+      x: -2.9d
+      y: 0.964d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027015"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:book_of_binding_foliot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027015"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027015"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027016"
+      x: -0.275d
+      y: 0.964d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027016"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:book_of_binding_bound_foliot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027016"
+          type: "random"
+          table_id: 6032965541529014689L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027016"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027017"
+      x: 2.35d
+      y: 0.964d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027016"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027017"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_foliot_crusher"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027017"
+          type: "random"
+          table_id: 6032965541529014689L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027017"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000027017"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000027018"
+      x: 4.538d
+      y: 0.964d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027018"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:dusts/iron)"
+            }
+          }
+          consume_items: false
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027018"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027018"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027019"
+      x: 6.725d
+      y: 0.964d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027019"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:spirit_attuned_gem"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027019"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027019"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027020"
+      x: 8.475d
+      y: 0.964d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000027019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027020"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seal_occ"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027020"
+          type: "random"
+          table_id: 6032965541529014689L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027020"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000027020"
+          type: "random"
+          table_id: 6033085467383075899L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000027021"
+      x: -11.65d
+      y: -5.636d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027021"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:otherworld_sapling"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027021"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027021"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027022"
+      x: -13.4d
+      y: -5.636d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027022"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:otherflower"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027022"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027022"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027023"
+      x: -2.9d
+      y: -3.986d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027023"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:brush"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027023"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027023"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027024"
+      x: -1.15d
+      y: -3.986d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027024"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:chalk_gold"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027024"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027024"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027025"
+      x: 0.6d
+      y: -3.986d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027025"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:chalk_purple"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027025"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027025"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027026"
+      x: 2.35d
+      y: -3.986d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027026"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:chalk_red"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027026"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027026"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027027"
+      x: -1.15d
+      y: -2.336d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027027"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:butcher_knife"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027027"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027027"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027028"
+      x: 0.6d
+      y: -2.336d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027028"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:tallow"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027028"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027028"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027029"
+      x: 2.35d
+      y: -2.336d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027029"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:large_candle"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027029"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027029"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027030"
+      x: 4.538d
+      y: -0.686d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027017"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027030"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_foliot_smelter"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027030"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027030"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027031"
+      x: 6.288d
+      y: -0.686d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027030"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027031"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_foliot_crystallizer"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027031"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027031"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027032"
+      x: -0.275d
+      y: -0.604d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027016"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027032"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_foliot_lumberjack"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027032"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027032"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027033"
+      x: 1.475d
+      y: -0.604d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027032"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027033"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_foliot_farmer"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027033"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027033"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027034"
+      x: -2.025d
+      y: 2.614d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027016"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027034"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_foliot_transport_items"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027034"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027034"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027035"
+      x: -3.775d
+      y: 2.614d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027034"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027035"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_foliot_cleaner"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027035"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027035"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027036"
+      x: -0.275d
+      y: 3.026d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027036"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:book_of_binding_djinni"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027036"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027036"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027037"
+      x: -0.275d
+      y: 4.676d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027037"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:book_of_binding_bound_djinni"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027037"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027037"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027038"
+      x: -2.463d
+      y: 6.326d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027037"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027038"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_djinni_crusher"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027038"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027038"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027039"
+      x: -4.212d
+      y: 6.326d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027038"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027039"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_djinni_manage_machine"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027039"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027039"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027040"
+      x: -2.463d
+      y: 4.676d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027037"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027040"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_djinni_day_time"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027040"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027040"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027041"
+      x: -0.275d
+      y: 6.739d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027037"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027041"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_djinni_night_time"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027041"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027041"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027042"
+      x: 1.912d
+      y: 4.676d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027037"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027042"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_djinni_clear_weather"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027042"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027042"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027043"
+      x: 8.475d
+      y: -0.686d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027043"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:spirit_attuned_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027043"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027043"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027044"
+      x: 10.225d
+      y: -0.686d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027044"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:dimensional_matrix"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027044"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027044"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027045"
+      x: 11.975d
+      y: -0.686d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000027044"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027045"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:storage_controller_base"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027045"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027045"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027046"
+      x: 11.975d
+      y: -2.336d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027046"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:storage_stabilizer_tier1"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027046"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027046"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027047"
+      x: 13.725d
+      y: -2.336d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027046"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027047"
+          type: "advancement"
+          advancement: "occultism:occultism/misc_stabilized_storage"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027047"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027047"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027048"
+      x: 11.975d
+      y: -3.986d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027046"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027048"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:storage_remote"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027048"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027048"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027049"
+      x: 11.975d
+      y: -5.636d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027048"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027049"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:entity_wormhole"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027049"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027049"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027050"
+      x: 10.225d
+      y: -3.986d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027046"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027050"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:storage_stabilizer_tier2"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027050"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027050"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027051"
+      x: 8.475d
+      y: -3.986d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027050"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027051"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:storage_stabilizer_tier3"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027051"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027051"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027052"
+      x: 6.725d
+      y: -3.986d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027051"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027052"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:storage_stabilizer_tier4"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027052"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027052"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027053"
+      x: 8.475d
+      y: -2.336d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027053"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:dimensional_mineshaft"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027053"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027053"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027054"
+      x: 6.725d
+      y: -2.336d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000027053"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027054"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:miner_foliot_unspecialized"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027054"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027054"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027055"
+      x: 4.975d
+      y: -2.336d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000027054"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027055"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:miner_djinni_ores"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027055"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027055"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027056"
+      x: 1.912d
+      y: 6.326d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027056"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:book_of_binding_afrit"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027056"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027056"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027057"
+      x: 3.662d
+      y: 6.326d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027056"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027057"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:book_of_binding_bound_afrit"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027057"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027057"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027058"
+      x: 5.413d
+      y: 6.326d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027057"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027058"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_unbound_afrit"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027058"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027058"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027059"
+      x: 7.163d
+      y: 6.326d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027058"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027059"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:afrit_essence"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027059"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027059"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027060"
+      x: 3.662d
+      y: 7.976d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027057"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027060"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_afrit_crusher"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027060"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027060"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027061"
+      x: 8.913d
+      y: 6.326d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027059"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027061"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:book_of_binding_marid"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027061"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027061"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027062"
+      x: 10.663d
+      y: 6.326d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027061"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027062"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:book_of_binding_bound_marid"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027062"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027062"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027063"
+      x: 12.413d
+      y: 6.326d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027062"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000027063"
+          type: "advancement"
+          advancement: "occultism:occultism/summon_marid_crusher"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027063"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027063"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027064"
+      x: -2.9d
+      y: -5.636d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027064"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:lenses"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027064"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027064"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027065"
+      x: -1.15d
+      y: -5.636d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027064"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027065"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:infused_lenses"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027065"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027065"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027066"
+      x: 0.6d
+      y: -5.636d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027065"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027066"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:otherworld_goggles"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027066"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027066"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027067"
+      x: 2.35d
+      y: -5.636d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027066"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027067"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:divination_rod"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027067"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027067"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027068"
+      x: 4.1d
+      y: -5.636d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027067"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027068"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:spirit_attuned_pickaxe_head"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027068"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027068"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027069"
+      x: 5.85d
+      y: -5.636d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027068"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027069"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:infused_pickaxe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027069"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027069"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027070"
+      x: 7.6d
+      y: -5.636d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027069"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027070"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:raw_iesnium"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027070"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027070"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027071"
+      x: 9.35d
+      y: -5.636d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027070"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027071"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:iesnium_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027071"
+          type: "random"
+          table_id: 6033278002064124226L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027071"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+        {
+          id: "53B001A000027071"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:iesnium_ingot"
+          }
+          count: 6
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000027072"
+      x: 9.35d
+      y: -7.286d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027071"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027072"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:iesnium_pickaxe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027072"
+          type: "random"
+          table_id: 6033278002064124226L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027072"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027073"
+      x: 2.35d
+      y: 3.026d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027073"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:ritual_satchel_t1"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027073"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027073"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027074"
+      x: 4.1d
+      y: 3.026d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027073"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027074"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:ritual_satchel_t2"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027074"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027074"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000027075"
+      x: 8.475d
+      y: 2.614d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000027019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000027075"
+          type: "item"
+          item: {
+            count: 1
+            id: "occultism:familiar_ring"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000027075"
+          type: "random"
+          table_id: 6032985758179832041L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000027075"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

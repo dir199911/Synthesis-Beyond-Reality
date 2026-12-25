@@ -1,0 +1,12 @@
+filename = "modularforcefields-1.21.1-0.6.1.jar"
+name = "Modular Force Fields Systems"
+side = "both"
+
+[download]
+hash = "179706bbecd5c735dd4c3d7c2be16fb0ac3979b5"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9181654
+project-id = 322896

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "CLC",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "C": {
+      "tag": "c:ingots/nickel"
+    },
+    "L": {
+      "item": "kubejs:coupling_loop"
+    }
+  },
+  "result": {
+    "id": "oritech:item_pipe",
+    "count": 12
+  }
+}

@@ -1,0 +1,3140 @@
+{
+  id: "53B0012000000021"
+  filename: "synthesis_ori"
+  group: "53B0011000000003"
+  order_index: 3
+  icon: {
+    count: 1
+    id: "oritech:assembler_block"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_ori.png"
+      x: 0.029d
+      y: -0.375d
+      width: 32.28d
+      height: 25.569d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_ori.png"
+      x: 0.029d
+      y: -9.108d
+      width: 29.063d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000020001"
+      x: -9.65d
+      y: 4.969d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000020001"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/nickel)"
+            }
+          }
+          consume_items: false
+          count: 6L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020001"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020001"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000020001"
+          type: "random"
+          table_id: 6033002886943513656L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000020002"
+      x: -7.9d
+      y: 4.969d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020002"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/steel)"
+            }
+          }
+          consume_items: false
+          count: 3L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020002"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020002"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020003"
+      x: -6.15d
+      y: 4.969d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020003"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:magnetic_coil"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020003"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020003"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020004"
+      x: -4.4d
+      y: 4.969d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020004"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:motor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020004"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020004"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020005"
+      x: -2.65d
+      y: 4.969d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020005"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_core_1"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020005"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020005"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020006"
+      x: -0.9d
+      y: 4.969d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000020005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020006"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:energy_pipe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020006"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020006"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020007"
+      x: -0.9d
+      y: 2.906d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020007"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_plating_block"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020007"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020007"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020008"
+      x: 1.287d
+      y: 2.906d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000020007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020008"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:pulverizer_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020008"
+          type: "random"
+          table_id: 6032988329482284705L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020008"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000020008"
+          type: "random"
+          table_id: 6032924956060175433L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000020009"
+      x: 3.037d
+      y: 2.906d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020008"
+      ]
+      icon: {
+        count: 1
+        id: "oritech:pulverizer_block"
+      }
+      tasks: [
+        {
+          id: "53B0014000020009"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "oritech:pulverizer_block"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020009"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020009"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020010"
+      x: 4.788d
+      y: 2.906d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020010"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:raw_iron"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 3L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020010"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020010"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020011"
+      x: 6.538d
+      y: 2.906d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020011"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:small_iron_dust"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 3L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020011"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020011"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020012"
+      x: 8.288d
+      y: 2.906d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020012"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:dusts/iron)"
+            }
+          }
+          consume_items: false
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020012"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020012"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020013"
+      x: 1.287d
+      y: 0.844d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000020008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020013"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:powered_furnace_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020013"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020013"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020014"
+      x: 0.85d
+      y: 4.969d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000020006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020014"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:item_pipe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020014"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020014"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020015"
+      x: 2.6d
+      y: 4.969d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020015"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:wrench"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020015"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020015"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020016"
+      x: 3.475d
+      y: 0.844d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020016"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_core_2"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020016"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020016"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020017"
+      x: 6.1d
+      y: 0.844d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020017"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:centrifuge_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020017"
+          type: "random"
+          table_id: 6032988329482284705L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020017"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000020017"
+          type: "random"
+          table_id: 6032924956060175433L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000020018"
+      x: 7.85d
+      y: 0.844d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020018"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:dusts/coal)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020018"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020018"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020019"
+      x: 9.6d
+      y: 0.844d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020019"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:carbon_fibre_strands"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020019"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020019"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020020"
+      x: 11.35d
+      y: 0.844d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020020"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_core_3"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020020"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020020"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020021"
+      x: -2.65d
+      y: 8.269d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020021"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/electrum)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020021"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020021"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020022"
+      x: -0.9d
+      y: 8.269d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000020021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020022"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:foundry_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020022"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020022"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020023"
+      x: 0.85d
+      y: 8.269d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020023"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:adamant_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020023"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020023"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+        {
+          id: "53B001A000020023"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:adamant_ingot"
+          }
+          count: 4
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000020024"
+      x: 2.6d
+      y: 8.269d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000020023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020024"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:crafter"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020024"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020024"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020025"
+      x: 4.35d
+      y: 8.269d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000020024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020025"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:assembler_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020025"
+          type: "random"
+          table_id: 6032988329482284705L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020025"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000020025"
+          type: "random"
+          table_id: 6032924956060175433L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000020026"
+      x: 6.1d
+      y: 8.269d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020026"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:magnetic_coil"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 6L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020026"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020026"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020027"
+      x: 7.85d
+      y: 8.269d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020027"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:motor"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020027"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020027"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000020027"
+          type: "random"
+          table_id: 6032924956060175433L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000020028"
+      x: -6.15d
+      y: 2.906d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000020003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020028"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:basic_generator_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020028"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020028"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020029"
+      x: -7.9d
+      y: 2.906d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020028"
+      ]
+      icon: {
+        count: 1
+        id: "oritech:basic_generator_block"
+      }
+      tasks: [
+        {
+          id: "53B0014000020029"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "oritech:basic_generator_block"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020029"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020029"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020030"
+      x: -9.65d
+      y: 2.906d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020030"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:small_storage_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020030"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020030"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020031"
+      x: -9.65d
+      y: 1.256d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020031"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:basic_battery"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020031"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020031"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020032"
+      x: -9.65d
+      y: -0.394d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000020031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020032"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:charger_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020032"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020032"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020033"
+      x: 2.6d
+      y: 6.619d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020033"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:item_filter_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020033"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020033"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020034"
+      x: 4.35d
+      y: 6.619d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000020033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020034"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:transparent_item_pipe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020034"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020034"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020035"
+      x: 6.1d
+      y: 6.619d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000020034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020035"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:framed_item_pipe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020035"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020035"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020036"
+      x: 7.85d
+      y: 6.619d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020036"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_frame_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020036"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020036"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020037"
+      x: 7.85d
+      y: -0.806d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020037"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:raw_silicon"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020037"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020037"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020038"
+      x: 9.6d
+      y: -0.806d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020038"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:silicon)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020038"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020038"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020039"
+      x: 4.35d
+      y: -1.219d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000020017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020039"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:fluid_pipe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020039"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020039"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020040"
+      x: 2.6d
+      y: -1.219d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020040"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_fluid_addon"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020040"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020040"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020041"
+      x: 0.85d
+      y: -1.219d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020041"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:small_tank_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020041"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020041"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020042"
+      x: 0.85d
+      y: -2.869d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020042"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:packed_wheat"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020042"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020042"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020043"
+      x: -0.9d
+      y: -2.869d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020042"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020043"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:raw_biopolymer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020043"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020043"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020044"
+      x: -2.65d
+      y: -2.869d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020044"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:plastic_sheet"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020044"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020044"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020045"
+      x: -4.4d
+      y: -2.869d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020044"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020045"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:processing_unit"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020045"
+          type: "random"
+          table_id: 6032988329482284705L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020045"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000020045"
+          type: "random"
+          table_id: 6032924956060175433L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000020046"
+      x: -6.15d
+      y: -2.869d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020046"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_plating_block"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020046"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020046"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020047"
+      x: -7.9d
+      y: -2.869d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020046"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020047"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:flux_gate"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020047"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020047"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020048"
+      x: -9.65d
+      y: -2.869d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020047"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020048"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:fragment_forge_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020048"
+          type: "random"
+          table_id: 6032988329482284705L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020048"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000020048"
+          type: "random"
+          table_id: 6032924956060175433L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000020049"
+      x: -9.65d
+      y: -4.519d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020048"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020049"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:iron_clump"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020049"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020049"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020050"
+      x: -7.9d
+      y: -4.519d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020049"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020050"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:iron_gem"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020050"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020050"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020051"
+      x: -6.15d
+      y: -4.519d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020050"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020051"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:small_nickel_dust"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 3L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020051"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020051"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020052"
+      x: -6.15d
+      y: -6.169d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000020051"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020052"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:dusts/nickel)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020052"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020052"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020053"
+      x: -11.4d
+      y: -2.869d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020048"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020053"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:small_nickel_clump"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 9L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020053"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020053"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020054"
+      x: -11.4d
+      y: -1.219d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020053"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020054"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:nickel_clump"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020054"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020054"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020055"
+      x: -11.4d
+      y: 0.431d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020054"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020055"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:nickel_gem"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020055"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020055"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020056"
+      x: -11.4d
+      y: 2.081d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020055"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020056"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:copper_clump"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020056"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020056"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020057"
+      x: -11.4d
+      y: 3.731d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020056"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020057"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:copper_gem"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020057"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020057"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020058"
+      x: -11.4d
+      y: 5.381d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020057"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020058"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:gold_clump"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020058"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020058"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020059"
+      x: -11.4d
+      y: 7.031d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020058"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020059"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:gold_gem"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020059"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020059"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020060"
+      x: -0.9d
+      y: -4.519d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020060"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:biosteel_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020060"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020060"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+        {
+          id: "53B001A000020060"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:biosteel_ingot"
+          }
+          count: 8
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000020061"
+      x: -0.463d
+      y: 0.844d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020061"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:hay_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020061"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020061"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020062"
+      x: -2.213d
+      y: 0.844d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020061"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020062"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:biomass"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 16L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020062"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020062"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020063"
+      x: -3.963d
+      y: 0.844d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020062"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020063"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:biomass_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020063"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020063"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020064"
+      x: -5.712d
+      y: 0.844d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020063"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020064"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:solid_biofuel"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020064"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020064"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020065"
+      x: -7.462d
+      y: 0.844d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000020064"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020065"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:bio_generator_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020065"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020065"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020066"
+      x: -4.4d
+      y: -4.519d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020066"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_speed_addon"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020066"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020066"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020067"
+      x: -4.4d
+      y: -6.169d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020066"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020067"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_efficiency_addon"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020067"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020067"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020068"
+      x: -2.65d
+      y: -6.169d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020067"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020068"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_capacitor_addon"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020068"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020068"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020069"
+      x: -0.9d
+      y: -6.169d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020068"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020069"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_redstone_addon"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020069"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020069"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020070"
+      x: 0.85d
+      y: -6.169d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020069"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020070"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_inventory_proxy_addon"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020070"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020070"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020071"
+      x: 2.6d
+      y: -6.169d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020070"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020071"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_acceptor_addon"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020071"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020071"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020072"
+      x: 11.35d
+      y: -0.806d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020072"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:enderic_compound"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020072"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020072"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020073"
+      x: 11.35d
+      y: -2.456d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020072"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020073"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_core_4"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020073"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020073"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020074"
+      x: 11.35d
+      y: -4.106d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000020073"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020074"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:hand_drill"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020074"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020074"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020075"
+      x: 11.35d
+      y: -5.756d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020074"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020075"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:chainsaw"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020075"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020075"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020076"
+      x: 4.35d
+      y: -2.869d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000020039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020076"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:pump_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020076"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020076"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020077"
+      x: 4.35d
+      y: -4.519d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000020076"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020077"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:lava_generator_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020077"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020077"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020078"
+      x: 9.6d
+      y: 8.269d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020078"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:machine_plating_slab"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020078"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020078"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000020079"
+      x: 11.35d
+      y: 8.269d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000020078"
+      ]
+      tasks: [
+        {
+          id: "53B0014000020079"
+          type: "item"
+          item: {
+            count: 1
+            id: "oritech:ceiling_light"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000020079"
+          type: "random"
+          table_id: 6033122931559444046L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000020079"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

@@ -1,0 +1,1937 @@
+{
+  id: "53B0012000000057"
+  filename: "synthesis_cat"
+  group: "53B0011000000006"
+  order_index: 6
+  icon: {
+    count: 1
+    id: "cataclysm:flame_eye"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_cat.png"
+      x: 0.092d
+      y: -0.387d
+      width: 23.621d
+      height: 33.5d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_cat.png"
+      x: 0.092d
+      y: -12.519d
+      width: 20.831d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000056001"
+      x: -6.908d
+      y: -1.437d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000056001"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:star_chart"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056001"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056001"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056002"
+      x: -5.158d
+      y: -1.437d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000056001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056002"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:flame_eye"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056002"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056003"
+      x: -3.408d
+      y: -1.437d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000056002"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056003"
+          type: "advancement"
+          advancement: "cataclysm:find_burning_arena"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056003"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056003"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056004"
+      x: -1.658d
+      y: -1.437d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000056003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056004"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:shield"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056004"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056005"
+      x: 0.092d
+      y: -1.437d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000056004"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056005"
+          type: "advancement"
+          advancement: "cataclysm:kill_revenant"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056005"
+          type: "random"
+          table_id: 6032957758746453228L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056005"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056006"
+      x: 1.842d
+      y: -1.437d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000056005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056006"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:burning_ashes"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056006"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056006"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056007"
+      x: 3.592d
+      y: -1.437d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000056006"
+      ]
+      icon: {
+        count: 1
+        id: "cataclysm:altar_of_fire"
+      }
+      tasks: [
+        {
+          id: "53B0014000056007"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "cataclysm:altar_of_fire"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056007"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056007"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056008"
+      x: 5.342d
+      y: -1.437d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000056007"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056008"
+          type: "advancement"
+          advancement: "cataclysm:kill_ignis"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056008"
+          type: "random"
+          table_id: 6032957203473156229L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056008"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+        {
+          id: "53B0019000056008"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:enchanted_golden_apple"
+          }
+          count: 4
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000056009"
+      x: 7.092d
+      y: -1.437d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000056008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056009"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:ignitium_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056009"
+          type: "random"
+          table_id: 6032957758746453228L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056009"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000056009"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000056010"
+      x: -5.158d
+      y: -3.087d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056010"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:monstrous_eye"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056010"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056010"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056011"
+      x: -5.158d
+      y: -4.737d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056010"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056011"
+          type: "advancement"
+          advancement: "cataclysm:find_soul_black_smith"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056011"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056011"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056012"
+      x: -5.158d
+      y: -6.387d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056011"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056012"
+          type: "advancement"
+          advancement: "cataclysm:kill_monstrosity"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056012"
+          type: "random"
+          table_id: 6032957758746453228L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056012"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056013"
+      x: -5.158d
+      y: -8.037d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056013"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:monstrous_horn"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056013"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056013"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056014"
+      x: -5.158d
+      y: -9.687d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056014"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:infernal_forge"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056014"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056014"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056015"
+      x: -3.408d
+      y: 0.212d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056015"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:mech_eye"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056015"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056015"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056016"
+      x: -3.408d
+      y: 1.862d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056015"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056016"
+          type: "advancement"
+          advancement: "cataclysm:find_ancient_factory"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056016"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056016"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056017"
+      x: -3.408d
+      y: 3.512d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056017"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:nether_star"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056017"
+          type: "random"
+          table_id: 6033024494936054819L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056017"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056018"
+      x: -3.408d
+      y: 5.163d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056017"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056018"
+          type: "advancement"
+          advancement: "cataclysm:kill_harbinger"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056018"
+          type: "random"
+          table_id: 6032957203473156229L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056018"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+        {
+          id: "53B0019000056018"
+          type: "item"
+          item: {
+            count: 1
+            id: "sophisticatedbackpacks:everlasting_upgrade"
+          }
+          count: 1
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000056019"
+      x: -3.408d
+      y: 6.813d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056019"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:witherite_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056019"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056019"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056020"
+      x: -3.408d
+      y: 8.462d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056020"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:mechanical_fusion_anvil"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056020"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056020"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056021"
+      x: 0.092d
+      y: -3.087d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056021"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:void_eye"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056021"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056021"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056022"
+      x: 0.092d
+      y: -4.737d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056021"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056022"
+          type: "advancement"
+          advancement: "cataclysm:find_ruined_citadel"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056022"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056022"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056023"
+      x: 0.092d
+      y: -6.387d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056022"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056023"
+          type: "advancement"
+          advancement: "cataclysm:kill_ender_golem"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056023"
+          type: "random"
+          table_id: 6032957758746453228L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056023"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056024"
+      x: 0.092d
+      y: -8.037d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056023"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056024"
+          type: "advancement"
+          advancement: "cataclysm:kill_ender_guardian"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056024"
+          type: "random"
+          table_id: 6032957203473156229L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056024"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+        {
+          id: "53B0016000056024"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000056024"
+          type: "item"
+          item: {
+            count: 1
+            id: "sophisticatedbackpacks:stack_upgrade_tier_4"
+          }
+          count: 1
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000056025"
+      x: 0.092d
+      y: -9.687d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056025"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:gauntlet_of_guard"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056025"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056025"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056026"
+      x: 1.842d
+      y: 0.212d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056026"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:abyss_eye"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056026"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056026"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056027"
+      x: 1.842d
+      y: 1.862d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056026"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056027"
+          type: "advancement"
+          advancement: "cataclysm:find_sunken_city"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056027"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056027"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056028"
+      x: 1.842d
+      y: 3.512d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056028"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:athame"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056028"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056028"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056029"
+      x: 1.842d
+      y: 5.163d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056029"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:abyssal_sacrifice"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056029"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056029"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056030"
+      x: 1.842d
+      y: 6.813d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056029"
+      ]
+      icon: {
+        count: 1
+        id: "cataclysm:altar_of_abyss"
+      }
+      tasks: [
+        {
+          id: "53B0014000056030"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "cataclysm:altar_of_abyss"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056030"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056030"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056031"
+      x: 1.842d
+      y: 8.462d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056030"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056031"
+          type: "advancement"
+          advancement: "cataclysm:kill_leviathan"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056031"
+          type: "random"
+          table_id: 6032957203473156229L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056031"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+        {
+          id: "53B0016000056031"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000056031"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:totem_of_undying"
+          }
+          count: 1
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000056032"
+      x: 1.842d
+      y: 10.112d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056032"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:tidal_claws"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056032"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056032"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056033"
+      x: 1.842d
+      y: 11.763d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056033"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:abyssal_egg"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056033"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056033"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056034"
+      x: 3.592d
+      y: -3.087d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056034"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:desert_eye"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056034"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056034"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056035"
+      x: 3.592d
+      y: -4.737d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056034"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056035"
+          type: "advancement"
+          advancement: "cataclysm:find_cursed_pyramid"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056035"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056035"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056036"
+      x: 3.592d
+      y: -6.387d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056036"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:necklace_of_the_desert"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056036"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056036"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056037"
+      x: 3.592d
+      y: -8.037d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056036"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056037"
+          type: "advancement"
+          advancement: "cataclysm:kill_remnant"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056037"
+          type: "random"
+          table_id: 6032957758746453228L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056037"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056038"
+      x: 3.592d
+      y: -9.687d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056038"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:sandstorm_in_a_bottle"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056038"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056038"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056039"
+      x: 5.342d
+      y: 0.212d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056039"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:cursed_eye"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056039"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056039"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056040"
+      x: 5.342d
+      y: 1.862d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056039"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056040"
+          type: "advancement"
+          advancement: "cataclysm:find_frosted_prison"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056040"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056040"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056041"
+      x: 5.342d
+      y: 3.512d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056040"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056041"
+          type: "advancement"
+          advancement: "cataclysm:kill_maledictus"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056041"
+          type: "random"
+          table_id: 6032957203473156229L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056041"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+        {
+          id: "53B0016000056041"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000056041"
+          type: "item"
+          item: {
+            count: 1
+            id: "sophisticatedstorage:stack_upgrade_tier_5"
+          }
+          count: 2
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000056042"
+      x: 5.342d
+      y: 5.163d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056042"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:cursium_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056042"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056042"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056043"
+      x: 7.092d
+      y: -3.087d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056043"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:storm_eye"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056043"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056043"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056044"
+      x: 7.092d
+      y: -4.737d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056043"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056044"
+          type: "advancement"
+          advancement: "cataclysm:find_acropolis"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056044"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056044"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056045"
+      x: 7.092d
+      y: -6.387d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056044"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056045"
+          type: "advancement"
+          advancement: "cataclysm:kill_scylla"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056045"
+          type: "random"
+          table_id: 6032957203473156229L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056045"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+        {
+          id: "53B0019000056045"
+          type: "item"
+          item: {
+            count: 1
+            id: "sophisticatedbackpacks:inception_upgrade"
+          }
+          count: 1
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000056046"
+      x: 7.092d
+      y: -8.037d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000056046"
+          type: "item"
+          item: {
+            count: 1
+            id: "cataclysm:essence_of_the_storm"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056046"
+          type: "random"
+          table_id: 6032882412587668761L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056046"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000056047"
+      x: 7.092d
+      y: -9.687d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000056046"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000056047"
+          type: "advancement"
+          advancement: "cataclysm:kill_all_bosses"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000056047"
+          type: "random"
+          table_id: 6033008628911177469L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000056047"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+        {
+          id: "53B0016000056047"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000056047"
+          type: "item"
+          item: {
+            count: 1
+            id: "sophisticatedstorage:stack_upgrade_tier_5"
+          }
+          count: 1
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

@@ -1,0 +1,12 @@
+filename = "immersive_optimization-neoforge-1.21.1-0.2.0.jar"
+name = "Immersive Optimization"
+side = "both"
+
+[download]
+hash = "7e6693dae264f9185b8b12cf99e8407e7e532041"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8429464
+project-id = 1163206

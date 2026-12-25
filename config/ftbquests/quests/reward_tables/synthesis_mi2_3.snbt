@@ -1,0 +1,91 @@
+{
+  id: "53B9825E582C0C38"
+  order_index: 141
+  icon: { count: 1, id: "modern_industrialization:aluminum_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 3
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAFFBE433C6AB1"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:aluminum_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA3CA56398C7E8"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:aluminum_plate" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAAE092F776468"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:steel_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BAA643DF302785"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:steel_gear" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BAC8B17176D370"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:battery_alloy_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA3619841B4479"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:invar_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA726D2ABFF8E7"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:electrum_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAAD9DA6B916E3"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:cupronickel_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAE346A9D556AF"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:silicon_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAE1FD39513D0E"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:rubber_sheet" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+  ]
+}

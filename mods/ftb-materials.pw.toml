@@ -1,0 +1,12 @@
+filename = "ftb-materials-21.1.4.jar"
+name = "FTB Materials"
+side = "both"
+
+[download]
+hash = "8f5ae56ecc06c604c260e45179ee8913a8a3276f"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8400478
+project-id = 1124942

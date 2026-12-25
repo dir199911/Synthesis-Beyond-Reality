@@ -1,0 +1,91 @@
+{
+  id: "53B99CDEB4245EB9"
+  order_index: 52
+  icon: { count: 1, id: "actuallyadditions:restonia_crystal" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAB7A41AA8062A"
+      type: "item"
+      item: { count: 1, id: "actuallyadditions:black_quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 20.0f
+    }
+    {
+      id: "53BAB7B79C8A9030"
+      type: "item"
+      item: { count: 1, id: "actuallyadditions:restonia_crystal" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BA86E181A7CB61"
+      type: "item"
+      item: { count: 1, id: "actuallyadditions:palis_crystal" }
+      count: 4
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BAFEE583B84F9C"
+      type: "item"
+      item: { count: 1, id: "actuallyadditions:diamatine_crystal" }
+      count: 3
+      random_bonus: 3
+      weight: 13.0f
+    }
+    {
+      id: "53BAE2382ADD5616"
+      type: "item"
+      item: { count: 1, id: "actuallyadditions:void_crystal" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA7EB33191F9EE"
+      type: "item"
+      item: { count: 1, id: "actuallyadditions:emeradic_crystal" }
+      count: 3
+      random_bonus: 3
+      weight: 8.0f
+    }
+    {
+      id: "53BA908E065ED381"
+      type: "item"
+      item: { count: 1, id: "actuallyadditions:enori_crystal" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BA3322096FC4A4"
+      type: "item"
+      item: { count: 1, id: "actuallyadditions:canola" }
+      count: 8
+      random_bonus: 8
+      weight: 5.0f
+    }
+    {
+      id: "53BAB172F000F8C7"
+      type: "item"
+      item: { count: 1, id: "actuallyadditions:solidified_experience" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BA823E24C32DEB"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 6
+      weight: 2.0f
+    }
+  ]
+}

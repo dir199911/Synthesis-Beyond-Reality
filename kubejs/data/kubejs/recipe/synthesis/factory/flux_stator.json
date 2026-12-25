@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RFR",
+    "CPC",
+    "RFR"
+  ],
+  "key": {
+    "R": {
+      "item": "kubejs:resonant_crystal"
+    },
+    "F": {
+      "item": "modularforcefields:focusmatrix"
+    },
+    "C": {
+      "item": "bigreactors:cyanite_ingot"
+    },
+    "P": {
+      "item": "modularforcefields:fortronfieldprojector"
+    }
+  },
+  "result": {
+    "id": "kubejs:flux_stator",
+    "count": 1
+  }
+}

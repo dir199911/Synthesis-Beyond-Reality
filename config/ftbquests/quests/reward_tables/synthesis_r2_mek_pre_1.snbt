@@ -1,0 +1,91 @@
+{
+  id: "53BA19AA52700529"
+  order_index: 250
+  icon: { count: 1, id: "mekanism:ingot_osmium" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAE8E2E3576AE2"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_osmium" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BAF98A4F0FB44F"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_tin" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BA05AA22949D80"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_lead" }
+      count: 4
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BA0DACADB9D4A7"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 6
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BAAC3E74DCD136"
+      type: "item"
+      item: { count: 1, id: "minecraft:copper_ingot" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA8EB25A83F7CC"
+      type: "item"
+      item: { count: 1, id: "minecraft:coal" }
+      count: 8
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BA9F38AC01E6E0"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BAC2B73E0A630F"
+      type: "item"
+      item: { count: 1, id: "mekanism:dust_coal" }
+      count: 6
+      random_bonus: 6
+      weight: 5.0f
+    }
+    {
+      id: "53BACB1457F29EA6"
+      type: "item"
+      item: { count: 1, id: "mekanism:dust_iron" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BA0A29DE7F95ED"
+      type: "item"
+      item: { count: 1, id: "mekanism:dust_osmium" }
+      count: 4
+      random_bonus: 4
+      weight: 2.0f
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "block.sophisticatedstorage.tank": "Базовый резервуар",
+  "block.sophisticatedstorage.copper_tank": "Медный резервуар",
+  "block.sophisticatedstorage.iron_tank": "Железный резервуар",
+  "block.sophisticatedstorage.gold_tank": "Золотой резервуар",
+  "block.sophisticatedstorage.diamond_tank": "Алмазный резервуар",
+  "block.sophisticatedstorage.netherite_tank": "Незеритовый резервуар",
+  "gui.sophisticatedstorage.tank.empty": "Пусто",
+  "gui.sophisticatedstorage.tank.amount": "%s / %s мБ",
+  "gui.sophisticatedstorage.tank.xp_amount": "%s / %s ур. опыта",
+  "item.sophisticatedstorage.tank.mode": "Режим: %s",
+  "item.sophisticatedstorage.tank.mode.place_tank": "Установка резервуара",
+  "item.sophisticatedstorage.tank.mode.collect_fluid": "Сбор жидкости",
+  "item.sophisticatedstorage.tank.mode.dispense_fluid": "Выдача жидкости",
+  "item.sophisticatedstorage.tank.tooltip.capacity": "Вместимость: %s мБ",
+  "item.sophisticatedstorage.storage_connector": "%1$s%2$sсоединитель хранилища",
+  "block.sophisticatedstorage.storage_connector": "%1$s%2$sсоединитель хранилища",
+  "block.sophisticatedstorage.storage_connector.tooltip": "Соединяет промежутки между блоками в мультиблочном хранилище"
+}

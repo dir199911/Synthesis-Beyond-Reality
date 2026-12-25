@@ -1,0 +1,91 @@
+{
+  id: "53B96A6B6514A94F"
+  order_index: 162
+  icon: { count: 1, id: "ae2:engineering_processor" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BACF3EFDCEB327"
+      type: "item"
+      item: { count: 1, id: "ae2:logic_processor" }
+      count: 6
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BACA60BCFD50D5"
+      type: "item"
+      item: { count: 1, id: "ae2:calculation_processor" }
+      count: 6
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BA0DB1604809B4"
+      type: "item"
+      item: { count: 1, id: "ae2:engineering_processor" }
+      count: 6
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BAE3C71040D4C1"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_smart_dense_cable" }
+      count: 6
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA2ACAA90D6238"
+      type: "item"
+      item: { count: 1, id: "ae2:blank_pattern" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA4DD59E5F25DA"
+      type: "item"
+      item: { count: 1, id: "ae2:annihilation_core" }
+      count: 4
+      random_bonus: 4
+      weight: 8.0f
+    }
+    {
+      id: "53BA1BCCE5723559"
+      type: "item"
+      item: { count: 1, id: "ae2:formation_core" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BAA6DA396B07FE"
+      type: "item"
+      item: { count: 1, id: "ae2:speed_card" }
+      count: 2
+      random_bonus: 2
+      weight: 5.0f
+    }
+    {
+      id: "53BAF0A3A0974AD6"
+      type: "item"
+      item: { count: 1, id: "ae2:capacity_card" }
+      count: 2
+      random_bonus: 2
+      weight: 3.0f
+    }
+    {
+      id: "53BA032BB836310F"
+      type: "item"
+      item: { count: 1, id: "ae2:crafting_card" }
+      count: 2
+      random_bonus: 2
+      weight: 2.0f
+    }
+  ]
+}

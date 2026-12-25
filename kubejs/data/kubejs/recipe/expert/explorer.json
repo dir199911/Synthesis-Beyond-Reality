@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WFW",
+    "SCS",
+    "WSW"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:cobweb"
+    },
+    "F": {
+      "item": "kubejs:survey_case"
+    },
+    "S": {
+      "item": "minecraft:cracked_stone_bricks"
+    },
+    "C": {
+      "item": "minecraft:compass"
+    }
+  },
+  "result": {
+    "id": "explorerscompass:explorerscompass",
+    "count": 1
+  }
+}

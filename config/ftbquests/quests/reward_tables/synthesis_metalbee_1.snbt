@@ -1,0 +1,91 @@
+{
+  id: "53B937A60BE0FC6F"
+  order_index: 103
+  icon: { count: 1, id: "alltheores:platinum_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAA6456A838CAF"
+      type: "item"
+      item: { count: 1, id: "alltheores:platinum_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 20.0f
+    }
+    {
+      id: "53BA558AD6AFE927"
+      type: "item"
+      item: { count: 1, id: "alltheores:invar_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 18.0f
+    }
+    {
+      id: "53BA1521D4371A04"
+      type: "item"
+      item: { count: 1, id: "alltheores:electrum_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BA31E9260EBD56"
+      type: "item"
+      item: { count: 1, id: "alltheores:constantan_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BA9E346F4857A2"
+      type: "item"
+      item: { count: 1, id: "alltheores:steel_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA6C329598C569"
+      type: "item"
+      item: { count: 1, id: "alltheores:aluminum_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BA0BC24D733C65"
+      type: "item"
+      item: { count: 1, id: "alltheores:silver_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BA5AA9E52EF41A"
+      type: "item"
+      item: { count: 1, id: "alltheores:uranium_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 5.0f
+    }
+    {
+      id: "53BAA7362A3D15CB"
+      type: "item"
+      item: { count: 1, id: "productivebees:wax" }
+      count: 8
+      random_bonus: 8
+      weight: 3.0f
+    }
+    {
+      id: "53BA0CBF2D4223EA"
+      type: "item"
+      item: { count: 1, id: "productivebees:honey_treat" }
+      count: 4
+      random_bonus: 4
+      weight: 2.0f
+    }
+  ]
+}

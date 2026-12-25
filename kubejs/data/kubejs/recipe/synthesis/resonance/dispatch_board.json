@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PAP",
+    "WCM",
+    "BRB"
+  ],
+  "key": {
+    "P": {
+      "item": "industrialforegoing:plastic"
+    },
+    "A": {
+      "item": "ae2:engineering_processor"
+    },
+    "W": {
+      "item": "integrateddynamics:part_redstone_writer"
+    },
+    "C": {
+      "item": "pneumaticcraft:printed_circuit_board"
+    },
+    "M": {
+      "item": "computercraft:wired_modem"
+    },
+    "B": {
+      "item": "immersivepetroleum:bitumen"
+    },
+    "R": {
+      "item": "actuallyadditions:empowered_restonia_crystal"
+    }
+  },
+  "result": {
+    "id": "kubejs:dispatch_board",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "block.modular_machinery_reborn.controller": "Контроллер машины",
+  "block.modular_machinery_reborn.casing_plain": "Модульный корпус",
+  "block.modular_machinery_reborn.casing_reinforced": "Усиленный модульный корпус",
+  "block.modular_machinery_reborn.inputbus_tiny": "Крошечный предметный вход",
+  "block.modular_machinery_reborn.inputbus_small": "Малый предметный вход",
+  "block.modular_machinery_reborn.inputbus_reinforced": "Усиленный предметный вход",
+  "block.modular_machinery_reborn.outputbus_tiny": "Крошечный предметный выход",
+  "block.modular_machinery_reborn.outputbus_small": "Малый предметный выход",
+  "block.modular_machinery_reborn.outputbus_reinforced": "Усиленный предметный выход",
+  "block.modular_machinery_reborn.fluidinputhatch_reinforced": "Усиленный жидкостный вход",
+  "block.modular_machinery_reborn.energyinputhatch_tiny": "Крошечный энергетический вход",
+  "block.modular_machinery_reborn.energyinputhatch_small": "Малый энергетический вход",
+  "block.modular_machinery_reborn.energyinputhatch_big": "Большой энергетический вход"
+}

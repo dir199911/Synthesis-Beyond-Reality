@@ -1,0 +1,91 @@
+{
+  id: "53BA185C5DE3D784"
+  order_index: 248
+  icon: { count: 1, id: "justdirethings:ferricore_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA842E637C7F6A"
+      type: "item"
+      item: { count: 1, id: "justdirethings:ferricore_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BAFE66BF2B35AA"
+      type: "item"
+      item: { count: 1, id: "justdirethings:raw_ferricore" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BAB93F951A098E"
+      type: "item"
+      item: { count: 1, id: "justdirethings:coal_t1" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BA99DB4025E403"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BA8F1D551586DE"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA9C28DE9A8E2E"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 8
+      weight: 8.0f
+    }
+    {
+      id: "53BA379279FBD4F1"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BA38FE283C9931"
+      type: "item"
+      item: { count: 1, id: "minecraft:lapis_lazuli" }
+      count: 8
+      random_bonus: 6
+      weight: 5.0f
+    }
+    {
+      id: "53BA44D08A4D348E"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 3.0f
+    }
+    {
+      id: "53BA03915269CA8D"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 2
+      random_bonus: 2
+      weight: 2.0f
+    }
+  ]
+}

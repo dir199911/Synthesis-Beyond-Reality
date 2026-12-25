@@ -1,0 +1,91 @@
+{
+  id: "53B915153D09F765"
+  order_index: 137
+  icon: { count: 1, id: "geneticsresequenced:organic_matter" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA39256EBE1E58"
+      type: "item"
+      item: { count: 1, id: "geneticsresequenced:organic_matter" }
+      count: 6
+      random_bonus: 6
+      weight: 14.0f
+    }
+    {
+      id: "53BA7049410FB6FD"
+      type: "item"
+      item: { count: 1, id: "geneticsresequenced:cell" }
+      count: 3
+      random_bonus: 3
+      weight: 14.0f
+    }
+    {
+      id: "53BA34A8C8DE6EC1"
+      type: "item"
+      item: { count: 1, id: "minecraft:slime_ball" }
+      count: 8
+      random_bonus: 8
+      weight: 13.0f
+    }
+    {
+      id: "53BA42E7EABF2090"
+      type: "item"
+      item: { count: 1, id: "minecraft:bone" }
+      count: 10
+      random_bonus: 10
+      weight: 12.0f
+    }
+    {
+      id: "53BA5030B0854A0B"
+      type: "item"
+      item: { count: 1, id: "minecraft:leather" }
+      count: 8
+      random_bonus: 8
+      weight: 11.0f
+    }
+    {
+      id: "53BAE42A28B67620"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA766D27D14497"
+      type: "item"
+      item: { count: 1, id: "minecraft:ghast_tear" }
+      count: 2
+      random_bonus: 2
+      weight: 9.0f
+    }
+    {
+      id: "53BA424BB97E473E"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 12
+      random_bonus: 8
+      weight: 7.0f
+    }
+    {
+      id: "53BA3D2D6A381B43"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 3
+      random_bonus: 3
+      weight: 6.0f
+    }
+    {
+      id: "53BAA4F49E5B57BD"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 4
+      random_bonus: 4
+      weight: 4.0f
+    }
+  ]
+}

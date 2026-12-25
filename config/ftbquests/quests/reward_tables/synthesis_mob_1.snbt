@@ -1,0 +1,91 @@
+{
+  id: "53B9E3C23D4B8EC8"
+  order_index: 58
+  icon: { count: 1, id: "minecraft:ender_pearl" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAF27ACD01AB85"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 2
+      random_bonus: 3
+      weight: 20.0f
+    }
+    {
+      id: "53BA54D3B4E5B106"
+      type: "item"
+      item: { count: 1, id: "minecraft:blaze_rod" }
+      count: 2
+      random_bonus: 3
+      weight: 18.0f
+    }
+    {
+      id: "53BAC8E3CB9A9018"
+      type: "item"
+      item: { count: 1, id: "minecraft:slime_ball" }
+      count: 4
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BA7FC3187B2A84"
+      type: "item"
+      item: { count: 1, id: "minecraft:gunpowder" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BADF2B395AA4CF"
+      type: "item"
+      item: { count: 1, id: "minecraft:bone" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BAE81FA9D0F202"
+      type: "item"
+      item: { count: 1, id: "minecraft:string" }
+      count: 6
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BA05C033E2D7CE"
+      type: "item"
+      item: { count: 1, id: "minecraft:phantom_membrane" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BA74354510D28E"
+      type: "item"
+      item: { count: 1, id: "minecraft:ghast_tear" }
+      count: 1
+      random_bonus: 2
+      weight: 5.0f
+    }
+    {
+      id: "53BA520582FADC2C"
+      type: "item"
+      item: { count: 1, id: "minecraft:magma_cream" }
+      count: 3
+      random_bonus: 3
+      weight: 3.0f
+    }
+    {
+      id: "53BA65D9DE8CBF67"
+      type: "item"
+      item: { count: 1, id: "minecraft:spider_eye" }
+      count: 6
+      random_bonus: 4
+      weight: 2.0f
+    }
+  ]
+}

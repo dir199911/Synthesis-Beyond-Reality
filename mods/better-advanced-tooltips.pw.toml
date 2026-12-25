@@ -1,0 +1,12 @@
+filename = "better-advanced-tooltips-2101.1.0-build.5.jar"
+name = "Better Advanced Tooltips"
+side = "both"
+
+[download]
+hash = "5b73537b908764f2d3fd593a0f56a8b1b034bc50"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8576077
+project-id = 1637623

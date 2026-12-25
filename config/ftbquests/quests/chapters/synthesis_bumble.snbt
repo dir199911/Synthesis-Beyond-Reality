@@ -1,0 +1,1524 @@
+{
+  id: "53B0012000000056"
+  filename: "synthesis_bumble"
+  group: "53B0011000000006"
+  order_index: 5
+  icon: {
+    count: 1
+    id: "the_bumblezone:honey_compass"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_bumble.png"
+      x: 0.137d
+      y: -0.387d
+      width: 22.049d
+      height: 35.424d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_bumble.png"
+      x: 0.137d
+      y: -13.344d
+      width: 19.261d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000055001"
+      x: -5.113d
+      y: -2.262d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055001"
+          type: "advancement"
+          advancement: "the_bumblezone:teleportation/is_near_beehive"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055001"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055001"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055002"
+      x: -3.363d
+      y: -2.262d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000055001"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055002"
+          type: "advancement"
+          advancement: "the_bumblezone:teleportation/teleport_to_bumblezone_pearl"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055002"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055002"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055003"
+      x: -1.613d
+      y: -2.262d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000055002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000055003"
+          type: "item"
+          item: {
+            count: 1
+            id: "the_bumblezone:honey_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055003"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055003"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055004"
+      x: 0.137d
+      y: -2.262d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000055003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000055004"
+          type: "item"
+          item: {
+            count: 1
+            id: "the_bumblezone:bee_bread"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055004"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055005"
+      x: 1.887d
+      y: -2.262d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000055004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000055005"
+          type: "item"
+          item: {
+            count: 1
+            id: "the_bumblezone:pollen_puff"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055005"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055005"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055006"
+      x: 3.637d
+      y: -2.262d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000055005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000055006"
+          type: "item"
+          item: {
+            count: 1
+            id: "the_bumblezone:buzzing_briefcase"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055006"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055006"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055007"
+      x: 5.387d
+      y: -2.262d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000055006"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055007"
+          type: "advancement"
+          advancement: "the_bumblezone:teleportation/teleport_out_of_bumblezone"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055007"
+          type: "random"
+          table_id: 6032864943040400720L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055007"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055008"
+      x: -5.113d
+      y: -3.912d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000055008"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:piston"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055008"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055008"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055009"
+      x: -5.113d
+      y: -5.562d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055008"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055009"
+          type: "advancement"
+          advancement: "the_bumblezone:teleportation/teleport_to_bumblezone_piston"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055009"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055009"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055010"
+      x: -3.363d
+      y: -0.613d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055002"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055010"
+          type: "advancement"
+          advancement: "the_bumblezone:combs_and_wax/comb_cutter_tool"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055010"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055010"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055011"
+      x: -3.363d
+      y: 1.037d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055010"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055011"
+          type: "advancement"
+          advancement: "the_bumblezone:combs_and_wax/comb_cutter_extra_drops"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055011"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055011"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055012"
+      x: -3.363d
+      y: 2.687d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055011"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055012"
+          type: "advancement"
+          advancement: "the_bumblezone:combs_and_wax/honey_cocoon_silk_touch"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055012"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055012"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055013"
+      x: -3.363d
+      y: 4.337d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000055013"
+          type: "item"
+          item: {
+            count: 1
+            id: "the_bumblezone:honey_compass"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055013"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055013"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055014"
+      x: -3.363d
+      y: 5.988d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055013"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055014"
+          type: "advancement"
+          advancement: "the_bumblezone:structures/enter_throne_pillar"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055014"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055014"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055015"
+      x: -3.363d
+      y: 7.637d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055014"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055015"
+          type: "advancement"
+          advancement: "the_bumblezone:the_queens_desire/the_beginning"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055015"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055015"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055016"
+      x: -3.363d
+      y: 9.287d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000055016"
+          type: "item"
+          item: {
+            count: 1
+            id: "the_bumblezone:royal_jelly_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055016"
+          type: "random"
+          table_id: 6032864943040400720L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055016"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055017"
+      x: -3.363d
+      y: 10.938d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055016"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055017"
+          type: "advancement"
+          advancement: "the_bumblezone:the_queens_desire/journeys_end"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055017"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055017"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055018"
+      x: -3.363d
+      y: 12.587d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055017"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055018"
+          type: "advancement"
+          advancement: "the_bumblezone:essence/bee_essence_infusion"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055018"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055018"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055019"
+      x: -1.613d
+      y: -3.912d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055003"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055019"
+          type: "advancement"
+          advancement: "the_bumblezone:honey_bucket/honey_bucket_bee_grow"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055019"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055019"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055020"
+      x: -1.613d
+      y: -5.562d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055019"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055020"
+          type: "advancement"
+          advancement: "the_bumblezone:honey_bucket/honey_bucket_bee_love"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055020"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055020"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055021"
+      x: -1.613d
+      y: -7.212d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055020"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055021"
+          type: "advancement"
+          advancement: "the_bumblezone:honey_bucket/honey_bucket_brood"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055021"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055021"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055022"
+      x: -1.613d
+      y: -8.862d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055021"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055022"
+          type: "advancement"
+          advancement: "the_bumblezone:beehemoth/tamed_beehemoth"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055022"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055022"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055023"
+      x: -1.613d
+      y: -10.512d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055022"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055023"
+          type: "advancement"
+          advancement: "the_bumblezone:beehemoth/queen_beehemoth"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055023"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055023"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055024"
+      x: 0.137d
+      y: -0.613d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055004"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055024"
+          type: "advancement"
+          advancement: "the_bumblezone:armor/craft_flower_headwear"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055024"
+          type: "random"
+          table_id: 6032864943040400720L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055024"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055025"
+      x: 0.137d
+      y: 1.037d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055024"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055025"
+          type: "advancement"
+          advancement: "the_bumblezone:armor/dye_flower_headwear"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055025"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055025"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055026"
+      x: 0.137d
+      y: 2.687d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055025"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055026"
+          type: "advancement"
+          advancement: "the_bumblezone:armor/honey_bee_leggings_flower_pollen"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055026"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055026"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055027"
+      x: 0.137d
+      y: 4.337d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055026"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055027"
+          type: "advancement"
+          advancement: "the_bumblezone:armor/honey_bee_leggings_pollen_removal"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055027"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055027"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055028"
+      x: 0.137d
+      y: 5.988d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055027"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055028"
+          type: "advancement"
+          advancement: "the_bumblezone:armor/carpenter_bee_boots_wall_hanging"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055028"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055028"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055029"
+      x: 0.137d
+      y: 7.637d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055028"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055029"
+          type: "advancement"
+          advancement: "the_bumblezone:armor/bumble_bee_chestplate_max_flight"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055029"
+          type: "random"
+          table_id: 6032864943040400720L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055029"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055030"
+      x: 1.887d
+      y: -3.912d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000055030"
+          type: "item"
+          item: {
+            count: 1
+            id: "the_bumblezone:honey_crystal_shards"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055030"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055030"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055031"
+      x: 1.887d
+      y: -5.562d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000055031"
+          type: "item"
+          item: {
+            count: 1
+            id: "the_bumblezone:honey_crystal_shield"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055031"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055031"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055032"
+      x: 1.887d
+      y: -7.212d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000055032"
+          type: "item"
+          item: {
+            count: 1
+            id: "the_bumblezone:sticky_honey_redstone"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055032"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055032"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055033"
+      x: 1.887d
+      y: -8.862d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000055033"
+          type: "item"
+          item: {
+            count: 1
+            id: "the_bumblezone:redstone_honey_web"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055033"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055033"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055034"
+      x: 3.637d
+      y: -0.613d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000055034"
+          type: "item"
+          item: {
+            count: 1
+            id: "the_bumblezone:crystalline_flower"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055034"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055034"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055035"
+      x: 3.637d
+      y: 1.037d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055034"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055035"
+          type: "advancement"
+          advancement: "the_bumblezone:crystalline_flower/grow_crystalline_flower"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055035"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055035"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055036"
+      x: 3.637d
+      y: 2.687d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055035"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055036"
+          type: "advancement"
+          advancement: "the_bumblezone:crystalline_flower/enchant_crystalline_flower"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055036"
+          type: "random"
+          table_id: 6032864943040400720L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055036"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055037"
+      x: 5.387d
+      y: -3.912d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000055037"
+          type: "item"
+          item: {
+            count: 1
+            id: "the_bumblezone:royal_jelly_bottle"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055037"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055037"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055038"
+      x: 5.387d
+      y: -5.562d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055037"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055038"
+          type: "advancement"
+          advancement: "the_bumblezone:honey_bucket/drink_royal_jelly_bottle"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055038"
+          type: "random"
+          table_id: 6032976581325859890L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055038"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000055039"
+      x: 5.387d
+      y: -7.212d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000055038"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000055039"
+          type: "advancement"
+          advancement: "the_bumblezone:honey_bucket/royal_jelly_block_piston"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000055039"
+          type: "random"
+          table_id: 6032864943040400720L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000055039"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+        {
+          id: "53B0016000055039"
+          type: "random"
+          table_id: 6032952608303148999L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

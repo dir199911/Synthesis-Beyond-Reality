@@ -1,0 +1,91 @@
+{
+  id: "53B9F38F2D09B1E4"
+  order_index: 105
+  icon: { count: 1, id: "integrateddynamics:crystalized_menril_chunk" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAC6D777412838"
+      type: "item"
+      item: { count: 1, id: "integrateddynamics:crystalized_menril_chunk" }
+      count: 8
+      random_bonus: 8
+      weight: 14.0f
+    }
+    {
+      id: "53BAF4D6F6A889A8"
+      type: "item"
+      item: { count: 1, id: "integrateddynamics:crystalized_chorus_chunk" }
+      count: 4
+      random_bonus: 4
+      weight: 14.0f
+    }
+    {
+      id: "53BAE262B49D7E51"
+      type: "item"
+      item: { count: 1, id: "integrateddynamics:cable" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BA2331ACAAA7CB"
+      type: "item"
+      item: { count: 1, id: "integrateddynamics:variable" }
+      count: 4
+      random_bonus: 4
+      weight: 12.0f
+    }
+    {
+      id: "53BA42A924D87D78"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 8
+      weight: 11.0f
+    }
+    {
+      id: "53BA3153CAB260A5"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA956FA5A82EDC"
+      type: "item"
+      item: { count: 1, id: "minecraft:glowstone_dust" }
+      count: 6
+      random_bonus: 6
+      weight: 9.0f
+    }
+    {
+      id: "53BA9B4870FEFF53"
+      type: "item"
+      item: { count: 1, id: "minecraft:chorus_fruit" }
+      count: 4
+      random_bonus: 4
+      weight: 7.0f
+    }
+    {
+      id: "53BAF0D2F4AA73BF"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BAFC247DC632A0"
+      type: "item"
+      item: { count: 1, id: "minecraft:lapis_lazuli" }
+      count: 6
+      random_bonus: 6
+      weight: 4.0f
+    }
+  ]
+}

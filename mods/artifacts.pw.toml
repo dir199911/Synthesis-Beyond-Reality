@@ -1,0 +1,12 @@
+filename = "artifacts-neoforge-13.2.5.jar"
+name = "Artifacts"
+side = "both"
+
+[download]
+hash = "fb6cd3be2d034dde369ffd7558c95c6daa44189e"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8791899
+project-id = 312353

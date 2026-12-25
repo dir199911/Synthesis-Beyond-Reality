@@ -1,0 +1,2344 @@
+{
+  id: "53B0012000000050"
+  filename: "synthesis_res"
+  group: "53B0011000000005"
+  order_index: 9
+  icon: {
+    count: 1
+    id: "kubejs:resonant_crystal"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_res.png"
+      x: 0.184d
+      y: 2.702d
+      width: 40.606d
+      height: 46.293d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_res.png"
+      x: 0.184d
+      y: -14.913d
+      width: 36.59d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_res_1.png"
+      x: -5.962d
+      y: -10.431d
+      width: 2.596d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_res_2.png"
+      x: -5.962d
+      y: -0.201d
+      width: 2.596d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_res_3.png"
+      x: -2.463d
+      y: 1.119d
+      width: 3.685d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_res_4.png"
+      x: -2.463d
+      y: 14.249d
+      width: 2.596d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/mmr_crystallizer.png"
+      x: 0d
+      y: 18.32d
+      width: 10.168d
+      height: 5.65d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000049001"
+      x: -14.712d
+      y: -5.481d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049001"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(kubejs:resonance_seeds)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049001"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049001"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049002"
+      x: -12.962d
+      y: -5.481d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000049001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049002"
+          type: "item"
+          item: {
+            count: 1
+            id: "modular_machinery_reborn:modularium"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 5L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049002"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049003"
+      x: -11.212d
+      y: -5.481d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000049002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049003"
+          type: "item"
+          item: {
+            count: 1
+            id: "modular_machinery_reborn:casing_plain"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 12L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049003"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049003"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000049003"
+          type: "random"
+          table_id: 6032924956060175433L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000049004"
+      x: -9.462d
+      y: -8.781d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000049003"
+      ]
+      icon: {
+        count: 1
+        id: "productivemetalworks:casting_table"
+      }
+      tasks: [
+        {
+          id: "53B0014000049004"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "productivemetalworks:casting_table"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049004"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049005"
+      x: -7.712d
+      y: -8.781d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000049004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049005"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:rotor_insert"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049005"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049005"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049006"
+      x: -5.962d
+      y: -8.781d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000049005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049006"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:resonance_bed"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049006"
+          type: "random"
+          table_id: 6033129510262560374L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049006"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000049006"
+          type: "random"
+          table_id: 6032936658239086273L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000049007"
+      x: -4.212d
+      y: -8.781d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000049006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049007"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:dispatch_board"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049007"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049007"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049008"
+      x: -9.462d
+      y: -5.481d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000049003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049008"
+          type: "item"
+          item: {
+            count: 1
+            id: "modular_machinery_reborn:casing_reinforced"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 6L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049008"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049008"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049009"
+      x: -7.712d
+      y: -5.481d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000049008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049009"
+          type: "item"
+          item: {
+            count: 1
+            id: "ae2:quartz_glass"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 6L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049009"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049009"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049010"
+      x: -5.962d
+      y: -5.481d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000049009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049010"
+          type: "item"
+          item: {
+            count: 1
+            id: "ae2:pattern_provider"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049010"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049010"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049011"
+      x: -2.463d
+      y: -7.131d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000049007"
+        "53B0013000049010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049011"
+          type: "item"
+          item: {
+            count: 1
+            id: "modular_machinery_reborn:controller"
+            components: {
+              "modular_machinery_reborn:machine": "kubejs:resonance_crystallizer"
+            }
+          }
+          consume_items: false
+          match_components: "fuzzy"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049011"
+          type: "random"
+          table_id: 6033129510262560374L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049011"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000049011"
+          type: "random"
+          table_id: 6032936658239086273L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000049012"
+      x: -9.462d
+      y: -2.181d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000049003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049012"
+          type: "item"
+          item: {
+            count: 1
+            id: "modular_machinery_reborn:inputbus_tiny"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049012"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049012"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049013"
+      x: -7.712d
+      y: -2.181d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000049012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049013"
+          type: "item"
+          item: {
+            count: 1
+            id: "modular_machinery_reborn:inputbus_small"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049013"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049013"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049014"
+      x: -5.962d
+      y: -2.181d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000049013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049014"
+          type: "item"
+          item: {
+            count: 1
+            id: "modular_machinery_reborn:outputbus_small"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049014"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049014"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049015"
+      x: -4.212d
+      y: -2.181d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000049014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049015"
+          type: "item"
+          item: {
+            count: 1
+            id: "modular_machinery_reborn:energyinputhatch_small"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049015"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049015"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049016"
+      x: -2.463d
+      y: -2.181d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000049015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049016"
+          type: "item"
+          item: {
+            count: 1
+            id: "modular_machinery_reborn_ars:sourceinputhatch_small"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049016"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049016"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049017"
+      x: -0.713d
+      y: -2.181d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000049016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049017"
+          type: "item"
+          item: {
+            count: 1
+            id: "modular_machinery_reborn_mekanism:chemicalinputhatch_small"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049017"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049017"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049018"
+      x: 1.037d
+      y: -5.481d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000049011"
+        "53B0013000049017"
+      ]
+      icon: {
+        count: 1
+        id: "modular_machinery_reborn:controller"
+      }
+      tasks: [
+        {
+          id: "53B0014000049018"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "modular_machinery_reborn:controller"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049018"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049018"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049019"
+      x: 2.787d
+      y: -8.781d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000049018"
+      ]
+      icon: {
+        count: 1
+        id: "modular_machinery_reborn_ars:sourceinputhatch_small"
+      }
+      tasks: [
+        {
+          id: "53B0014000049019"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "modular_machinery_reborn_ars:sourceinputhatch_small"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049019"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049019"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049020"
+      x: 4.538d
+      y: -8.781d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000049019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049020"
+          type: "item"
+          item: {
+            count: 1
+            id: "ars_nouveau:dominion_wand"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049020"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049020"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049021"
+      x: 2.787d
+      y: -5.481d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000049018"
+      ]
+      icon: {
+        count: 1
+        id: "modular_machinery_reborn_mekanism:chemicalinputhatch_small"
+      }
+      tasks: [
+        {
+          id: "53B0014000049021"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "modular_machinery_reborn_mekanism:chemicalinputhatch_small"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049021"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049021"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049022"
+      x: 4.538d
+      y: -5.481d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000049021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049022"
+          type: "item"
+          item: {
+            count: 1
+            id: "mekanism:basic_pressurized_tube"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049022"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049022"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049023"
+      x: 3.575d
+      y: -2.181d
+      shape: "hexagon"
+      size: 1.3d
+      optional: false
+      dependencies: [
+        "53B0013000049018"
+      ]
+      icon: {
+        count: 1
+        id: "modular_machinery_reborn:energyinputhatch_small"
+      }
+      tasks: [
+        {
+          id: "53B0014000049023"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "modular_machinery_reborn:energyinputhatch_small"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049023"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049023"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049024"
+      x: 5.325d
+      y: -2.181d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000049023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049024"
+          type: "item"
+          item: {
+            count: 1
+            id: "ae2:charged_certus_quartz_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049024"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049024"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049025"
+      x: 7.075d
+      y: -2.181d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000049024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049025"
+          type: "item"
+          item: {
+            count: 1
+            id: "ars_nouveau:source_gem"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049025"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049025"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049026"
+      x: 8.038d
+      y: -7.131d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000049020"
+        "53B0013000049022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049026"
+          type: "item"
+          item: {
+            count: 1
+            id: "ae2:fluix_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049026"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049026"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049027"
+      x: 9.788d
+      y: -5.481d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000049025"
+        "53B0013000049026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049027"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:resonant_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049027"
+          type: "random"
+          table_id: 6033067308926652851L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049027"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000049027"
+          type: "random"
+          table_id: 6032936658239086273L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000049027"
+          type: "item"
+          item: {
+            count: 1
+            id: "ae2:item_p2p_tunnel"
+          }
+          count: 8
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000049028"
+      x: 11.538d
+      y: -5.481d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000049027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049028"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:route_beacon"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049028"
+          type: "random"
+          table_id: 6033129510262560374L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049028"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000049028"
+          type: "random"
+          table_id: 6032936658239086273L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000049029"
+      x: 4.538d
+      y: -10.431d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000049020"
+      ]
+      icon: {
+        count: 1
+        id: "ars_nouveau:source_jar"
+      }
+      tasks: [
+        {
+          id: "53B0014000049029"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "ars_nouveau:source_jar"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049029"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049029"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049030"
+      x: 2.787d
+      y: -12.081d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000049029"
+      ]
+      icon: {
+        count: 1
+        id: "ars_nouveau:agronomic_sourcelink"
+      }
+      tasks: [
+        {
+          id: "53B0014000049030"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "ars_nouveau:agronomic_sourcelink"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049030"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049030"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049031"
+      x: 6.288d
+      y: -12.081d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000049029"
+      ]
+      icon: {
+        count: 1
+        id: "arseng:me_source_jar"
+      }
+      tasks: [
+        {
+          id: "53B0014000049031"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "arseng:me_source_jar"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049031"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049031"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049032"
+      x: 6.288d
+      y: -4.656d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000049022"
+      ]
+      icon: {
+        count: 1
+        id: "mekanism:basic_chemical_tank"
+      }
+      tasks: [
+        {
+          id: "53B0014000049032"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "mekanism:basic_chemical_tank"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049032"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049032"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049033"
+      x: 2.787d
+      y: -0.531d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000049023"
+      ]
+      icon: {
+        count: 1
+        id: "mekanism:advanced_energy_cube"
+      }
+      tasks: [
+        {
+          id: "53B0014000049033"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "mekanism:advanced_energy_cube"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049033"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049033"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049034"
+      x: 11.538d
+      y: -2.181d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000049027"
+      ]
+      icon: {
+        count: 1
+        id: "ae2:pattern_provider"
+      }
+      tasks: [
+        {
+          id: "53B0014000049034"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "ae2:pattern_provider"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049034"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049034"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049035"
+      x: 13.288d
+      y: -2.181d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000049034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049035"
+          type: "item"
+          item: {
+            count: 1
+            id: "ae2:processing_pattern"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049035"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049035"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049036"
+      x: 15.038d
+      y: -2.181d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000049035"
+      ]
+      icon: {
+        count: 1
+        id: "modular_machinery_reborn:outputbus_small"
+      }
+      tasks: [
+        {
+          id: "53B0014000049036"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "modular_machinery_reborn:outputbus_small"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049036"
+          type: "random"
+          table_id: 6033017670329254147L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049036"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049037"
+      x: -9.462d
+      y: 6.069d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049037"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_occ_roots"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049037"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049037"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049038"
+      x: -9.462d
+      y: 7.719d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049038"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_mal_nature"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049038"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049038"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049039"
+      x: -9.462d
+      y: 9.369d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049039"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_the_spec"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049039"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049039"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049040"
+      x: -5.962d
+      y: 7.719d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000049037"
+        "53B0013000049038"
+        "53B0013000049039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049040"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:facet_bond"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049040"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049040"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049041"
+      x: -6.925d
+      y: 2.769d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049041"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_occ_nature"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049041"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049041"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049042"
+      x: -5.175d
+      y: 2.769d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049042"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_spec_roots"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049042"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049042"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049043"
+      x: -3.425d
+      y: 2.769d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049043"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_mal_the"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049043"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049043"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049044"
+      x: -4.212d
+      y: 4.419d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000049041"
+        "53B0013000049042"
+        "53B0013000049043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049044"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:facet_pulse"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049044"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049044"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049045"
+      x: -1.5d
+      y: 2.769d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049045"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_occ_spec"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049045"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049045"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049046"
+      x: 0.25d
+      y: 2.769d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049046"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_the_nature"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049046"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049046"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049047"
+      x: 2d
+      y: 2.769d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049047"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_mal_roots"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049047"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049047"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049048"
+      x: -0.713d
+      y: 4.419d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000049045"
+        "53B0013000049046"
+        "53B0013000049047"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049048"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:facet_trace"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049048"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049048"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049049"
+      x: 4.538d
+      y: 6.069d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049049"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_occ_the"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049049"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049049"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049050"
+      x: 4.538d
+      y: 7.719d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049050"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_mal_spec"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049050"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049050"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049051"
+      x: 4.538d
+      y: 9.369d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049051"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_nature_roots"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049051"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049051"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049052"
+      x: 1.037d
+      y: 7.719d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000049049"
+        "53B0013000049050"
+        "53B0013000049051"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049052"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:facet_shift"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049052"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049052"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049053"
+      x: -4.212d
+      y: 12.669d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049053"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_occ_mal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049053"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049053"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049054"
+      x: -2.463d
+      y: 12.669d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049054"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_the_roots"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049054"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049054"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049055"
+      x: -0.713d
+      y: 12.669d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000049055"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:seed_spec_nature"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049055"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049055"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049056"
+      x: -2.463d
+      y: 11.019d
+      shape: "hexagon"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "53B0013000049053"
+        "53B0013000049054"
+        "53B0013000049055"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049056"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:facet_light"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049056"
+          type: "random"
+          table_id: 6032931709495436055L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049056"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000049057"
+      x: -2.463d
+      y: 7.719d
+      shape: "octagon"
+      size: 1.5d
+      optional: true
+      dependencies: [
+        "53B0013000049040"
+        "53B0013000049044"
+        "53B0013000049048"
+        "53B0013000049052"
+        "53B0013000049056"
+      ]
+      tasks: [
+        {
+          id: "53B0014000049057"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:spectrum_prism"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000049057"
+          type: "random"
+          table_id: 6033039380226780134L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000049057"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000049057"
+          type: "random"
+          table_id: 6032936658239086273L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0019000049057"
+          type: "item"
+          item: {
+            count: 1
+            id: "sophisticatedstorage:stack_upgrade_tier_4"
+          }
+          count: 2
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

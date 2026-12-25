@@ -1,0 +1,12 @@
+filename = "Easy_Tweaker-neoforge-1.21.1-1.0.5.jar"
+name = "Easy CraftTweaker"
+side = "both"
+
+[download]
+hash = "23af2ab3079501466f1aaffa791734cd8a5dc38b"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10173633
+project-id = 1361340

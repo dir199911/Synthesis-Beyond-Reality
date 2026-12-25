@@ -1,0 +1,1829 @@
+{
+  id: "53B0012000000044"
+  filename: "synthesis_pneu"
+  group: "53B0011000000005"
+  order_index: 3
+  icon: {
+    count: 1
+    id: "pneumaticcraft:pressure_chamber_valve"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_pneu.png"
+      x: 0.117d
+      y: -0.341d
+      width: 30.428d
+      height: 33.526d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_pneu.png"
+      x: 0.117d
+      y: -12.484d
+      width: 27.553d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000043001"
+      x: -10.462d
+      y: 1.92d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000043001"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:ingot_iron_compressed"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043001"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043001"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B001A000043001"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:ingot_iron_compressed"
+          }
+          count: 12
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000043002"
+      x: -8.712d
+      y: 1.92d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000043001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043002"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:air_compressor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043002"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043003"
+      x: -6.962d
+      y: 1.92d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000043002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043003"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:pressure_tube"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043003"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043003"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043004"
+      x: -5.212d
+      y: 1.92d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000043003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043004"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:pressure_gauge_module"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043004"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043005"
+      x: -3.463d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043005"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:safety_tube_module"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043005"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043005"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043006"
+      x: -1.713d
+      y: -1.38d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000043005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043006"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:pressure_chamber_wall"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043006"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043006"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043007"
+      x: 0.037d
+      y: -1.38d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000043006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043007"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:pressure_chamber_glass"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043007"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043007"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043008"
+      x: 1.787d
+      y: -1.38d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000043007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043008"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:pressure_chamber_valve"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043008"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043008"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043009"
+      x: -1.713d
+      y: 1.92d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000043005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043009"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:pressure_chamber_interface"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043009"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043009"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043010"
+      x: 0.037d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043010"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:pneumatic_wrench"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043010"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043010"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043011"
+      x: 3.537d
+      y: 0.27d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043008"
+        "53B0013000043010"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000043011"
+          type: "advancement"
+          advancement: "pneumaticcraft:pressure_chamber"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043011"
+          type: "random"
+          table_id: 6032982350953030356L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043011"
+          type: "xp"
+          xp: 40
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043012"
+      x: 5.288d
+      y: 0.27d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000043011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043012"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:compressed_iron_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043012"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043012"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000043012"
+          type: "random"
+          table_id: 6032936658239086273L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000043013"
+      x: -5.212d
+      y: 5.22d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000043003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043013"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:refinery"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043013"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043013"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043014"
+      x: -3.463d
+      y: 5.22d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000043013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043014"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:refinery_output"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043014"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043014"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043015"
+      x: -1.713d
+      y: 5.22d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043015"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:lpg_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043015"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043015"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043016"
+      x: 0.037d
+      y: 5.22d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043016"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:thermopneumatic_processing_plant"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043016"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043016"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043017"
+      x: 1.787d
+      y: 5.22d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043017"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:plastic_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043017"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043017"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043018"
+      x: 3.537d
+      y: 5.22d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043018"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:plastic"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043018"
+          type: "random"
+          table_id: 6032982350953030356L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043018"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B001A000043018"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:plastic"
+          }
+          count: 16
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000043019"
+      x: 7.038d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043012"
+        "53B0013000043018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043019"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:empty_pcb"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 3L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043019"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043019"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043020"
+      x: 8.788d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043020"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:uv_light_box"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043020"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043020"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043021"
+      x: 1.787d
+      y: 8.52d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043021"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:etching_acid_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043021"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043021"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043022"
+      x: 3.537d
+      y: 8.52d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043022"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:etching_tank"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043022"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043022"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043023"
+      x: 7.038d
+      y: 6.87d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043020"
+        "53B0013000043022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043023"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:unassembled_pcb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043023"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043023"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043024"
+      x: 8.788d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043024"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:transistor"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043024"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043024"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043025"
+      x: 10.538d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043025"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:capacitor"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043025"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043025"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043026"
+      x: 8.788d
+      y: 6.87d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000043023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043026"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:crafting_table"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043026"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043026"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043027"
+      x: 10.538d
+      y: 5.22d
+      shape: "octagon"
+      size: 1.45d
+      optional: false
+      dependencies: [
+        "53B0013000043025"
+        "53B0013000043026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043027"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:printed_circuit_board"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043027"
+          type: "random"
+          table_id: 6032982350953030356L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043027"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000043027"
+          type: "random"
+          table_id: 6032936658239086273L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000043028"
+      x: -8.712d
+      y: 0.27d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000043002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043028"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:manometer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043028"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043028"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043029"
+      x: -8.712d
+      y: -1.38d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000043028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043029"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:regulator_tube_module"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043029"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043029"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043030"
+      x: -8.712d
+      y: -3.03d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000043029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043030"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:advanced_pressure_tube"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043030"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043030"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043031"
+      x: -8.712d
+      y: -4.68d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000043030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043031"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:flux_compressor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043031"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043031"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043032"
+      x: 1.787d
+      y: -3.03d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000043008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043032"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:omnidirectional_hopper"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043032"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043032"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043033"
+      x: 1.787d
+      y: -4.68d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000043032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043033"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:liquid_hopper"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043033"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043033"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043034"
+      x: 1.787d
+      y: -6.33d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000043033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043034"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:air_canister"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043034"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043034"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043035"
+      x: 1.787d
+      y: -7.98d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000043034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043035"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:charging_station"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043035"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043035"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043036"
+      x: -1.713d
+      y: 6.87d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000043015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043036"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:heat_pipe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043036"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043036"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043037"
+      x: -1.713d
+      y: 8.52d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000043036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043037"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:heat_sink"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043037"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043037"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043038"
+      x: -1.713d
+      y: 10.17d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000043037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043038"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:vortex_tube"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043038"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043038"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043039"
+      x: -1.713d
+      y: 11.82d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000043038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043039"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:heat_frame"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043039"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043039"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043040"
+      x: 8.788d
+      y: 0.27d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000043024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043040"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:assembly_platform"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043040"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043040"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043041"
+      x: 8.788d
+      y: -1.38d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000043040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043041"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:assembly_io_unit_import"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043041"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043041"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043042"
+      x: 8.788d
+      y: -3.03d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000043041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043042"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:assembly_io_unit_export"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043042"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043042"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043043"
+      x: 8.788d
+      y: -4.68d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000043042"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043043"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:assembly_controller"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043043"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043043"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043044"
+      x: 8.788d
+      y: -6.33d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000043043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043044"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:assembly_drill"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043044"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043044"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043045"
+      x: 8.788d
+      y: -7.98d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000043044"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043045"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:assembly_laser"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043045"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043045"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000043046"
+      x: 8.788d
+      y: -9.63d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000043045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000043046"
+          type: "item"
+          item: {
+            count: 1
+            id: "pneumaticcraft:assembly_program_drill_laser"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000043046"
+          type: "random"
+          table_id: 6032857995093405872L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000043046"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

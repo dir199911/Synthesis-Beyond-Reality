@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CAC",
+    "PBH",
+    "CDC"
+  ],
+  "key": {
+    "A": {
+      "item": "appmek:chemical_storage_cell_1k"
+    },
+    "P": {
+      "item": "pneumaticcraft:printed_circuit_board"
+    },
+    "B": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "H": {
+      "item": "appliedpneumatics:air_cell_1k"
+    },
+    "C": {
+      "item": "mekanism:hdpe_sheet"
+    },
+    "D": {
+      "item": "extendedae:concurrent_processor"
+    }
+  },
+  "result": {
+    "id": "kubejs:pressure_bridge",
+    "count": 1
+  }
+}

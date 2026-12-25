@@ -1,0 +1,91 @@
+{
+  id: "53B91A9735FD5519"
+  order_index: 128
+  icon: { count: 1, id: "cataclysm:ancient_metal_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA80B34B872F05"
+      type: "item"
+      item: { count: 1, id: "cataclysm:ancient_metal_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 20.0f
+    }
+    {
+      id: "53BA4FD09B14A633"
+      type: "item"
+      item: { count: 1, id: "cataclysm:black_steel_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 18.0f
+    }
+    {
+      id: "53BAA201DBC74759"
+      type: "item"
+      item: { count: 1, id: "minecraft:netherite_scrap" }
+      count: 2
+      random_bonus: 2
+      weight: 15.0f
+    }
+    {
+      id: "53BA2735FEE57403"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA5112FC6D3990"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA3B926588FDF1"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 6
+      random_bonus: 4
+      weight: 8.0f
+    }
+    {
+      id: "53BAC542058047A9"
+      type: "item"
+      item: { count: 1, id: "minecraft:ghast_tear" }
+      count: 3
+      random_bonus: 3
+      weight: 6.0f
+    }
+    {
+      id: "53BAFF6ACE0DE230"
+      type: "item"
+      item: { count: 1, id: "minecraft:echo_shard" }
+      count: 1
+      random_bonus: 2
+      weight: 5.0f
+    }
+    {
+      id: "53BA8084CD0A460A"
+      type: "item"
+      item: { count: 1, id: "minecraft:totem_of_undying" }
+      count: 1
+      random_bonus: 0
+      weight: 3.0f
+    }
+    {
+      id: "53BA1D865CC4DE4F"
+      type: "item"
+      item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+      count: 1
+      random_bonus: 0
+      weight: 2.0f
+    }
+  ]
+}

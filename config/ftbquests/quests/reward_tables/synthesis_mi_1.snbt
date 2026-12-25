@@ -1,0 +1,91 @@
+{
+  id: "53B958C5979C8806"
+  order_index: 46
+  icon: { count: 1, id: "modern_industrialization:bronze_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAF7A3336096F5"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:bronze_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BA75048423CD98"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:bronze_plate" }
+      count: 4
+      random_bonus: 4
+      weight: 18.0f
+    }
+    {
+      id: "53BA0AE00930FCDA"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:bronze_gear" }
+      count: 2
+      random_bonus: 2
+      weight: 15.0f
+    }
+    {
+      id: "53BACD2C13273D49"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:copper_plate" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA57E9160F56B2"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:iron_plate" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAD04A7504316B"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:tin_plate" }
+      count: 4
+      random_bonus: 4
+      weight: 8.0f
+    }
+    {
+      id: "53BA4BA8796AAC17"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:steel_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 6.0f
+    }
+    {
+      id: "53BA11FFAA0560D8"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:steel_plate" }
+      count: 2
+      random_bonus: 2
+      weight: 5.0f
+    }
+    {
+      id: "53BA4F9A17E89A07"
+      type: "item"
+      item: { count: 1, id: "modern_industrialization:rubber_sheet" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BA5FD1EEC20219"
+      type: "item"
+      item: { count: 1, id: "minecraft:coal" }
+      count: 8
+      random_bonus: 8
+      weight: 2.0f
+    }
+  ]
+}

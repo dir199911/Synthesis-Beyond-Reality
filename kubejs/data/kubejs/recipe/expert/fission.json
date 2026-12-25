@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LXL",
+    "ARA",
+    "LXL"
+  ],
+  "key": {
+    "L": {
+      "tag": "c:ingots/lead"
+    },
+    "X": {
+      "item": "mekanism:steel_casing"
+    },
+    "A": {
+      "item": "mekanism:alloy_reinforced"
+    },
+    "R": {
+      "item": "kubejs:resonant_crystal"
+    }
+  },
+  "result": {
+    "id": "mekanismgenerators:fission_reactor_casing",
+    "count": 8
+  }
+}

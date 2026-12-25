@@ -1,0 +1,91 @@
+{
+  id: "53B9972BC943039E"
+  order_index: 83
+  icon: { count: 1, id: "evilcraft:dark_gem" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAE0199FBBA835"
+      type: "item"
+      item: { count: 1, id: "evilcraft:dark_gem" }
+      count: 6
+      random_bonus: 6
+      weight: 20.0f
+    }
+    {
+      id: "53BA93D902FE90B0"
+      type: "item"
+      item: { count: 1, id: "evilcraft:dark_gem_crushed" }
+      count: 6
+      random_bonus: 6
+      weight: 18.0f
+    }
+    {
+      id: "53BA50C18B1B5A29"
+      type: "item"
+      item: { count: 1, id: "evilcraft:dark_power_gem" }
+      count: 2
+      random_bonus: 2
+      weight: 15.0f
+    }
+    {
+      id: "53BAE11EB624542B"
+      type: "item"
+      item: { count: 1, id: "evilcraft:condensed_blood" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BAA41863568F67"
+      type: "item"
+      item: { count: 1, id: "evilcraft:hardened_blood_shard" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAB477A8F7BC69"
+      type: "item"
+      item: { count: 1, id: "evilcraft:blood_potash" }
+      count: 4
+      random_bonus: 4
+      weight: 8.0f
+    }
+    {
+      id: "53BAC05290F0CBE7"
+      type: "item"
+      item: { count: 1, id: "evilcraft:poison_sac" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BA9E38CEF1C49B"
+      type: "item"
+      item: { count: 1, id: "evilcraft:ender_tear" }
+      count: 1
+      random_bonus: 1
+      weight: 5.0f
+    }
+    {
+      id: "53BA7461DB790833"
+      type: "item"
+      item: { count: 1, id: "minecraft:obsidian" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BA315ABEF3ACEB"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 6
+      weight: 2.0f
+    }
+  ]
+}

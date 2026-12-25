@@ -1,0 +1,12 @@
+filename = "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar"
+name = "Puzzles Lib"
+side = "both"
+
+[download]
+hash = "fd584167f1277aef5411a98a22390c65cabe6e07"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9331322
+project-id = 495476

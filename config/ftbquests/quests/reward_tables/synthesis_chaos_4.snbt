@@ -1,0 +1,91 @@
+{
+  id: "53B9C682C6046A78"
+  order_index: 173
+  icon: { count: 1, id: "minecraft:ender_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 4
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA4458635328D7"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:chaos_shard" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAAE322D576698"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:awakened_draconium_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BADAEF7064B975"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:draconic_io_crystal" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA5A000F1CEFC7"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:draconic_wireless_crystal" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAFAA35E53AE20"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:item_draconic_energy" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAFCC99C1EB004"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:item_draconic_speed" }
+      count: 2
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BAE9E9133F05C5"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:item_chaotic_energy" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BA653919183A64"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:item_chaotic_aoe" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BA3F9C59C8A0B0"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:item_chaotic_speed" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BACE8A46DF183E"
+      type: "item"
+      item: { count: 1, id: "draconicevolution:item_chaotic_damage" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+filename = "AE2 Molecular Assembler Plus-1.2.1-neoforge-1.21.1.jar"
+name = "AE2 Molecular Assembler Plus"
+side = "both"
+
+[download]
+hash = "532c70325913942e536623934077be5f18a049c81b23e551752e05e00b792e93f8c605fa71a5576185039ad1f9dfe268c020043c9dd00d6f2794f4a94127e61f"
+hash-format = "sha512"
+url = "https://cdn.modrinth.com/data/6qtKVvuy/versions/s6dgoGLf/AE2%20Molecular%20Assembler%20Plus-1.2.1-neoforge-1.21.1.jar"
+
+[update.modrinth]
+mod-id = "6qtKVvuy"
+version = "s6dgoGLf"

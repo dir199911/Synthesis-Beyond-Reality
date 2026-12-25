@@ -1,0 +1,1599 @@
+{
+  id: "53B0012000000024"
+  filename: "synthesis_xy"
+  group: "53B0011000000003"
+  order_index: 6
+  icon: {
+    count: 1
+    id: "xycraft_machines:extractor"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_xy.png"
+      x: 0.029d
+      y: -0.319d
+      width: 30.221d
+      height: 20.05d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_xy.png"
+      x: 0.029d
+      y: -6.687d
+      width: 27.231d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000023001"
+      x: -8.775d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000023001"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_world:kivi"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023001"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023001"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000023001"
+          type: "random"
+          table_id: 6033002886943513656L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000023002"
+      x: -7.025d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023002"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:gems/xychorium)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023002"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023002"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023003"
+      x: -5.275d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023003"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/aluminum)"
+            }
+          }
+          consume_items: false
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023003"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023003"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023004"
+      x: -3.525d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023004"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:aluminum_wrench"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023004"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023004"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023005"
+      x: -1.775d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023005"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:machine_base"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023005"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023005"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023006"
+      x: 0.85d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023006"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:port_item"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023006"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023006"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023007"
+      x: -0.025d
+      y: 1.095d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023007"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:pointed_dripstone"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023007"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023007"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023008"
+      x: 1.725d
+      y: 1.095d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000023007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023008"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:extractor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023008"
+          type: "random"
+          table_id: 6033073801212087769L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023008"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000023008"
+          type: "random"
+          table_id: 6032924956060175433L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000023009"
+      x: 3.475d
+      y: 1.095d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023008"
+      ]
+      icon: {
+        count: 1
+        id: "xycraft_machines:extractor"
+      }
+      tasks: [
+        {
+          id: "53B0014000023009"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "xycraft_machines:extractor"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023009"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023009"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023010"
+      x: 5.225d
+      y: 1.095d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023010"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:mud"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023010"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023010"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023011"
+      x: 5.225d
+      y: -0.555d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023011"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:cobblestone"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 16L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023011"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023011"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023012"
+      x: 6.975d
+      y: -0.555d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023012"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_world:kivi"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 16L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023012"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023012"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023013"
+      x: 3.475d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023013"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:buffer"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023013"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023013"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023014"
+      x: 5.225d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023013"
+      ]
+      icon: {
+        count: 1
+        id: "xycraft_machines:buffer"
+      }
+      tasks: [
+        {
+          id: "53B0014000023014"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "xycraft_machines:buffer"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023014"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023014"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023015"
+      x: 6.975d
+      y: 3.57d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000023014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023015"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:fabricator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023015"
+          type: "random"
+          table_id: 6033073801212087769L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023015"
+          type: "xp"
+          xp: 35
+          team_reward: false
+        }
+        {
+          id: "53B0016000023015"
+          type: "random"
+          table_id: 6032924956060175433L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000023016"
+      x: 8.725d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023015"
+      ]
+      icon: {
+        count: 1
+        id: "xycraft_machines:fabricator"
+      }
+      tasks: [
+        {
+          id: "53B0014000023016"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "xycraft_machines:fabricator"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023016"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023016"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023017"
+      x: 10.475d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000023016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023017"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:machine_base"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023017"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023017"
+          type: "xp"
+          xp: 12
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023018"
+      x: 1.725d
+      y: -0.555d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023018"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:bone_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023018"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023018"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023019"
+      x: 1.725d
+      y: -2.205d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023019"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:calcite"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023019"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023019"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023020"
+      x: 1.725d
+      y: -3.855d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023020"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:amethyst_shard"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023020"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023020"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023021"
+      x: 6.975d
+      y: -2.205d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023021"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:magma_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023021"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023021"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023022"
+      x: 8.725d
+      y: -2.205d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023022"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:stone"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 16L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023022"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023022"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023023"
+      x: 10.475d
+      y: -2.205d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023023"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:moss_block"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023023"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023023"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023024"
+      x: -0.025d
+      y: -0.555d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023024"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:port_fluid"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023024"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023024"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023025"
+      x: -1.775d
+      y: -0.555d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023025"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:valve"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023025"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023025"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023026"
+      x: -3.525d
+      y: -0.555d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023026"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:water_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023026"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023026"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023027"
+      x: -5.275d
+      y: -0.555d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000023026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023027"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:hydro_pump"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023027"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023027"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023028"
+      x: -7.025d
+      y: -0.555d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023028"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:dripstone_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023028"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023028"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023029"
+      x: -8.775d
+      y: -0.555d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023029"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:lava_bucket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023029"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023029"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023030"
+      x: -1.775d
+      y: 6.045d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023030"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:port_energy"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023030"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023030"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023031"
+      x: -3.525d
+      y: 6.045d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000023030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023031"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:pipe_energy"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 6L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023031"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023031"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023032"
+      x: -5.275d
+      y: 6.045d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000023031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023032"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:charger"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023032"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023032"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023033"
+      x: 2.6d
+      y: 6.045d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023033"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:item_io"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023033"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023033"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023034"
+      x: 4.35d
+      y: 6.045d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023034"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:collector"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023034"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023034"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023035"
+      x: 6.1d
+      y: 6.045d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023035"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:void_container"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023035"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023035"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023036"
+      x: -3.525d
+      y: 1.92d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023036"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:planter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023036"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023036"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023037"
+      x: -5.275d
+      y: 1.92d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023037"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:fluid_void"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023037"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023037"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023038"
+      x: -7.025d
+      y: 1.92d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023038"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:ignition_plate"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023038"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023038"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023039"
+      x: -8.775d
+      y: 1.92d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023039"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:light_field"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023039"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023039"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000023040"
+      x: -10.525d
+      y: 1.92d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000023039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000023040"
+          type: "item"
+          item: {
+            count: 1
+            id: "xycraft_machines:illumination_field"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000023040"
+          type: "random"
+          table_id: 6033023652067067637L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000023040"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

@@ -1,0 +1,62 @@
+{
+  "registryName": "kubejs:reality_stabilizer",
+  "localizedName": "Стабилизатор реальности",
+  "color": "#ffffd57a",
+  "controller": {
+    "missing_structure": "kubejs:controller/reality_stabilizer_rest",
+    "idle": "kubejs:controller/reality_stabilizer_rest",
+    "running": "kubejs:controller/reality_stabilizer_lit",
+    "errored": "kubejs:controller/reality_stabilizer_fault",
+    "paused": "kubejs:controller/reality_stabilizer_rest"
+  },
+  "structure": {
+    "pattern": [
+      [
+        "ccccc",
+        "cqqqc",
+        "cqtqc",
+        "cqqqc",
+        "ccccc"
+      ],
+      [
+        "tqqqt",
+        "q   q",
+        "q   q",
+        "q   q",
+        "tqqqt"
+      ],
+      [
+        "cimoc",
+        "q   q",
+        "a   g",
+        "q   q",
+        "ceqwc"
+      ],
+      [
+        "tqqqt",
+        "q   q",
+        "q   q",
+        "q   q",
+        "tqqqt"
+      ],
+      [
+        "ccccc",
+        "cqqqc",
+        "cqtqc",
+        "cqqqc",
+        "ccccc"
+      ]
+    ],
+    "keys": {
+      "c": "modular_machinery_reborn:casing_reinforced",
+      "q": "ae2:quartz_glass",
+      "i": "modular_machinery_reborn:inputbus_reinforced",
+      "o": "modular_machinery_reborn:outputbus_reinforced",
+      "a": "modular_machinery_reborn_ars:sourceinputhatch_reinforced",
+      "g": "modular_machinery_reborn_mekanism:chemicalinputhatch_reinforced",
+      "w": "modular_machinery_reborn:fluidinputhatch_reinforced",
+      "e": "modular_machinery_reborn:energyinputhatch_big",
+      "t": "ae2:fluix_block"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "BLB",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "B": {
+      "tag": "c:storage_blocks/redstone"
+    },
+    "L": {
+      "item": "kubejs:coupling_loop"
+    }
+  },
+  "result": {
+    "id": "pipez:energy_pipe",
+    "count": 16
+  }
+}

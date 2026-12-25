@@ -1,0 +1,91 @@
+{
+  id: "53B9C8A858F64DD9"
+  order_index: 55
+  icon: { count: 1, id: "xycraft_world:xychorium_gem_blue" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA1FBAEB6757DA"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:xychorium_gem_blue" }
+      count: 6
+      random_bonus: 6
+      weight: 14.0f
+    }
+    {
+      id: "53BAC62A6D0710A8"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:xychorium_gem_green" }
+      count: 6
+      random_bonus: 6
+      weight: 14.0f
+    }
+    {
+      id: "53BA5077EFCFB16A"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:xychorium_gem_red" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BA22B05BB6A488"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:xychorium_gem_dark" }
+      count: 6
+      random_bonus: 6
+      weight: 12.0f
+    }
+    {
+      id: "53BAE981628D5E9F"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:xychorium_gem_light" }
+      count: 6
+      random_bonus: 6
+      weight: 11.0f
+    }
+    {
+      id: "53BA40A2DC09189F"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:aluminum_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA356545250C7A"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:kivi" }
+      count: 8
+      random_bonus: 8
+      weight: 9.0f
+    }
+    {
+      id: "53BA399EA62B470A"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 7.0f
+    }
+    {
+      id: "53BA71F3182A78E8"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 6.0f
+    }
+    {
+      id: "53BA6F3A2A21181E"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 6
+      random_bonus: 6
+      weight: 4.0f
+    }
+  ]
+}

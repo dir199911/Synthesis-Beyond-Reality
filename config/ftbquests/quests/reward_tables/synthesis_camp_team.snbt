@@ -1,0 +1,91 @@
+{
+  id: "53B9F7294FA7D269"
+  order_index: 3
+  icon: { count: 1, id: "minecraft:ender_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA6688296372F6"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 8
+      random_bonus: 8
+      weight: 20.0f
+    }
+    {
+      id: "53BA86D3406A1A6A"
+      type: "item"
+      item: { count: 1, id: "minecraft:copper_ingot" }
+      count: 8
+      random_bonus: 8
+      weight: 18.0f
+    }
+    {
+      id: "53BA0CC640A62E97"
+      type: "item"
+      item: { count: 1, id: "minecraft:coal" }
+      count: 12
+      random_bonus: 12
+      weight: 15.0f
+    }
+    {
+      id: "53BA166762744E66"
+      type: "item"
+      item: { count: 1, id: "minecraft:flint" }
+      count: 8
+      random_bonus: 8
+      weight: 13.0f
+    }
+    {
+      id: "53BA77061756C0BA"
+      type: "item"
+      item: { count: 1, id: "minecraft:leather" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA1FA51756D9C7"
+      type: "item"
+      item: { count: 1, id: "minecraft:paper" }
+      count: 8
+      random_bonus: 8
+      weight: 8.0f
+    }
+    {
+      id: "53BA05E6E5DC89CF"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 8
+      weight: 6.0f
+    }
+    {
+      id: "53BA58529AF992E3"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 6
+      random_bonus: 6
+      weight: 5.0f
+    }
+    {
+      id: "53BA60F0D62DFB78"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:refill_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 3.0f
+    }
+    {
+      id: "53BA30B1D2170A2B"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 2.0f
+    }
+  ]
+}

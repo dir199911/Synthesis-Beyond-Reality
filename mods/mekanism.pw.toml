@@ -1,0 +1,12 @@
+filename = "Mekanism-1.21.1-10.7.19.85.jar"
+name = "Mekanism"
+side = "both"
+
+[download]
+hash = "b78945c40cfe7640408f3fd1e44da385a8c8b805"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 7904058
+project-id = 268560

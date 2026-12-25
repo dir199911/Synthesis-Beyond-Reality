@@ -1,0 +1,206 @@
+{
+  "type": "modular_machinery_reborn:machine_recipe",
+  "machine": "kubejs:quantum_forge",
+  "time": 2400,
+  "voidFailure": false,
+  "width": 172,
+  "height": 94,
+  "requirements": [
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:matrix_nine"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 6,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "avaritia:infinity_ingot"
+        },
+        "count": 2
+      },
+      "position": {
+        "x": 26,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "avaritia:neutron_ingot"
+        },
+        "count": 8
+      },
+      "position": {
+        "x": 46,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "draconicevolution:chaotic_core"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 6,
+        "y": 28
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:quantum_frame"
+        },
+        "count": 2
+      },
+      "position": {
+        "x": 26,
+        "y": 28
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:cold_start"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 46,
+        "y": 28
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:spectrum_prism"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 66,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "molecularmanipulator:transfinite_compute_nexus"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 66,
+        "y": 28
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "output",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:cosmic_axis"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 108,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "output",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:spectrum_prism"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 128,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "output",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "molecularmanipulator:transfinite_compute_nexus"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 148,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:energy_per_tick",
+      "mode": "input",
+      "amount": 8192,
+      "position": {
+        "x": 6,
+        "y": 54
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:source",
+      "mode": "input",
+      "source": 2000,
+      "position": {
+        "x": 44,
+        "y": 54
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:chemical",
+      "mode": "input",
+      "chemical": {
+        "chemical": "mekanismgenerators:fusion_fuel"
+      },
+      "amount": 2000,
+      "position": {
+        "x": 82,
+        "y": 54
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:fluid",
+      "mode": "input",
+      "fluid": {
+        "fluid": "minecraft:water",
+        "amount": 2000
+      },
+      "position": {
+        "x": 120,
+        "y": 54
+      }
+    }
+  ]
+}

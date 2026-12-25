@@ -1,0 +1,91 @@
+{
+  id: "53B92390A5C2CBEF"
+  order_index: 65
+  icon: { count: 1, id: "malum:refined_soulstone" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA66F76C2A42D0"
+      type: "item"
+      item: { count: 1, id: "malum:raw_soulstone" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BA002D42F34953"
+      type: "item"
+      item: { count: 1, id: "malum:refined_soulstone" }
+      count: 3
+      random_bonus: 3
+      weight: 18.0f
+    }
+    {
+      id: "53BA9E4066CFFFD4"
+      type: "item"
+      item: { count: 1, id: "malum:hex_ash" }
+      count: 4
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BAC2DF45E902AC"
+      type: "item"
+      item: { count: 1, id: "malum:blazing_quartz" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA8ED10EFC49DB"
+      type: "item"
+      item: { count: 1, id: "malum:arcane_charcoal" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA274E0FEAD36D"
+      type: "item"
+      item: { count: 1, id: "malum:alchemical_calx" }
+      count: 4
+      random_bonus: 4
+      weight: 8.0f
+    }
+    {
+      id: "53BA86641FE3B008"
+      type: "item"
+      item: { count: 1, id: "malum:runewood_log" }
+      count: 8
+      random_bonus: 8
+      weight: 6.0f
+    }
+    {
+      id: "53BA8BD8B0B4FC44"
+      type: "item"
+      item: { count: 1, id: "malum:arcane_spirit" }
+      count: 3
+      random_bonus: 3
+      weight: 5.0f
+    }
+    {
+      id: "53BACC60E28B3C08"
+      type: "item"
+      item: { count: 1, id: "malum:sacred_spirit" }
+      count: 3
+      random_bonus: 3
+      weight: 3.0f
+    }
+    {
+      id: "53BAE3647EB91C84"
+      type: "item"
+      item: { count: 1, id: "malum:wicked_spirit" }
+      count: 3
+      random_bonus: 3
+      weight: 2.0f
+    }
+  ]
+}

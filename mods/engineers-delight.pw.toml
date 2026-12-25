@@ -1,0 +1,12 @@
+filename = "engineers_delight-neoforge-1.21.1-2.0.1.jar"
+name = "Engineers Delight"
+side = "both"
+
+[download]
+hash = "90e310711f89926990e18782997e58087b814e39"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8541209
+project-id = 861437

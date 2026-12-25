@@ -1,0 +1,91 @@
+{
+  id: "53B91A0FB3D6CE97"
+  order_index: 178
+  icon: { count: 1, id: "allthemodium:vibranium_nugget" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAF851C987A7E3"
+      type: "item"
+      item: { count: 1, id: "allthemodium:allthemodium_nugget" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BA0B1BEAB559CC"
+      type: "item"
+      item: { count: 1, id: "allthemodium:vibranium_nugget" }
+      count: 2
+      random_bonus: 2
+      weight: 18.0f
+    }
+    {
+      id: "53BAEDBE70372EDD"
+      type: "item"
+      item: { count: 1, id: "alltheores:platinum_ingot" }
+      count: 8
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BA901F3A796FD1"
+      type: "item"
+      item: { count: 1, id: "mekanism:alloy_atomic" }
+      count: 6
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BADB4045BB8E35"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_refined_obsidian" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA6BAD918ACC49"
+      type: "item"
+      item: { count: 1, id: "ae2:engineering_processor" }
+      count: 8
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BA7C07623EEAF1"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_smart_dense_cable" }
+      count: 8
+      random_bonus: 8
+      weight: 6.0f
+    }
+    {
+      id: "53BA3BC3AB209283"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_4" }
+      count: 1
+      random_bonus: 0
+      weight: 5.0f
+    }
+    {
+      id: "53BAA1F918B88BF0"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_tank" }
+      count: 1
+      random_bonus: 0
+      weight: 3.0f
+    }
+    {
+      id: "53BA25E308DC9B76"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_barrel" }
+      count: 1
+      random_bonus: 0
+      weight: 2.0f
+    }
+  ]
+}

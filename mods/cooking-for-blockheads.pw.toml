@@ -1,0 +1,12 @@
+filename = "cookingforblockheads-neoforge-1.21.1-21.1.26.jar"
+name = "Cooking for Blockheads"
+side = "both"
+
+[download]
+hash = "8e200c033b37c358b81ba0225181b2871848311a"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10031270
+project-id = 231484

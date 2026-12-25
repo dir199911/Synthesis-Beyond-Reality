@@ -1,0 +1,2572 @@
+{
+  id: "53B0012000000013"
+  filename: "synthesis_pow"
+  group: "53B0011000000002"
+  order_index: 4
+  icon: {
+    count: 1
+    id: "powah:energizing_orb"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_pow.png"
+      x: 0.109d
+      y: -0.326d
+      width: 38.361d
+      height: 23.352d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_pow.png"
+      x: 0.109d
+      y: -8.109d
+      width: 34.578d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_pow_1.png"
+      x: 10.663d
+      y: 7.522d
+      width: 4.238d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000012001"
+      x: -13.837d
+      y: 0.498d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000012001"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:dielectric_paste"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012001"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012001"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012002"
+      x: -12.087d
+      y: 0.498d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012002"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:book"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012002"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012002"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012003"
+      x: -10.337d
+      y: 0.498d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012003"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:dielectric_rod"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012003"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012003"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012004"
+      x: -8.587d
+      y: 0.498d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012004"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:dielectric_casing"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012004"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012004"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012005"
+      x: -6.837d
+      y: 0.498d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012005"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:capacitor_basic_tiny"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012005"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012005"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012006"
+      x: -5.087d
+      y: 0.498d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012006"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energy_cell_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012006"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012006"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012007"
+      x: -3.338d
+      y: 0.498d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000012006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012007"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energy_cable_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012007"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012007"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012008"
+      x: -1.588d
+      y: 0.498d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012008"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energizing_orb"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012008"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012008"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012009"
+      x: 0.162d
+      y: 0.498d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012009"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energizing_rod_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012009"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012009"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012010"
+      x: 1.912d
+      y: 0.498d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012010"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:steel_energized"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012010"
+          type: "random"
+          table_id: 6032919445001927205L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012010"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+        {
+          id: "53B0016000012010"
+          type: "random"
+          table_id: 6033002886943513656L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B001A000012010"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:steel_energized"
+          }
+          count: 8
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000012011"
+      x: 3.662d
+      y: 0.498d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012011"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:capacitor_hardened"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012011"
+          type: "random"
+          table_id: 6033113934579179143L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012011"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012012"
+      x: 5.413d
+      y: 0.498d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012012"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energy_cell_hardened"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012012"
+          type: "random"
+          table_id: 6033113934579179143L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012012"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+        {
+          id: "53B0016000012012"
+          type: "random"
+          table_id: 6033002886943513656L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000012013"
+      x: -6.837d
+      y: -1.977d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012013"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:furnator_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012013"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012013"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012014"
+      x: -5.087d
+      y: -1.977d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012013"
+      ]
+      icon: {
+        count: 1
+        id: "powah:furnator_starter"
+      }
+      tasks: [
+        {
+          id: "53B0014000012014"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "powah:furnator_starter"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012014"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012014"
+          type: "xp"
+          xp: 5
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012015"
+      x: -3.338d
+      y: -1.977d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012015"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:magmator_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012015"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012015"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012016"
+      x: -1.588d
+      y: -1.977d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012016"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:thermoelectric_plate"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012016"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012016"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012017"
+      x: 0.162d
+      y: -1.977d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000012016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012017"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:thermo_generator_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012017"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012017"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012018"
+      x: 1.912d
+      y: -1.977d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012017"
+      ]
+      icon: {
+        count: 1
+        id: "powah:thermo_generator_starter"
+      }
+      tasks: [
+        {
+          id: "53B0014000012018"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "powah:thermo_generator_starter"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012018"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012018"
+          type: "xp"
+          xp: 5
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012019"
+      x: 3.662d
+      y: -1.977d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012019"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:photoelectric_pane"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012019"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012019"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012020"
+      x: 5.413d
+      y: -1.977d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012020"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:solar_panel_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012020"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012020"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012021"
+      x: 7.163d
+      y: -1.977d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012021"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:capacitor_basic"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012021"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012021"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012022"
+      x: 8.913d
+      y: -1.977d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000012021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012022"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:thermo_generator_basic"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012022"
+          type: "random"
+          table_id: 6033353253567676156L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012022"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+        {
+          id: "53B0016000012022"
+          type: "random"
+          table_id: 6033002886943513656L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000012023"
+      x: -5.087d
+      y: 2.972d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012023"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:wrench"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012023"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012023"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012024"
+      x: -3.338d
+      y: 2.972d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012024"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:battery_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012024"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012024"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012025"
+      x: -1.588d
+      y: 2.972d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012025"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energy_hopper_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012025"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012025"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012026"
+      x: 0.162d
+      y: 2.972d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000012025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012026"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energy_discharger_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012026"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012026"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012027"
+      x: 1.912d
+      y: 2.972d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012027"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:battery_basic"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012027"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012027"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012028"
+      x: 3.662d
+      y: 2.972d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000012027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012028"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energy_cable_basic"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012028"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012028"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012029"
+      x: 5.413d
+      y: 2.972d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012029"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energy_cell_basic"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012029"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012029"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012030"
+      x: 7.163d
+      y: 2.972d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012029"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012030"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energizing_rod_basic"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012030"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012030"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012031"
+      x: 8.913d
+      y: 2.972d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000012030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012031"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energizing_rod_hardened"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012031"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012031"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012032"
+      x: 10.663d
+      y: 2.972d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000012031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012032"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energy_cable_hardened"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012032"
+          type: "random"
+          table_id: 6033353253567676156L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012032"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012033"
+      x: -5.087d
+      y: -3.627d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012014"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012033"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:uraninite_raw"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012033"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012033"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012034"
+      x: -3.338d
+      y: -3.627d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012034"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:uraninite"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012034"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012034"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012035"
+      x: -1.588d
+      y: -3.627d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000012034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012035"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:reactor_starter"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 36L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012035"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012035"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012036"
+      x: 0.162d
+      y: -3.627d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012036"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:redstone_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012036"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012036"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012037"
+      x: 1.912d
+      y: -3.627d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012037"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:blue_ice"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012037"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012037"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012038"
+      x: 3.662d
+      y: -3.627d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012038"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:dry_ice"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012038"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012038"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012039"
+      x: 5.413d
+      y: -3.627d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012039"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:uraninite_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012039"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012039"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012040"
+      x: 7.163d
+      y: -3.627d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000012039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012040"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:reactor_basic"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012040"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012040"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012041"
+      x: 8.913d
+      y: -3.627d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000012040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012041"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:reactor_basic"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 36L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012041"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012041"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012042"
+      x: -3.338d
+      y: 4.623d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012042"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:blank_card"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012042"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012042"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012043"
+      x: -1.588d
+      y: 4.623d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012042"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012043"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:aerial_pearl"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012043"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012043"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012044"
+      x: 0.162d
+      y: 4.623d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012044"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:binding_card"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012044"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012044"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012045"
+      x: 1.912d
+      y: 4.623d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012044"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012045"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:player_transmitter_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012045"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012045"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012046"
+      x: 3.662d
+      y: 4.623d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012046"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:ender_core"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012046"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012046"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012047"
+      x: 5.413d
+      y: 4.623d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012046"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012047"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:ender_cell_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012047"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012047"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012048"
+      x: 7.163d
+      y: 4.623d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012047"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012048"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:ender_gate_starter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012048"
+          type: "random"
+          table_id: 6033353253567676156L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012048"
+          type: "xp"
+          xp: 30
+          team_reward: false
+        }
+        {
+          id: "53B0016000012048"
+          type: "random"
+          table_id: 6033002886943513656L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000012049"
+      x: 8.913d
+      y: 4.623d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012048"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012049"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:ender_gate_starter"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012049"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012049"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012050"
+      x: 10.663d
+      y: 4.623d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012049"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012050"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:player_transmitter_hardened"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012050"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012050"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012051"
+      x: 1.912d
+      y: -5.277d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012037"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012051"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:charged_snowball"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012051"
+          type: "random"
+          table_id: 6033336567149332435L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012051"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012052"
+      x: 3.662d
+      y: -5.277d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012051"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012052"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:crystal_blazing"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012052"
+          type: "random"
+          table_id: 6033201519551028496L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012052"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+        {
+          id: "53B001A000012052"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:crystal_blazing"
+          }
+          count: 6
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000012053"
+      x: 5.413d
+      y: -5.277d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012052"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012053"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:capacitor_blazing"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012053"
+          type: "random"
+          table_id: 6033201519551028496L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012053"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012054"
+      x: 7.163d
+      y: -5.277d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012053"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012054"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energizing_rod_blazing"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012054"
+          type: "random"
+          table_id: 6033201519551028496L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012054"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012055"
+      x: 8.913d
+      y: -5.277d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012054"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012055"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:crystal_niotic"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012055"
+          type: "random"
+          table_id: 6033392825810186855L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012055"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+        {
+          id: "53B001A000012055"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:crystal_niotic"
+          }
+          count: 6
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000012056"
+      x: 10.663d
+      y: -5.277d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012055"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012056"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:capacitor_niotic"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012056"
+          type: "random"
+          table_id: 6033392825810186855L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012056"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012057"
+      x: 12.413d
+      y: -5.277d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012056"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012057"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energizing_rod_niotic"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012057"
+          type: "random"
+          table_id: 6033392825810186855L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012057"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012058"
+      x: 3.662d
+      y: 6.272d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012046"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012058"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:crystal_spirited"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012058"
+          type: "random"
+          table_id: 6033314998570520567L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012058"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+        {
+          id: "53B001A000012058"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:crystal_spirited"
+          }
+          count: 6
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000012059"
+      x: 5.413d
+      y: 6.272d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012058"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012059"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:capacitor_spirited"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012059"
+          type: "random"
+          table_id: 6033314998570520567L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012059"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012060"
+      x: 7.163d
+      y: 6.272d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012059"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012060"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:energizing_rod_spirited"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012060"
+          type: "random"
+          table_id: 6033314998570520567L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012060"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012061"
+      x: 8.913d
+      y: 6.272d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012060"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012061"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:blazing_crystal_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012061"
+          type: "random"
+          table_id: 6033314998570520567L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012061"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012062"
+      x: 10.663d
+      y: 6.272d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012061"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012062"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:crystal_nitro"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 16L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012062"
+          type: "random"
+          table_id: 6033178518239323158L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012062"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+        {
+          id: "53B001A000012062"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:crystal_nitro"
+          }
+          count: 6
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000012063"
+      x: 12.413d
+      y: 6.272d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012062"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012063"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:capacitor_nitro"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012063"
+          type: "random"
+          table_id: 6033178518239323158L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012063"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000012064"
+      x: 14.163d
+      y: 6.272d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000012063"
+      ]
+      tasks: [
+        {
+          id: "53B0014000012064"
+          type: "item"
+          item: {
+            count: 1
+            id: "powah:battery_nitro"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000012064"
+          type: "random"
+          table_id: 6033178518239323158L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000012064"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

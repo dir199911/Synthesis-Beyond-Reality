@@ -1,0 +1,91 @@
+{
+  id: "53B9393C7F5011C5"
+  order_index: 194
+  icon: { count: 1, id: "minecraft:ender_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 6
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA22D147014370"
+      type: "item"
+      item: { count: 1, id: "avaritia:star_fuel_block" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BAC4A1DEE0DFB2"
+      type: "item"
+      item: { count: 1, id: "avaritia:compressed_chest" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA6F026BD127AE"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_omega_tier" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BAF9EC30423500"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_omega_tier" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BAB6DE2DEC8020"
+      type: "item"
+      item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+      count: 10
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA88786E62B009"
+      type: "item"
+      item: { count: 1, id: "avaritia:infinity_hoe" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BA09F7DA538E9D"
+      type: "item"
+      item: { count: 1, id: "avaritia:infinity_shovel" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BA77FA43DDF1ED"
+      type: "item"
+      item: { count: 1, id: "avaritia:infinity_axe" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BAA045FF6A47AE"
+      type: "item"
+      item: { count: 1, id: "avaritia:infinity_crossbow" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BAD50BE7877065"
+      type: "item"
+      item: { count: 1, id: "avaritia:infinity_trident" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+  ]
+}

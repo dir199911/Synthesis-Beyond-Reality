@@ -1,0 +1,91 @@
+{
+  id: "53B93F1393DACB93"
+  order_index: 197
+  icon: { count: 1, id: "minecraft:light_blue_shulker_box" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA401954393DFC"
+      type: "item"
+      item: { count: 1, id: "avaritia:refined_coal" }
+      count: 12
+      random_bonus: 12
+      weight: 14.0f
+    }
+    {
+      id: "53BAA1771943246F"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 12
+      random_bonus: 8
+      weight: 14.0f
+    }
+    {
+      id: "53BAB8F64BE3EF03"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 10
+      random_bonus: 8
+      weight: 13.0f
+    }
+    {
+      id: "53BA7DDD7FA9C393"
+      type: "item"
+      item: { count: 1, id: "minecraft:nether_star" }
+      count: 2
+      random_bonus: 2
+      weight: 12.0f
+    }
+    {
+      id: "53BA4828F4A1BA13"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:diamond_tank" }
+      count: 2
+      random_bonus: 2
+      weight: 11.0f
+    }
+    {
+      id: "53BAC3CC74BF920A"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_4" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAF8EF256E79FD"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_barrel" }
+      count: 1
+      random_bonus: 0
+      weight: 9.0f
+    }
+    {
+      id: "53BAF3CEBF75D7FF"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
+      count: 1
+      random_bonus: 0
+      weight: 7.0f
+    }
+    {
+      id: "53BA8DA211297052"
+      type: "item"
+      item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+      count: 3
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BAEB4ABCB6CC19"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
+      count: 1
+      random_bonus: 0
+      weight: 4.0f
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  id: "53BA386C3560B826"
+  order_index: 231
+  icon: { count: 1, id: "minecraft:netherite_scrap" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAA6DE922C1402"
+      type: "item"
+      item: { count: 1, id: "minecraft:netherite_scrap" }
+      count: 2
+      random_bonus: 2
+      weight: 20.0f
+    }
+    {
+      id: "53BADBD7C4355DEB"
+      type: "item"
+      item: { count: 1, id: "minecraft:ancient_debris" }
+      count: 1
+      random_bonus: 2
+      weight: 18.0f
+    }
+    {
+      id: "53BA89448B591A53"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 6
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BAE586E5826DA4"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BAAB1E41031E78"
+      type: "item"
+      item: { count: 1, id: "alltheores:platinum_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BADB3FB5CA08AC"
+      type: "item"
+      item: { count: 1, id: "alltheores:uranium_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BA57F1AEAB607A"
+      type: "item"
+      item: { count: 1, id: "minecraft:obsidian" }
+      count: 8
+      random_bonus: 8
+      weight: 6.0f
+    }
+    {
+      id: "53BA4B9041E3D92A"
+      type: "item"
+      item: { count: 1, id: "minecraft:echo_shard" }
+      count: 1
+      random_bonus: 2
+      weight: 5.0f
+    }
+    {
+      id: "53BA238AB645FDBD"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 12
+      random_bonus: 8
+      weight: 3.0f
+    }
+    {
+      id: "53BAAFFD1962B841"
+      type: "item"
+      item: { count: 1, id: "minecraft:shulker_shell" }
+      count: 2
+      random_bonus: 2
+      weight: 2.0f
+    }
+  ]
+}

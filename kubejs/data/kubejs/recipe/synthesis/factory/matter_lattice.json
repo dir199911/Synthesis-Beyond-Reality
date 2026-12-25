@@ -1,0 +1,150 @@
+{
+  "type": "modular_machinery_reborn:machine_recipe",
+  "machine": "kubejs:matter_replicator",
+  "time": 1800,
+  "voidFailure": false,
+  "width": 172,
+  "height": 94,
+  "requirements": [
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "allthemodium:allthemodium_ingot"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 6,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "allthemodium:vibranium_ingot"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 26,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "allthemodium:unobtainium_ingot"
+        },
+        "count": 1
+      },
+      "position": {
+        "x": 46,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:quantum_frame"
+        },
+        "count": 2
+      },
+      "position": {
+        "x": 6,
+        "y": 28
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "mekanism_extras:alloy_radiance"
+        },
+        "count": 8
+      },
+      "position": {
+        "x": 26,
+        "y": 28
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "input",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "draconicevolution:awakened_core"
+        },
+        "count": 2
+      },
+      "position": {
+        "x": 46,
+        "y": 28
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:item",
+      "mode": "output",
+      "sizedIngredient": {
+        "ingredient": {
+          "item": "kubejs:matter_lattice"
+        },
+        "count": 4
+      },
+      "position": {
+        "x": 108,
+        "y": 8
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:energy_per_tick",
+      "mode": "input",
+      "amount": 6144,
+      "position": {
+        "x": 6,
+        "y": 54
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:source",
+      "mode": "input",
+      "source": 2000,
+      "position": {
+        "x": 44,
+        "y": 54
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:chemical",
+      "mode": "input",
+      "chemical": {
+        "chemical": "mekanism:oxygen"
+      },
+      "amount": 1500,
+      "position": {
+        "x": 82,
+        "y": 54
+      }
+    },
+    {
+      "type": "modular_machinery_reborn:fluid",
+      "mode": "input",
+      "fluid": {
+        "fluid": "minecraft:water",
+        "amount": 2000
+      },
+      "position": {
+        "x": 120,
+        "y": 54
+      }
+    }
+  ]
+}

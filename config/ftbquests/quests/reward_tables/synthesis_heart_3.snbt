@@ -1,0 +1,91 @@
+{
+  id: "53B9C51747AF6485"
+  order_index: 217
+  icon: { count: 1, id: "minecraft:ender_chest" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 8
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA8685645FB411"
+      type: "item"
+      item: { count: 1, id: "avaritia:star_fuel_block" }
+      count: 6
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAACC7E38D82A0"
+      type: "item"
+      item: { count: 1, id: "avaritia:compressed_chest" }
+      count: 16
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA50660FB7064F"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_omega_tier" }
+      count: 3
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA744151213A14"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_omega_tier" }
+      count: 3
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAECCDAEB6A292"
+      type: "item"
+      item: { count: 1, id: "mekanism:ultimate_induction_provider" }
+      count: 3
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA10BEACB68176"
+      type: "item"
+      item: { count: 1, id: "mekanism:ultimate_induction_cell" }
+      count: 3
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAAD3EC29F9A3B"
+      type: "item"
+      item: { count: 1, id: "avaritia:infinity_chest" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA97EF0ED0E347"
+      type: "item"
+      item: { count: 1, id: "avaritia:infinity_axe" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BABEC3669A8611"
+      type: "item"
+      item: { count: 1, id: "avaritia:infinity_shovel" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BAA5C853073EF1"
+      type: "item"
+      item: { count: 1, id: "avaritia:infinity_hoe" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+  ]
+}

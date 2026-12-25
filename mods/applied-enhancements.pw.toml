@@ -1,0 +1,12 @@
+filename = "appliedenhancements-1.2.4.jar"
+name = "Applied Enhancements"
+side = "both"
+
+[download]
+hash = "ad84f31f07860eb783df6db0ea202691fc30a44b"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10441491
+project-id = 1665696

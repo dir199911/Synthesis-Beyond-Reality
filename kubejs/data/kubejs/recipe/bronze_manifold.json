@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PBW"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/copper"
+    },
+    "B": {
+      "tag": "c:ingots/bronze"
+    },
+    "W": {
+      "tag": "c:wires/copper"
+    }
+  },
+  "result": {
+    "id": "kubejs:bronze_manifold",
+    "count": 1
+  }
+}

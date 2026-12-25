@@ -1,0 +1,12 @@
+filename = "allthemorehammers-1.2.0.jar"
+name = "AllTheMoreHammers"
+side = "both"
+
+[download]
+hash = "3d9438c212b000af96819c477a167f0c55f4d74a"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9135897
+project-id = 1516386

@@ -1,0 +1,91 @@
+{
+  id: "53B9B44A5FDDF782"
+  order_index: 51
+  icon: { count: 1, id: "mekanism:alloy_infused" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA5B4A2227ACA7"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_osmium" }
+      count: 6
+      random_bonus: 4
+      weight: 14.0f
+    }
+    {
+      id: "53BA8226224A940E"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_steel" }
+      count: 4
+      random_bonus: 4
+      weight: 14.0f
+    }
+    {
+      id: "53BA01C21F655CA4"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_tin" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA2E562DF673CA"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_lead" }
+      count: 4
+      random_bonus: 4
+      weight: 12.0f
+    }
+    {
+      id: "53BAFA16ACB5864F"
+      type: "item"
+      item: { count: 1, id: "mekanism:alloy_infused" }
+      count: 3
+      random_bonus: 3
+      weight: 11.0f
+    }
+    {
+      id: "53BA25A8883F9310"
+      type: "item"
+      item: { count: 1, id: "mekanism:enriched_iron" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BA471C2173BF09"
+      type: "item"
+      item: { count: 1, id: "mekanism:enriched_carbon" }
+      count: 4
+      random_bonus: 4
+      weight: 9.0f
+    }
+    {
+      id: "53BAF487912E9AE0"
+      type: "item"
+      item: { count: 1, id: "mekanism:enriched_redstone" }
+      count: 4
+      random_bonus: 4
+      weight: 7.0f
+    }
+    {
+      id: "53BA1F0D5ADB437F"
+      type: "item"
+      item: { count: 1, id: "mekanism:dust_coal" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BA5B1C853EFD6D"
+      type: "item"
+      item: { count: 1, id: "mekanism:energy_tablet" }
+      count: 1
+      random_bonus: 1
+      weight: 4.0f
+    }
+  ]
+}

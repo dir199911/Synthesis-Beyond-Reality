@@ -1,0 +1,91 @@
+{
+  id: "53B9ED25F463318E"
+  order_index: 117
+  icon: { count: 1, id: "apotheosis:gem_dust" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BAE44F2F39B4C0"
+      type: "item"
+      item: { count: 1, id: "apotheosis:gem_dust" }
+      count: 6
+      random_bonus: 6
+      weight: 20.0f
+    }
+    {
+      id: "53BA4559CD63230B"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 12
+      random_bonus: 8
+      weight: 18.0f
+    }
+    {
+      id: "53BA70B4496232D0"
+      type: "item"
+      item: { count: 1, id: "minecraft:lapis_lazuli" }
+      count: 10
+      random_bonus: 10
+      weight: 15.0f
+    }
+    {
+      id: "53BAFC9C92F0DC06"
+      type: "item"
+      item: { count: 1, id: "minecraft:amethyst_shard" }
+      count: 8
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BA39B5E956920A"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:helmet_tome" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+    {
+      id: "53BAD5CDFE903B15"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:chestplate_tome" }
+      count: 1
+      random_bonus: 0
+      weight: 8.0f
+    }
+    {
+      id: "53BA5FE615672BA1"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:leggings_tome" }
+      count: 1
+      random_bonus: 0
+      weight: 6.0f
+    }
+    {
+      id: "53BAC9AD7D7D0763"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:boots_tome" }
+      count: 1
+      random_bonus: 0
+      weight: 5.0f
+    }
+    {
+      id: "53BA8724DB7327E7"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:weapon_tome" }
+      count: 1
+      random_bonus: 0
+      weight: 3.0f
+    }
+    {
+      id: "53BA872E998073E4"
+      type: "item"
+      item: { count: 1, id: "apothic_enchanting:pickaxe_tome" }
+      count: 1
+      random_bonus: 0
+      weight: 2.0f
+    }
+  ]
+}

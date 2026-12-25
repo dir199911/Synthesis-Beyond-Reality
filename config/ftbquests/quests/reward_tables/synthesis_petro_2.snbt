@@ -1,0 +1,91 @@
+{
+  id: "53B98DCBF8265A44"
+  order_index: 95
+  icon: { count: 1, id: "immersiveengineering:plate_duroplast" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA20DD8A6FAC01"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:ingot_steel" }
+      count: 6
+      random_bonus: 6
+      weight: 14.0f
+    }
+    {
+      id: "53BA01F3A18D19B0"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:plate_steel" }
+      count: 4
+      random_bonus: 4
+      weight: 14.0f
+    }
+    {
+      id: "53BA090DEAE80AA4"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:ingot_electrum" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BAA75757DC2490"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:ingot_constantan" }
+      count: 4
+      random_bonus: 4
+      weight: 12.0f
+    }
+    {
+      id: "53BAC8B139E771AA"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:ingot_aluminum" }
+      count: 4
+      random_bonus: 4
+      weight: 11.0f
+    }
+    {
+      id: "53BA2E65B1B8648E"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:plate_duroplast" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAB6DF298A359F"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:component_iron" }
+      count: 2
+      random_bonus: 2
+      weight: 9.0f
+    }
+    {
+      id: "53BAA8D7BDE0DBE3"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:component_steel" }
+      count: 2
+      random_bonus: 2
+      weight: 7.0f
+    }
+    {
+      id: "53BA282BDCF1F142"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:component_electronic" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BA96E2A3752EC7"
+      type: "item"
+      item: { count: 1, id: "immersiveengineering:slag" }
+      count: 8
+      random_bonus: 8
+      weight: 4.0f
+    }
+  ]
+}

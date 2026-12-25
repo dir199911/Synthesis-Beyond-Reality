@@ -1,0 +1,91 @@
+{
+  id: "53B955F09CD2A8D0"
+  order_index: 88
+  icon: { count: 1, id: "farmersdelight:cabbage" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BADBB684B200CC"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:rice" }
+      count: 8
+      random_bonus: 8
+      weight: 14.0f
+    }
+    {
+      id: "53BAE475BC0F0D5C"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:tomato" }
+      count: 8
+      random_bonus: 8
+      weight: 14.0f
+    }
+    {
+      id: "53BA1CE73B3DED34"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:onion" }
+      count: 8
+      random_bonus: 8
+      weight: 13.0f
+    }
+    {
+      id: "53BAED54E724E8A8"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:cabbage" }
+      count: 8
+      random_bonus: 8
+      weight: 12.0f
+    }
+    {
+      id: "53BA85E8AE1D6329"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:fruit_salad" }
+      count: 2
+      random_bonus: 2
+      weight: 11.0f
+    }
+    {
+      id: "53BA73A96FCEC1E1"
+      type: "item"
+      item: { count: 1, id: "farmersdelight:chocolate_pie" }
+      count: 2
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BAD70B34BC6F77"
+      type: "item"
+      item: { count: 1, id: "minecraft:honeycomb" }
+      count: 6
+      random_bonus: 6
+      weight: 9.0f
+    }
+    {
+      id: "53BA9CA55D9F54E2"
+      type: "item"
+      item: { count: 1, id: "minecraft:sugar" }
+      count: 8
+      random_bonus: 8
+      weight: 7.0f
+    }
+    {
+      id: "53BAA9F804E7ACAC"
+      type: "item"
+      item: { count: 1, id: "minecraft:apple" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BA8A0B28779310"
+      type: "item"
+      item: { count: 1, id: "minecraft:cocoa_beans" }
+      count: 6
+      random_bonus: 6
+      weight: 4.0f
+    }
+  ]
+}

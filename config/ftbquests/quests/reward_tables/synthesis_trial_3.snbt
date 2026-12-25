@@ -1,0 +1,91 @@
+{
+  id: "53B90CC0F457C695"
+  order_index: 220
+  icon: { count: 1, id: "mekanism:alloy_atomic" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 6
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA9A128902F7B1"
+      type: "item"
+      item: { count: 1, id: "mekanism:alloy_atomic" }
+      count: 8
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BA7671B2BDEF75"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_refined_obsidian" }
+      count: 12
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA9772032E2498"
+      type: "item"
+      item: { count: 1, id: "ae2:engineering_processor" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BA96BB00B25784"
+      type: "item"
+      item: { count: 1, id: "avaritia:refined_coal" }
+      count: 12
+      random_bonus: 12
+      weight: 10.0f
+    }
+    {
+      id: "53BA112D813A36BA"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:diamond_chest" }
+      count: 3
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAD0A17FD65276"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:diamond_tank" }
+      count: 3
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BA0C124CF55549"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_4" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAEC8964F5945B"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_3" }
+      count: 2
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BAE4EB9809EB76"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:netherite_barrel" }
+      count: 1
+      random_bonus: 1
+      weight: 10.0f
+    }
+    {
+      id: "53BA2F7FFF0712EE"
+      type: "item"
+      item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
+      count: 1
+      random_bonus: 0
+      weight: 10.0f
+    }
+  ]
+}

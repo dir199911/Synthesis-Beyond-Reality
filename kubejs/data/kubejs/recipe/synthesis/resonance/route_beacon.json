@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "LSL",
+    " F "
+  ],
+  "key": {
+    "C": {
+      "item": "kubejs:resonant_crystal"
+    },
+    "L": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "S": {
+      "item": "minecraft:spyglass"
+    },
+    "F": {
+      "item": "kubejs:coupling_loop"
+    }
+  },
+  "result": {
+    "id": "kubejs:route_beacon",
+    "count": 1
+  }
+}

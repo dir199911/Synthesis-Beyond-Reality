@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RIR",
+    "FCF",
+    "RNR"
+  ],
+  "key": {
+    "R": {
+      "item": "kubejs:resonant_crystal"
+    },
+    "I": {
+      "item": "avaritia:infinity_ingot"
+    },
+    "F": {
+      "item": "kubejs:quantum_frame"
+    },
+    "C": {
+      "item": "kubejs:sample_library"
+    },
+    "N": {
+      "item": "avaritia:neutron_ingot"
+    }
+  },
+  "result": {
+    "id": "kubejs:pillar_stone",
+    "count": 1
+  }
+}

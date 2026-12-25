@@ -1,0 +1,91 @@
+{
+  id: "53B9CEAC8059E675"
+  order_index: 146
+  icon: { count: 1, id: "bigreactors:yellorium_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA2BF9CC3DDE64"
+      type: "item"
+      item: { count: 1, id: "bigreactors:yellorium_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 20.0f
+    }
+    {
+      id: "53BA52180ECFB96A"
+      type: "item"
+      item: { count: 1, id: "bigreactors:graphite_ingot" }
+      count: 8
+      random_bonus: 8
+      weight: 18.0f
+    }
+    {
+      id: "53BAD222F47D09C6"
+      type: "item"
+      item: { count: 1, id: "bigreactors:cyanite_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BA6E66BC160B6B"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_uranium" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BAD2F263957A6E"
+      type: "item"
+      item: { count: 1, id: "mekanism:fluorite_gem" }
+      count: 10
+      random_bonus: 10
+      weight: 10.0f
+    }
+    {
+      id: "53BA380E37DB6A47"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_steel" }
+      count: 8
+      random_bonus: 8
+      weight: 8.0f
+    }
+    {
+      id: "53BAB7CDFA1AD464"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_lead" }
+      count: 8
+      random_bonus: 8
+      weight: 6.0f
+    }
+    {
+      id: "53BA177DFCC3F608"
+      type: "item"
+      item: { count: 1, id: "mekanism:induction_casing" }
+      count: 6
+      random_bonus: 6
+      weight: 5.0f
+    }
+    {
+      id: "53BA39C87C70CC68"
+      type: "item"
+      item: { count: 1, id: "mekanism:energy_tablet" }
+      count: 2
+      random_bonus: 2
+      weight: 3.0f
+    }
+    {
+      id: "53BA74E8FB0A7483"
+      type: "item"
+      item: { count: 1, id: "mekanism:hdpe_sheet" }
+      count: 4
+      random_bonus: 4
+      weight: 2.0f
+    }
+  ]
+}

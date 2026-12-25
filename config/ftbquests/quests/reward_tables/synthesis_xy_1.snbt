@@ -1,0 +1,91 @@
+{
+  id: "53B99B0C16FCC6F5"
+  order_index: 54
+  icon: { count: 1, id: "xycraft_world:xychorium_gem_blue" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA33545677CC89"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:xychorium_gem_blue" }
+      count: 6
+      random_bonus: 6
+      weight: 20.0f
+    }
+    {
+      id: "53BAB032C02019FC"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:xychorium_gem_green" }
+      count: 6
+      random_bonus: 6
+      weight: 18.0f
+    }
+    {
+      id: "53BA95B1F786F684"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:xychorium_gem_red" }
+      count: 6
+      random_bonus: 6
+      weight: 15.0f
+    }
+    {
+      id: "53BA61DA88B8B917"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:xychorium_gem_dark" }
+      count: 6
+      random_bonus: 6
+      weight: 13.0f
+    }
+    {
+      id: "53BA274786B23BF7"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:xychorium_gem_light" }
+      count: 6
+      random_bonus: 6
+      weight: 10.0f
+    }
+    {
+      id: "53BAD58884E864C2"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:aluminum_ingot" }
+      count: 6
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BAB681DE5EF4A6"
+      type: "item"
+      item: { count: 1, id: "xycraft_world:kivi" }
+      count: 8
+      random_bonus: 8
+      weight: 6.0f
+    }
+    {
+      id: "53BA79185D97C368"
+      type: "item"
+      item: { count: 1, id: "minecraft:quartz" }
+      count: 6
+      random_bonus: 6
+      weight: 5.0f
+    }
+    {
+      id: "53BACF665A257F8D"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BA4818B7C31EEF"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 6
+      random_bonus: 6
+      weight: 2.0f
+    }
+  ]
+}

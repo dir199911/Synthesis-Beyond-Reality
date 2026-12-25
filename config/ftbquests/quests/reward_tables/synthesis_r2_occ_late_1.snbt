@@ -1,0 +1,91 @@
+{
+  id: "53BA82609035E942"
+  order_index: 256
+  icon: { count: 1, id: "occultism:iesnium_ingot" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA2852648C45E9"
+      type: "item"
+      item: { count: 1, id: "occultism:iesnium_ingot" }
+      count: 3
+      random_bonus: 3
+      weight: 20.0f
+    }
+    {
+      id: "53BAB0915CADE96C"
+      type: "item"
+      item: { count: 1, id: "occultism:iesnium_dust" }
+      count: 3
+      random_bonus: 3
+      weight: 18.0f
+    }
+    {
+      id: "53BA5D2131331408"
+      type: "item"
+      item: { count: 1, id: "occultism:raw_iesnium" }
+      count: 3
+      random_bonus: 3
+      weight: 15.0f
+    }
+    {
+      id: "53BAD5372CE077CA"
+      type: "item"
+      item: { count: 1, id: "occultism:spirit_attuned_gem" }
+      count: 4
+      random_bonus: 4
+      weight: 13.0f
+    }
+    {
+      id: "53BA30261682677F"
+      type: "item"
+      item: { count: 1, id: "occultism:otherstone" }
+      count: 8
+      random_bonus: 8
+      weight: 10.0f
+    }
+    {
+      id: "53BAE156F31B4DA2"
+      type: "item"
+      item: { count: 1, id: "occultism:tallow" }
+      count: 6
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BA95511C297FC6"
+      type: "item"
+      item: { count: 1, id: "occultism:amethyst_dust" }
+      count: 8
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BAD2F693540E9C"
+      type: "item"
+      item: { count: 1, id: "occultism:crushed_end_stone" }
+      count: 6
+      random_bonus: 6
+      weight: 5.0f
+    }
+    {
+      id: "53BA8E264D9236B8"
+      type: "item"
+      item: { count: 1, id: "occultism:silver_ingot" }
+      count: 6
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BA96D3985B4DA5"
+      type: "item"
+      item: { count: 1, id: "minecraft:amethyst_shard" }
+      count: 6
+      random_bonus: 6
+      weight: 2.0f
+    }
+  ]
+}

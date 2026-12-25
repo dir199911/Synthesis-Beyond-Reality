@@ -1,0 +1,91 @@
+{
+  id: "53B943F0B6EB4454"
+  order_index: 174
+  icon: { count: 1, id: "mekanism_extras:alloy_radiance" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA88A81E75085A"
+      type: "item"
+      item: { count: 1, id: "mekanism:alloy_atomic" }
+      count: 8
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BA54BC2F8E48E8"
+      type: "item"
+      item: { count: 1, id: "mekanism_extras:alloy_radiance" }
+      count: 2
+      random_bonus: 2
+      weight: 18.0f
+    }
+    {
+      id: "53BADA7387AB7464"
+      type: "item"
+      item: { count: 1, id: "mekanism_extras:enriched_radiance" }
+      count: 2
+      random_bonus: 2
+      weight: 15.0f
+    }
+    {
+      id: "53BA57948B966AAD"
+      type: "item"
+      item: { count: 1, id: "mekanism_extras:enriched_osmium" }
+      count: 3
+      random_bonus: 3
+      weight: 13.0f
+    }
+    {
+      id: "53BA363C025EFBD5"
+      type: "item"
+      item: { count: 1, id: "mekanism_extras:enriched_lead" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BA5D20738B5D9A"
+      type: "item"
+      item: { count: 1, id: "mekanism:ultimate_control_circuit" }
+      count: 2
+      random_bonus: 1
+      weight: 8.0f
+    }
+    {
+      id: "53BA07F168DB6A6F"
+      type: "item"
+      item: { count: 1, id: "mekanism:induction_casing" }
+      count: 10
+      random_bonus: 10
+      weight: 6.0f
+    }
+    {
+      id: "53BA518A5FB50A24"
+      type: "item"
+      item: { count: 1, id: "mekanism:induction_port" }
+      count: 4
+      random_bonus: 4
+      weight: 5.0f
+    }
+    {
+      id: "53BA1D0E7F8AADAC"
+      type: "item"
+      item: { count: 1, id: "mekanism:ingot_refined_obsidian" }
+      count: 8
+      random_bonus: 8
+      weight: 3.0f
+    }
+    {
+      id: "53BA9115751DAFA5"
+      type: "item"
+      item: { count: 1, id: "mekanism:hdpe_sheet" }
+      count: 6
+      random_bonus: 4
+      weight: 2.0f
+    }
+  ]
+}

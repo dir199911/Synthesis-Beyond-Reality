@@ -1,0 +1,91 @@
+{
+  id: "53B9757BECC1A2D4"
+  order_index: 97
+  icon: { count: 1, id: "pneumaticcraft:ingot_iron_compressed" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA3B2456CC52A8"
+      type: "item"
+      item: { count: 1, id: "pneumaticcraft:ingot_iron_compressed" }
+      count: 6
+      random_bonus: 6
+      weight: 14.0f
+    }
+    {
+      id: "53BAE6E1C8F3A51B"
+      type: "item"
+      item: { count: 1, id: "pneumaticcraft:plastic" }
+      count: 6
+      random_bonus: 6
+      weight: 14.0f
+    }
+    {
+      id: "53BA5E8342D560C5"
+      type: "item"
+      item: { count: 1, id: "pneumaticcraft:compressed_iron_gear" }
+      count: 2
+      random_bonus: 2
+      weight: 13.0f
+    }
+    {
+      id: "53BA6C333FC332CB"
+      type: "item"
+      item: { count: 1, id: "pneumaticcraft:capacitor" }
+      count: 4
+      random_bonus: 4
+      weight: 12.0f
+    }
+    {
+      id: "53BA5B426656D015"
+      type: "item"
+      item: { count: 1, id: "pneumaticcraft:transistor" }
+      count: 4
+      random_bonus: 4
+      weight: 11.0f
+    }
+    {
+      id: "53BA9BADAFFBA845"
+      type: "item"
+      item: { count: 1, id: "pneumaticcraft:empty_pcb" }
+      count: 2
+      random_bonus: 2
+      weight: 10.0f
+    }
+    {
+      id: "53BAF99B210111A8"
+      type: "item"
+      item: { count: 1, id: "pneumaticcraft:lubricant_bucket" }
+      count: 1
+      random_bonus: 0
+      weight: 9.0f
+    }
+    {
+      id: "53BA1CC542401B94"
+      type: "item"
+      item: { count: 1, id: "pneumaticcraft:glycerol" }
+      count: 4
+      random_bonus: 4
+      weight: 7.0f
+    }
+    {
+      id: "53BAC30FB1901928"
+      type: "item"
+      item: { count: 1, id: "minecraft:coal" }
+      count: 8
+      random_bonus: 8
+      weight: 6.0f
+    }
+    {
+      id: "53BA0372B2530FA8"
+      type: "item"
+      item: { count: 1, id: "minecraft:redstone" }
+      count: 8
+      random_bonus: 8
+      weight: 4.0f
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  id: "53B991E9B8C5F155"
+  order_index: 115
+  icon: { count: 1, id: "minecraft:amethyst_shard" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 2
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA363D280BE01A"
+      type: "item"
+      item: { count: 1, id: "minecraft:experience_bottle" }
+      count: 8
+      random_bonus: 8
+      weight: 14.0f
+    }
+    {
+      id: "53BAA3E7FC4E9410"
+      type: "item"
+      item: { count: 1, id: "minecraft:amethyst_shard" }
+      count: 6
+      random_bonus: 6
+      weight: 14.0f
+    }
+    {
+      id: "53BADE83AEACB249"
+      type: "item"
+      item: { count: 1, id: "minecraft:diamond" }
+      count: 2
+      random_bonus: 3
+      weight: 13.0f
+    }
+    {
+      id: "53BA3F91A4315139"
+      type: "item"
+      item: { count: 1, id: "minecraft:emerald" }
+      count: 3
+      random_bonus: 3
+      weight: 12.0f
+    }
+    {
+      id: "53BAF5541F66800F"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 6
+      random_bonus: 4
+      weight: 11.0f
+    }
+    {
+      id: "53BA9079DE943D94"
+      type: "item"
+      item: { count: 1, id: "minecraft:ender_pearl" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BA2CB1231C9E48"
+      type: "item"
+      item: { count: 1, id: "minecraft:blaze_rod" }
+      count: 3
+      random_bonus: 3
+      weight: 9.0f
+    }
+    {
+      id: "53BA2B521C665494"
+      type: "item"
+      item: { count: 1, id: "minecraft:phantom_membrane" }
+      count: 3
+      random_bonus: 3
+      weight: 7.0f
+    }
+    {
+      id: "53BAECD0A32AC75B"
+      type: "item"
+      item: { count: 1, id: "minecraft:ghast_tear" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BAF756556B3080"
+      type: "item"
+      item: { count: 1, id: "minecraft:echo_shard" }
+      count: 1
+      random_bonus: 1
+      weight: 4.0f
+    }
+  ]
+}

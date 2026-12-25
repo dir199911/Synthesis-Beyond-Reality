@@ -1,0 +1,1623 @@
+{
+  id: "53B0012000000042"
+  filename: "synthesis_io"
+  group: "53B0011000000005"
+  order_index: 1
+  icon: {
+    count: 1
+    id: "enderio:alloy_smelter"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_io.png"
+      x: 0.138d
+      y: -0.319d
+      width: 30.367d
+      height: 29.675d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_io.png"
+      x: 0.138d
+      y: -10.812d
+      width: 27.352d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000041001"
+      x: -10.362d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      tasks: [
+        {
+          id: "53B0014000041001"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:grains_of_infinity"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041001"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041001"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041002"
+      x: -8.612d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041002"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:basic_capacitor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041002"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041002"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041003"
+      x: -6.863d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041003"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:gears/iron)"
+            }
+          }
+          consume_items: false
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041003"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041003"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041004"
+      x: -5.113d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041004"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:void_chassis"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041004"
+          type: "random"
+          table_id: 6032890404931188607L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041004"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041005"
+      x: -3.363d
+      y: 1.92d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000041004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041005"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:alloy_smelter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041005"
+          type: "random"
+          table_id: 6032967001060246052L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041005"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000041005"
+          type: "random"
+          table_id: 6032936658239086273L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000041006"
+      x: -1.613d
+      y: -1.38d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041006"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:conductive_alloy_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041006"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041006"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041007"
+      x: 0.137d
+      y: -1.38d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041006"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041007"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:energetic_alloy_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041007"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041007"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B001A000041007"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:energetic_alloy_ingot"
+          }
+          count: 8
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000041008"
+      x: -1.613d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041008"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:redstone_alloy_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041008"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041008"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041009"
+      x: 0.137d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041008"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041009"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:pulsating_alloy_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041009"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041009"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041010"
+      x: -1.613d
+      y: 5.22d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000041005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041010"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:conduit_binder_composite"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041010"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041010"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041011"
+      x: 0.137d
+      y: 5.22d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000041010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041011"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:conduit_binder"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041011"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041011"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041012"
+      x: 1.887d
+      y: 3.57d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000041009"
+        "53B0013000041011"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041012"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:conduit"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041012"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041012"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041013"
+      x: 3.637d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041013"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:yeta_wrench"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041013"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041013"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041014"
+      x: 5.387d
+      y: 3.57d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041014"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:basic_item_filter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041014"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041014"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041015"
+      x: 1.887d
+      y: -1.38d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041015"
+          type: "item"
+          item: {
+            count: 1
+            id: "ae2:processing_pattern"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041015"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041015"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041016"
+      x: 3.637d
+      y: -1.38d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041016"
+          type: "item"
+          item: {
+            count: 1
+            id: "minecraft:barrel"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041016"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041016"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041017"
+      x: 5.387d
+      y: -1.38d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041016"
+      ]
+      icon: {
+        count: 1
+        id: "enderio:alloy_smelter"
+      }
+      tasks: [
+        {
+          id: "53B0014000041017"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "enderio:alloy_smelter"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041017"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041017"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041018"
+      x: 7.137d
+      y: 1.92d
+      shape: "gear"
+      size: 1.08d
+      optional: false
+      dependencies: [
+        "53B0013000041014"
+        "53B0013000041017"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041018"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:conduit_probe"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041018"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041018"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041019"
+      x: 8.888d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041018"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041019"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:energetic_alloy_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041019"
+          type: "random"
+          table_id: 6032967001060246052L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041019"
+          type: "xp"
+          xp: 45
+          team_reward: false
+        }
+        {
+          id: "53B0016000041019"
+          type: "random"
+          table_id: 6032936658239086273L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000041020"
+      x: 10.638d
+      y: 1.92d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000041019"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041020"
+          type: "item"
+          item: {
+            count: 1
+            id: "kubejs:rotor_insert"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041020"
+          type: "random"
+          table_id: 6032967001060246052L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041020"
+          type: "xp"
+          xp: 22
+          team_reward: false
+        }
+        {
+          id: "53B0016000041020"
+          type: "random"
+          table_id: 6032936658239086273L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000041021"
+      x: -8.612d
+      y: 0.27d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000041002"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041021"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:stirling_generator"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041021"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041021"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041022"
+      x: -8.612d
+      y: -1.38d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041022"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:basic_capacitor_bank"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041022"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041022"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041023"
+      x: -8.612d
+      y: -3.03d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041023"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:advanced_capacitor_bank"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041023"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041023"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041024"
+      x: -8.612d
+      y: -4.68d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041024"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:vibrant_capacitor_bank"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041024"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041024"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041025"
+      x: -5.113d
+      y: 0.27d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041004"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041025"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:sag_mill"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041025"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041025"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041026"
+      x: -5.113d
+      y: -1.38d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041026"
+          type: "item"
+          item: {
+            count: 1
+            id: "ftbfiltersystem:smart_filter"
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:dusts/coal)"
+            }
+          }
+          consume_items: false
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041026"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041026"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041027"
+      x: -5.113d
+      y: -3.03d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041027"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:dark_steel_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041027"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041027"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+        {
+          id: "53B001A000041027"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:dark_steel_ingot"
+          }
+          count: 8
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000041028"
+      x: -5.113d
+      y: -4.68d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041028"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:dark_steel_grinding_ball"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041028"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041028"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041029"
+      x: -5.113d
+      y: -6.33d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041029"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:energetic_alloy_grinding_ball"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041029"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041029"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041030"
+      x: 0.137d
+      y: -3.03d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041007"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041030"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:double_layer_capacitor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041030"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041030"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041031"
+      x: 0.137d
+      y: -4.68d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041031"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:vibrant_alloy_ingot"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041031"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041031"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+        {
+          id: "53B001A000041031"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:vibrant_alloy_ingot"
+          }
+          count: 6
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000041032"
+      x: 0.137d
+      y: -6.33d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041032"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:octadic_capacitor"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041032"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041032"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041033"
+      x: 0.137d
+      y: -7.98d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041033"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:vibrant_crystal"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041033"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041033"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041034"
+      x: 3.637d
+      y: 5.22d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041034"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:big_item_filter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041034"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041034"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041035"
+      x: 3.637d
+      y: 6.87d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041035"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:limited_item_filter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041035"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041035"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041036"
+      x: 3.637d
+      y: 8.52d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041036"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:basic_fluid_filter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041036"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041036"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041037"
+      x: 3.637d
+      y: 10.17d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000041036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041037"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:basic_chemical_filter"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041037"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041037"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041038"
+      x: 10.638d
+      y: 3.57d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000041020"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041038"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:painting_machine"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041038"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041038"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041039"
+      x: 10.638d
+      y: 5.22d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000041038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041039"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:conduit_facade"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041039"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041039"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000041040"
+      x: 10.638d
+      y: 6.87d
+      shape: "gear"
+      size: 1.0d
+      optional: true
+      dependencies: [
+        "53B0013000041039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000041040"
+          type: "item"
+          item: {
+            count: 1
+            id: "enderio:transparent_conduit_facade"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000041040"
+          type: "random"
+          table_id: 6033063089684317112L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000041040"
+          type: "xp"
+          xp: 18
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

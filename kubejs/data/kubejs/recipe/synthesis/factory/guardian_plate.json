@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AVA",
+    "BIB",
+    "CUC"
+  ],
+  "key": {
+    "A": {
+      "item": "allthemodium:allthemodium_ingot"
+    },
+    "B": {
+      "item": "kubejs:resonant_crystal"
+    },
+    "C": {
+      "item": "justdirethings:blazegold_ingot"
+    },
+    "V": {
+      "item": "allthemodium:vibranium_ingot"
+    },
+    "U": {
+      "item": "allthemodium:unobtainium_ingot"
+    },
+    "I": {
+      "item": "cataclysm:ignitium_ingot"
+    }
+  },
+  "result": {
+    "id": "kubejs:guardian_plate",
+    "count": 1
+  }
+}

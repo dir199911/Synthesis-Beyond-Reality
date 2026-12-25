@@ -1,0 +1,15 @@
+{
+  "type": "productivemetalworks:item_casting",
+  "cast": {
+    "item": "kubejs:rotor_insert"
+  },
+  "consume_cast": true,
+  "fluid": {
+    "tag": "c:molten_steel",
+    "amount": 360
+  },
+  "result": {
+    "id": "kubejs:resonance_bed",
+    "count": 1
+  }
+}

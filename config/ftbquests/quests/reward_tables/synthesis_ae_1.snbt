@@ -1,0 +1,91 @@
+{
+  id: "53B9C22E0B4E6CBA"
+  order_index: 42
+  icon: { count: 1, id: "ae2:fluix_crystal" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA1252C891095B"
+      type: "item"
+      item: { count: 1, id: "ae2:certus_quartz_crystal" }
+      count: 8
+      random_bonus: 6
+      weight: 20.0f
+    }
+    {
+      id: "53BA9E65479F15FB"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_crystal" }
+      count: 6
+      random_bonus: 6
+      weight: 18.0f
+    }
+    {
+      id: "53BAD96CBE8FFF3F"
+      type: "item"
+      item: { count: 1, id: "ae2:printed_logic_processor" }
+      count: 3
+      random_bonus: 3
+      weight: 15.0f
+    }
+    {
+      id: "53BACE7874334302"
+      type: "item"
+      item: { count: 1, id: "ae2:printed_calculation_processor" }
+      count: 3
+      random_bonus: 3
+      weight: 13.0f
+    }
+    {
+      id: "53BAE21A53AE4BD6"
+      type: "item"
+      item: { count: 1, id: "ae2:printed_engineering_processor" }
+      count: 3
+      random_bonus: 3
+      weight: 10.0f
+    }
+    {
+      id: "53BAD210B7615B66"
+      type: "item"
+      item: { count: 1, id: "ae2:printed_silicon" }
+      count: 4
+      random_bonus: 4
+      weight: 8.0f
+    }
+    {
+      id: "53BAF39B0749BDE6"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_glass_cable" }
+      count: 6
+      random_bonus: 6
+      weight: 6.0f
+    }
+    {
+      id: "53BA8653407674C9"
+      type: "item"
+      item: { count: 1, id: "ae2:fluix_smart_cable" }
+      count: 4
+      random_bonus: 4
+      weight: 5.0f
+    }
+    {
+      id: "53BA3E8B22BF652B"
+      type: "item"
+      item: { count: 1, id: "ae2:blank_pattern" }
+      count: 4
+      random_bonus: 4
+      weight: 3.0f
+    }
+    {
+      id: "53BAFE69E23B179D"
+      type: "item"
+      item: { count: 1, id: "ae2:quartz_vibrant_glass" }
+      count: 4
+      random_bonus: 4
+      weight: 2.0f
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  id: "53B97A77B3E6F61F"
+  order_index: 9
+  icon: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }
+  use_title: true
+  hide_tooltip: false
+  loot_size: 1
+  empty_weight: 0.0f
+  rewards: [
+    {
+      id: "53BA4DF8D2A30E42"
+      type: "item"
+      item: { count: 1, id: "minecraft:leather" }
+      count: 4
+      random_bonus: 4
+      weight: 20.0f
+    }
+    {
+      id: "53BAC5AF9E6A3577"
+      type: "item"
+      item: { count: 1, id: "minecraft:string" }
+      count: 6
+      random_bonus: 6
+      weight: 18.0f
+    }
+    {
+      id: "53BACDCCD78B8AA6"
+      type: "item"
+      item: { count: 1, id: "minecraft:iron_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 15.0f
+    }
+    {
+      id: "53BA50485041A75C"
+      type: "item"
+      item: { count: 1, id: "minecraft:gold_ingot" }
+      count: 2
+      random_bonus: 2
+      weight: 13.0f
+    }
+    {
+      id: "53BA7ED502924829"
+      type: "item"
+      item: { count: 1, id: "minecraft:copper_ingot" }
+      count: 4
+      random_bonus: 4
+      weight: 10.0f
+    }
+    {
+      id: "53BAB8143884D9A5"
+      type: "item"
+      item: { count: 1, id: "minecraft:paper" }
+      count: 6
+      random_bonus: 6
+      weight: 8.0f
+    }
+    {
+      id: "53BAA85666AD1FFF"
+      type: "item"
+      item: { count: 1, id: "minecraft:book" }
+      count: 2
+      random_bonus: 2
+      weight: 6.0f
+    }
+    {
+      id: "53BAB83639BE3CBA"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }
+      count: 1
+      random_bonus: 0
+      weight: 5.0f
+    }
+    {
+      id: "53BA940667A4CD2B"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }
+      count: 1
+      random_bonus: 0
+      weight: 3.0f
+    }
+    {
+      id: "53BAD797D93C59B6"
+      type: "item"
+      item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_starter_tier" }
+      count: 1
+      random_bonus: 0
+      weight: 2.0f
+    }
+  ]
+}

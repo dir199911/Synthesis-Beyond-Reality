@@ -1,0 +1,1913 @@
+{
+  id: "53B0012000000005"
+  filename: "synthesis_food"
+  group: "53B0011000000001"
+  order_index: 4
+  icon: {
+    count: 1
+    id: "farmersdelight:cooking_pot"
+  }
+  images: [
+    {
+      image: "kubejs:textures/synthesis_book/r4/card_food.png"
+      x: 0.109d
+      y: -0.383d
+      width: 27.961d
+      height: 23.587d
+      rotation: 0.0d
+      order: -10
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/hdr_food.png"
+      x: 0.109d
+      y: -8.267d
+      width: 25.158d
+      height: 3.442d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_food_1.png"
+      x: 5.9d
+      y: -2.385d
+      width: 2.596d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+    {
+      image: "kubejs:textures/synthesis_book/r4/pill_food_2.png"
+      x: 2.35d
+      y: 7.565d
+      width: 2.596d
+      height: 0.84d
+      rotation: 0.0d
+      order: 0
+      alpha: 255
+      position_locked: true
+    }
+  ]
+  quests: [
+    {
+      id: "53B0013000004001"
+      x: -8.15d
+      y: 1.165d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: []
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000004001"
+          type: "advancement"
+          advancement: "farmersdelight:main/craft_knife"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004001"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004001"
+          type: "xp"
+          xp: 20
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004002"
+      x: -5.525d
+      y: 1.165d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004002"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:cutting_board"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004002"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004002"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004003"
+      x: -3.775d
+      y: 1.165d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004002"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000004003"
+          type: "advancement"
+          advancement: "farmersdelight:main/use_cutting_board"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004003"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004003"
+          type: "xp"
+          xp: 20
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004004"
+      x: -2.025d
+      y: 1.165d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004003"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004004"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:stove"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004004"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004004"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004005"
+      x: -0.275d
+      y: 1.165d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004004"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000004005"
+          type: "advancement"
+          advancement: "farmersdelight:main/place_cooking_pot"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004005"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004005"
+          type: "xp"
+          xp: 25
+          team_reward: false
+        }
+        {
+          id: "53B0016000004005"
+          type: "random"
+          table_id: 6033124932641608297L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000004006"
+      x: 1.475d
+      y: 1.165d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004005"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004006"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:vegetable_soup"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004006"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004006"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004007"
+      x: 3.225d
+      y: 1.165d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004006"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000004007"
+          type: "advancement"
+          advancement: "farmersdelight:main/eat_nourishing_food"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004007"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004007"
+          type: "xp"
+          xp: 20
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004008"
+      x: 4.975d
+      y: 1.165d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004007"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000004008"
+          type: "advancement"
+          advancement: "farmersdelight:main/place_feast"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004008"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004008"
+          type: "xp"
+          xp: 20
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004009"
+      x: -5.525d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004001"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004009"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:straw"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004009"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004009"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004010"
+      x: -3.775d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004010"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:rope"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004010"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004010"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004011"
+      x: -2.025d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004010"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004011"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:tomato_seeds"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004011"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004011"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004012"
+      x: -0.275d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004011"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000004012"
+          type: "advancement"
+          advancement: "farmersdelight:main/harvest_ropelogged_tomato"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004012"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004012"
+          type: "xp"
+          xp: 20
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004013"
+      x: 1.475d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004012"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004013"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:tomato_sauce"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004013"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004013"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004014"
+      x: 3.225d
+      y: -2.135d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004013"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004014"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:fish_stew"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004014"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004014"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004015"
+      x: -3.775d
+      y: -3.785d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004009"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004015"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:canvas"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004015"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004015"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004016"
+      x: -2.025d
+      y: -3.785d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004015"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004016"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:wooden_basket"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004016"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004016"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004017"
+      x: -0.275d
+      y: -3.785d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004016"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004017"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:safety_net"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004017"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004017"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004018"
+      x: 1.475d
+      y: -3.785d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004017"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000004018"
+          type: "advancement"
+          advancement: "farmersdelight:main/place_organic_compost"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004018"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004018"
+          type: "xp"
+          xp: 20
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004019"
+      x: 3.225d
+      y: -3.785d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004018"
+      ]
+      icon: {
+        count: 1
+        id: "farmersdelight:rich_soil"
+      }
+      tasks: [
+        {
+          id: "53B0014000004019"
+          type: "observation"
+          observation_type: "block"
+          observe_type: 0
+          timer: 0L
+          to_observe: "farmersdelight:rich_soil"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004019"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004019"
+          type: "xp"
+          xp: 5
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004020"
+      x: 4.975d
+      y: -3.785d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004019"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000004020"
+          type: "advancement"
+          advancement: "farmersdelight:main/get_mushroom_colony"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004020"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004020"
+          type: "xp"
+          xp: 20
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004021"
+      x: -5.525d
+      y: 4.465d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004001"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000004021"
+          type: "advancement"
+          advancement: "farmersdelight:main/get_fd_seed"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004021"
+          type: "random"
+          table_id: 6033003945600722524L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004021"
+          type: "xp"
+          xp: 20
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004022"
+      x: -3.775d
+      y: 4.465d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004021"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000004022"
+          type: "advancement"
+          advancement: "farmersdelight:main/plant_rice"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004022"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004022"
+          type: "xp"
+          xp: 20
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004023"
+      x: -2.025d
+      y: 4.465d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004022"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004023"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:rice_panicle"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004023"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004023"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004024"
+      x: -0.275d
+      y: 4.465d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004023"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004024"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:cooked_rice"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004024"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004024"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004025"
+      x: 1.475d
+      y: 4.465d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004024"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004025"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:kelp_roll"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004025"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004025"
+          type: "xp"
+          xp: 25
+          team_reward: false
+        }
+        {
+          id: "53B0016000004025"
+          type: "random"
+          table_id: 6033124932641608297L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000004026"
+      x: 3.225d
+      y: 4.465d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004025"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004026"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:kelp_roll_slice"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004026"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004026"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004027"
+      x: 4.975d
+      y: 4.465d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004026"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004027"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:salmon_roll"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004027"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004027"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004028"
+      x: 6.725d
+      y: 4.465d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004027"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004028"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:cod_roll"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004028"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004028"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004029"
+      x: 8.475d
+      y: 4.465d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004028"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004029"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:rice_roll_medley_block"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004029"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004029"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004030"
+      x: -3.775d
+      y: 6.115d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004030"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:cabbage"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004030"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004030"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004031"
+      x: -2.025d
+      y: 6.115d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004030"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004031"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:onion"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004031"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004031"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004032"
+      x: -0.275d
+      y: 6.115d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004031"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004032"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:fried_rice"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004032"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004032"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004033"
+      x: 1.475d
+      y: 6.115d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004032"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004033"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:onion_soup"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004033"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004033"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004034"
+      x: 3.225d
+      y: 6.115d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004033"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004034"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:wheat_dough"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004034"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004034"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004035"
+      x: 4.975d
+      y: 6.115d
+      shape: "rsquare"
+      size: 1.2d
+      optional: false
+      dependencies: [
+        "53B0013000004034"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004035"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:dumplings"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004035"
+          type: "random"
+          table_id: 6033003945600722524L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004035"
+          type: "xp"
+          xp: 10
+          team_reward: false
+        }
+        {
+          id: "53B0016000004035"
+          type: "random"
+          table_id: 6033124932641608297L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000004036"
+      x: 6.725d
+      y: 6.115d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004035"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004036"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:raw_pasta"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004036"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004036"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004037"
+      x: 8.475d
+      y: 6.115d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004036"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004037"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:pasta_with_meatballs"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004037"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004037"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004038"
+      x: -0.275d
+      y: -5.435d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004016"
+      ]
+      icon: {
+        count: 1
+        id: "minecraft:experience_bottle"
+      }
+      tasks: [
+        {
+          id: "53B0014000004038"
+          type: "advancement"
+          advancement: "farmersdelight:main/place_skillet"
+          criterion: ""
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004038"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004038"
+          type: "xp"
+          xp: 20
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004039"
+      x: 1.475d
+      y: -5.435d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004038"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004039"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:cooked_bacon"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004039"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004039"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004040"
+      x: 3.225d
+      y: -5.435d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004039"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004040"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:bacon_and_eggs"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004040"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004040"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004041"
+      x: 4.975d
+      y: -5.435d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004040"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004041"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:hamburger"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004041"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004041"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004042"
+      x: 6.725d
+      y: -5.435d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004041"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004042"
+          type: "item"
+          item: {
+            count: 1
+            id: "farmersdelight:barbecue_stick"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004042"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004042"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004043"
+      x: -3.775d
+      y: 2.815d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004021"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004043"
+          type: "item"
+          item: {
+            count: 1
+            id: "cookingforblockheads:recipe_book"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004043"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004043"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004044"
+      x: -2.025d
+      y: 2.815d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004043"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004044"
+          type: "item"
+          item: {
+            count: 1
+            id: "cookingforblockheads:crafting_book"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004044"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004044"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004045"
+      x: -0.275d
+      y: 2.815d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004044"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004045"
+          type: "item"
+          item: {
+            count: 1
+            id: "cookingforblockheads:cooking_table"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004045"
+          type: "random"
+          table_id: 6033003945600722524L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004045"
+          type: "xp"
+          xp: 25
+          team_reward: false
+        }
+        {
+          id: "53B0016000004045"
+          type: "random"
+          table_id: 6033124932641608297L
+          team_reward: true
+          exclude_from_claim_all: true
+        }
+      ]
+    }
+    {
+      id: "53B0013000004046"
+      x: 1.475d
+      y: 2.815d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004045"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004046"
+          type: "item"
+          item: {
+            count: 1
+            id: "cookingforblockheads:sink"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004046"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004046"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004047"
+      x: 3.225d
+      y: 2.815d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004046"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004047"
+          type: "item"
+          item: {
+            count: 1
+            id: "arsdelight:source_berry_cookie"
+          }
+          consume_items: false
+          match_components: "none"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004047"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004047"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+    {
+      id: "53B0013000004048"
+      x: 4.975d
+      y: 2.815d
+      shape: "circle"
+      size: 0.95d
+      optional: true
+      dependencies: [
+        "53B0013000004047"
+      ]
+      tasks: [
+        {
+          id: "53B0014000004048"
+          type: "item"
+          item: {
+            count: 1
+            id: "arsdelight:source_berry_tea"
+          }
+          consume_items: false
+          match_components: "none"
+        }
+      ]
+      rewards: [
+        {
+          id: "53B0018000004048"
+          type: "random"
+          table_id: 6033066081241173413L
+          team_reward: false
+          exclude_from_claim_all: true
+        }
+        {
+          id: "53B0015000004048"
+          type: "xp"
+          xp: 15
+          team_reward: false
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}
